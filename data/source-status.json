@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-11-27T08:20:42.114016+00:00",
+  "generated_at": "2026-11-29T01:59:06.510741+00:00",
   "sites": [
     {
       "site_id": "weibo",
       "site_name": "微博热搜",
       "ok": true,
-      "item_count": 6516,
+      "item_count": 6575,
       "duration_ms": 0,
       "error": null
     },
@@ -13,7 +13,7 @@
       "site_id": "toutiao",
       "site_name": "头条热搜",
       "ok": true,
-      "item_count": 5475,
+      "item_count": 5519,
       "duration_ms": 0,
       "error": null
     },
@@ -21,7 +21,7 @@
       "site_id": "douyin",
       "site_name": "抖音热搜",
       "ok": true,
-      "item_count": 4395,
+      "item_count": 4420,
       "duration_ms": 0,
       "error": null
     },
@@ -29,7 +29,7 @@
       "site_id": "zhihu",
       "site_name": "知乎",
       "ok": true,
-      "item_count": 3652,
+      "item_count": 3680,
       "duration_ms": 0,
       "error": null
     },
@@ -37,7 +37,7 @@
       "site_id": "bilibili",
       "site_name": "B站",
       "ok": true,
-      "item_count": 2140,
+      "item_count": 2164,
       "duration_ms": 0,
       "error": null
     },
@@ -45,7 +45,7 @@
       "site_id": "bilibili",
       "site_name": "B站",
       "ok": true,
-      "item_count": 1743,
+      "item_count": 1428,
       "duration_ms": 0,
       "error": null
     },
@@ -53,15 +53,7 @@
       "site_id": "bilibili",
       "site_name": "B站",
       "ok": true,
-      "item_count": 1415,
-      "duration_ms": 0,
-      "error": null
-    },
-    {
-      "site_id": "bilibili",
-      "site_name": "B站",
-      "ok": true,
-      "item_count": 1124,
+      "item_count": 1137,
       "duration_ms": 0,
       "error": null
     },
@@ -69,7 +61,7 @@
       "site_id": "Unite.AI",
       "site_name": "Unite.AI",
       "ok": true,
-      "item_count": 1078,
+      "item_count": 1099,
       "duration_ms": 0,
       "error": null
     },
@@ -77,7 +69,7 @@
       "site_id": "bilibili",
       "site_name": "B站",
       "ok": true,
-      "item_count": 908,
+      "item_count": 920,
       "duration_ms": 0,
       "error": null
     },
@@ -85,7 +77,7 @@
       "site_id": "trendscan_infrasw",
       "site_name": "基础软件与工业软件",
       "ok": true,
-      "item_count": 791,
+      "item_count": 805,
       "duration_ms": 0,
       "error": null
     },
@@ -93,7 +85,7 @@
       "site_id": "trendscan_embodied",
       "site_name": "具身智能与机器人",
       "ok": true,
-      "item_count": 789,
+      "item_count": 795,
       "duration_ms": 0,
       "error": null
     },
@@ -101,7 +93,7 @@
       "site_id": "trendscan_space",
       "site_name": "商业航天",
       "ok": true,
-      "item_count": 772,
+      "item_count": 766,
       "duration_ms": 0,
       "error": null
     },
@@ -109,7 +101,7 @@
       "site_id": "trendscan_6g",
       "site_name": "6G与通信",
       "ok": true,
-      "item_count": 743,
+      "item_count": 749,
       "duration_ms": 0,
       "error": null
     },
@@ -117,7 +109,7 @@
       "site_id": "trendscan_bci",
       "site_name": "脑机接口与神经工程",
       "ok": true,
-      "item_count": 690,
+      "item_count": 704,
       "duration_ms": 0,
       "error": null
     },
@@ -125,7 +117,7 @@
       "site_id": "trendscan_meddevice",
       "site_name": "高端医疗器械",
       "ok": true,
-      "item_count": 664,
+      "item_count": 687,
       "duration_ms": 0,
       "error": null
     },
@@ -133,7 +125,7 @@
       "site_id": "trendscan_fusion",
       "site_name": "核聚变与先进储能",
       "ok": true,
-      "item_count": 627,
+      "item_count": 635,
       "duration_ms": 0,
       "error": null
     },
@@ -141,7 +133,7 @@
       "site_id": "trendscan_synbio",
       "site_name": "合成生物学与生物制造",
       "ok": true,
-      "item_count": 613,
+      "item_count": 621,
       "duration_ms": 0,
       "error": null
     },
@@ -149,7 +141,7 @@
       "site_id": "AnySearch 政策 (中国政策与监管)",
       "site_name": "AnySearch 政策 (中国政策与监管)",
       "ok": true,
-      "item_count": 598,
+      "item_count": 604,
       "duration_ms": 0,
       "error": null
     },
@@ -165,7 +157,7 @@
       "site_id": "trendscan_2dmaterials",
       "site_name": "二维材料与原子制造",
       "ok": true,
-      "item_count": 578,
+      "item_count": 587,
       "duration_ms": 0,
       "error": null
     },
@@ -173,7 +165,7 @@
       "site_id": "trendscan_greenmf",
       "site_name": "绿色制造与工业互联网",
       "ok": true,
-      "item_count": 574,
+      "item_count": 586,
       "duration_ms": 0,
       "error": null
     },
@@ -181,15 +173,7 @@
       "site_id": "trendscan_space",
       "site_name": "商业航天",
       "ok": true,
-      "item_count": 562,
-      "duration_ms": 0,
-      "error": null
-    },
-    {
-      "site_id": "trendscan_6g",
-      "site_name": "6G与通信",
-      "ok": true,
-      "item_count": 559,
+      "item_count": 582,
       "duration_ms": 0,
       "error": null
     },
@@ -197,7 +181,23 @@
       "site_id": "trendscan_deepspace",
       "site_name": "深空与深地探测",
       "ok": true,
-      "item_count": 550,
+      "item_count": 563,
+      "duration_ms": 0,
+      "error": null
+    },
+    {
+      "site_id": "trendscan_6g",
+      "site_name": "6G与通信",
+      "ok": true,
+      "item_count": 561,
+      "duration_ms": 0,
+      "error": null
+    },
+    {
+      "site_id": "trendscan_fusion",
+      "site_name": "核聚变与先进储能",
+      "ok": true,
+      "item_count": 529,
       "duration_ms": 0,
       "error": null
     },
@@ -205,15 +205,7 @@
       "site_id": "trendscan_ai4science",
       "site_name": "AI+科学",
       "ok": true,
-      "item_count": 520,
-      "duration_ms": 0,
-      "error": null
-    },
-    {
-      "site_id": "trendscan_fusion",
-      "site_name": "核聚变与先进储能",
-      "ok": true,
-      "item_count": 505,
+      "item_count": 521,
       "duration_ms": 0,
       "error": null
     },
@@ -221,7 +213,7 @@
       "site_id": "trendscan_quantum",
       "site_name": "量子科技",
       "ok": true,
-      "item_count": 502,
+      "item_count": 514,
       "duration_ms": 0,
       "error": null
     },
@@ -229,7 +221,7 @@
       "site_id": "trendscan_infrasw",
       "site_name": "基础软件与工业软件",
       "ok": true,
-      "item_count": 445,
+      "item_count": 454,
       "duration_ms": 0,
       "error": null
     },
@@ -237,7 +229,7 @@
       "site_id": "trendscan_quantum",
       "site_name": "量子科技",
       "ok": true,
-      "item_count": 439,
+      "item_count": 447,
       "duration_ms": 0,
       "error": null
     },
@@ -245,7 +237,7 @@
       "site_id": "trendscan_fusion",
       "site_name": "核聚变与先进储能",
       "ok": true,
-      "item_count": 407,
+      "item_count": 411,
       "duration_ms": 0,
       "error": null
     },
@@ -261,7 +253,7 @@
       "site_id": "trendscan_space",
       "site_name": "商业航天",
       "ok": true,
-      "item_count": 327,
+      "item_count": 332,
       "duration_ms": 0,
       "error": null
     },
@@ -269,7 +261,7 @@
       "site_id": "Wired AI",
       "site_name": "Wired AI",
       "ok": true,
-      "item_count": 238,
+      "item_count": 239,
       "duration_ms": 0,
       "error": null
     },
@@ -293,7 +285,7 @@
       "site_id": "Federal Register（贸易/海关/出口管制）",
       "site_name": "Federal Register（贸易/海关/出口管制）",
       "ok": true,
-      "item_count": 207,
+      "item_count": 206,
       "duration_ms": 0,
       "error": null
     },
@@ -301,7 +293,7 @@
       "site_id": "trendscan_embodied",
       "site_name": "具身智能与机器人",
       "ok": true,
-      "item_count": 193,
+      "item_count": 194,
       "duration_ms": 0,
       "error": null
     },
@@ -357,7 +349,7 @@
       "site_id": "trendscan_2dmaterials",
       "site_name": "二维材料与原子制造",
       "ok": true,
-      "item_count": 131,
+      "item_count": 132,
       "duration_ms": 0,
       "error": null
     },
@@ -381,7 +373,7 @@
       "site_id": "trendscan_fusion",
       "site_name": "核聚变与先进储能",
       "ok": true,
-      "item_count": 106,
+      "item_count": 107,
       "duration_ms": 0,
       "error": null
     },
@@ -397,7 +389,15 @@
       "site_id": "zhihu",
       "site_name": "知乎",
       "ok": true,
-      "item_count": 99,
+      "item_count": 98,
+      "duration_ms": 0,
+      "error": null
+    },
+    {
+      "site_id": "泰国·海关 customs.go.th（公告 + 新闻）",
+      "site_name": "泰国·海关 customs.go.th（公告 + 新闻）",
+      "ok": true,
+      "item_count": 87,
       "duration_ms": 0,
       "error": null
     },
@@ -405,21 +405,13 @@
       "site_id": "trendscan_bci",
       "site_name": "脑机接口与神经工程",
       "ok": true,
-      "item_count": 85,
+      "item_count": 86,
       "duration_ms": 0,
       "error": null
     },
     {
       "site_id": "trendscan_synbio",
       "site_name": "合成生物学与生物制造",
-      "ok": true,
-      "item_count": 85,
-      "duration_ms": 0,
-      "error": null
-    },
-    {
-      "site_id": "泰国·海关 customs.go.th（公告 + 新闻）",
-      "site_name": "泰国·海关 customs.go.th（公告 + 新闻）",
       "ok": true,
       "item_count": 85,
       "duration_ms": 0,
@@ -437,7 +429,7 @@
       "site_id": "trendscan_space",
       "site_name": "商业航天",
       "ok": true,
-      "item_count": 82,
+      "item_count": 83,
       "duration_ms": 0,
       "error": null
     },
@@ -509,7 +501,7 @@
       "site_id": "Astral Codex Ten",
       "site_name": "Astral Codex Ten",
       "ok": true,
-      "item_count": 63,
+      "item_count": 64,
       "duration_ms": 0,
       "error": null
     },
@@ -533,7 +525,7 @@
       "site_id": "trendscan_supercon",
       "site_name": "超导与量子材料",
       "ok": true,
-      "item_count": 61,
+      "item_count": 63,
       "duration_ms": 0,
       "error": null
     },
@@ -565,7 +557,7 @@
       "site_id": "韩国·产业通商资源部 MOTIE（韩语）",
       "site_name": "韩国·产业通商资源部 MOTIE（韩语）",
       "ok": true,
-      "item_count": 56,
+      "item_count": 57,
       "duration_ms": 0,
       "error": null
     },
@@ -581,7 +573,7 @@
       "site_id": "trendscan_6g",
       "site_name": "6G与通信",
       "ok": true,
-      "item_count": 52,
+      "item_count": 53,
       "duration_ms": 0,
       "error": null
     },
@@ -661,7 +653,7 @@
       "site_id": "trendscan_nano",
       "site_name": "纳米技术",
       "ok": true,
-      "item_count": 45,
+      "item_count": 47,
       "duration_ms": 0,
       "error": null
     },
@@ -674,18 +666,34 @@
       "error": null
     },
     {
-      "site_id": "trendscan_fusion",
-      "site_name": "核聚变与先进储能",
+      "site_id": "trendscan_ai4science",
+      "site_name": "AI+科学",
       "ok": true,
-      "item_count": 38,
+      "item_count": 42,
       "duration_ms": 0,
       "error": null
     },
     {
-      "site_id": "trendscan_ai4science",
-      "site_name": "AI+科学",
+      "site_id": "印度·外贸总局 DGFT（Notification / Public Notice）",
+      "site_name": "印度·外贸总局 DGFT（Notification / Public Notice）",
       "ok": true,
-      "item_count": 38,
+      "item_count": 41,
+      "duration_ms": 0,
+      "error": null
+    },
+    {
+      "site_id": "trendscan_fusion",
+      "site_name": "核聚变与先进储能",
+      "ok": true,
+      "item_count": 40,
+      "duration_ms": 0,
+      "error": null
+    },
+    {
+      "site_id": "越南·政府法规库（越南语）",
+      "site_name": "越南·政府法规库（越南语）",
+      "ok": true,
+      "item_count": 39,
       "duration_ms": 0,
       "error": null
     },
@@ -694,22 +702,6 @@
       "site_name": "印尼·检疫局 BARANTIN（印尼语）",
       "ok": true,
       "item_count": 38,
-      "duration_ms": 0,
-      "error": null
-    },
-    {
-      "site_id": "印度·外贸总局 DGFT（Notification / Public Notice）",
-      "site_name": "印度·外贸总局 DGFT（Notification / Public Notice）",
-      "ok": true,
-      "item_count": 38,
-      "duration_ms": 0,
-      "error": null
-    },
-    {
-      "site_id": "越南·政府法规库（越南语）",
-      "site_name": "越南·政府法规库（越南语）",
-      "ok": true,
-      "item_count": 37,
       "duration_ms": 0,
       "error": null
     },
@@ -746,16 +738,24 @@
       "error": null
     },
     {
-      "site_id": "FT Alphaville",
-      "site_name": "FT Alphaville",
+      "site_id": "EAEU·欧亚经济委员会文件登记库（俄语）",
+      "site_name": "EAEU·欧亚经济委员会文件登记库（俄语）",
       "ok": true,
-      "item_count": 27,
+      "item_count": 30,
       "duration_ms": 0,
       "error": null
     },
     {
       "site_id": "台湾·關務署 業務公告（繁体）",
       "site_name": "台湾·關務署 業務公告（繁体）",
+      "ok": true,
+      "item_count": 28,
+      "duration_ms": 0,
+      "error": null
+    },
+    {
+      "site_id": "FT Alphaville",
+      "site_name": "FT Alphaville",
       "ok": true,
       "item_count": 27,
       "duration_ms": 0,
@@ -770,18 +770,18 @@
       "error": null
     },
     {
-      "site_id": "trendscan_embodied",
-      "site_name": "具身智能与机器人",
+      "site_id": "中国政府网·最新政策",
+      "site_name": "中国政府网·最新政策",
       "ok": true,
-      "item_count": 24,
+      "item_count": 26,
       "duration_ms": 0,
       "error": null
     },
     {
-      "site_id": "EAEU·欧亚经济委员会文件登记库（俄语）",
-      "site_name": "EAEU·欧亚经济委员会文件登记库（俄语）",
+      "site_id": "trendscan_embodied",
+      "site_name": "具身智能与机器人",
       "ok": true,
-      "item_count": 23,
+      "item_count": 24,
       "duration_ms": 0,
       "error": null
     },
@@ -814,6 +814,14 @@
       "site_name": "小红书热点",
       "ok": true,
       "item_count": 20,
+      "duration_ms": 0,
+      "error": null
+    },
+    {
+      "site_id": "bilibili",
+      "site_name": "B站",
+      "ok": true,
+      "item_count": 19,
       "duration_ms": 0,
       "error": null
     },
@@ -860,6 +868,14 @@
     {
       "site_id": "商务部·对外贸易政策发布",
       "site_name": "商务部·对外贸易政策发布",
+      "ok": true,
+      "item_count": 12,
+      "duration_ms": 0,
+      "error": null
+    },
+    {
+      "site_id": "日本·税関 報道発表（日语）",
+      "site_name": "日本·税関 報道発表（日语）",
       "ok": true,
       "item_count": 12,
       "duration_ms": 0,
@@ -930,10 +946,10 @@
       "error": null
     },
     {
-      "site_id": "日本·税関 報道発表（日语）",
-      "site_name": "日本·税関 報道発表（日语）",
+      "site_id": "国家发改委·通知",
+      "site_name": "国家发改委·通知",
       "ok": true,
-      "item_count": 9,
+      "item_count": 10,
       "duration_ms": 0,
       "error": null
     },
@@ -954,16 +970,16 @@
       "error": null
     },
     {
-      "site_id": "trendscan_greenmf",
-      "site_name": "绿色制造与工业互联网",
+      "site_id": "日本·METI ニュースリリース（日语）",
+      "site_name": "日本·METI ニュースリリース（日语）",
       "ok": true,
-      "item_count": 5,
+      "item_count": 8,
       "duration_ms": 0,
       "error": null
     },
     {
-      "site_id": "日本·METI ニュースリリース（日语）",
-      "site_name": "日本·METI ニュースリリース（日语）",
+      "site_id": "trendscan_greenmf",
+      "site_name": "绿色制造与工业互联网",
       "ok": true,
       "item_count": 5,
       "duration_ms": 0,
@@ -976,14 +992,46 @@
       "item_count": 2,
       "duration_ms": 0,
       "error": null
+    },
+    {
+      "site_id": "trendscan_greenmf",
+      "site_name": "绿色制造与工业互联网",
+      "ok": true,
+      "item_count": 2,
+      "duration_ms": 0,
+      "error": null
+    },
+    {
+      "site_id": "trendscan_greenmf",
+      "site_name": "绿色制造与工业互联网",
+      "ok": true,
+      "item_count": 2,
+      "duration_ms": 0,
+      "error": null
+    },
+    {
+      "site_id": "trendscan_greenmf",
+      "site_name": "绿色制造与工业互联网",
+      "ok": true,
+      "item_count": 1,
+      "duration_ms": 0,
+      "error": null
+    },
+    {
+      "site_id": "trendscan_greenmf",
+      "site_name": "绿色制造与工业互联网",
+      "ok": true,
+      "item_count": 1,
+      "duration_ms": 0,
+      "error": null
     }
   ],
-  "successful_sites": 122,
+  "successful_sites": 128,
   "failed_sites": 0,
   "zero_item_sites": 0,
   "empty_advanced_sources": [],
-  "fetched_raw_items": 47162,
-  "items_before_topic_filter": 47162,
-  "items_in_24h": 6516,
+  "fetched_raw_items": 45955,
+  "items_before_topic_filter": 45955,
+  "items_in_24h": 6575,
   "rss_opml": "bridge"
 }
