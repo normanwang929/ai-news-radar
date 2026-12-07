@@ -1,0 +1,366 @@
+{
+  "generated_at": "2026-12-07T01:06:46.713338+00:00",
+  "window_hours": 24,
+  "total_items": 7,
+  "items": [
+    {
+      "story_id": "trendscan_23",
+      "title": "Liam Byrne Seeks Confidential METR Report After Anthropic Refusal",
+      "url": "https://www.unite.ai/liam-byrne-seeks-confidential-metr-report-after-anthropic-refusal/",
+      "primary_url": "https://www.unite.ai/liam-byrne-seeks-confidential-metr-report-after-anthropic-refusal/",
+      "source": "Unite.AI",
+      "source_name": "Unite.AI",
+      "sources": [
+        "Unite.AI",
+        "Wired AI",
+        "Unite.AI",
+        "Unite.AI",
+        "Unite.AI"
+      ],
+      "source_count": 3,
+      "source_names": [
+        "Unite.AI",
+        "Wired AI",
+        "Astral Codex Ten"
+      ],
+      "items": [
+        "https://www.unite.ai/liam-byrne-seeks-confidential-metr-report-after-anthropic-refusal/",
+        "https://www.wired.com/story/ai-vagueposting-is-fueling-encryption-panic/",
+        "https://www.unite.ai/workplace-ai-in-2027-companies-will-redesign-jobs-around-tasks-agents-can-do/",
+        "https://www.unite.ai/anthropic-and-openai-move-up-post-quantum-migration-after-ai-discoveries/",
+        "https://www.unite.ai/odyssey-ceo-details-few-shot-adaptation-across-robot-bodies/",
+        "https://www.astralcodexten.com/p/how-could-ai-kill-all-humans",
+        "https://www.wired.com/story/tidal-is-building-a-safe-haven-from-ai-music-slop/",
+        "https://www.unite.ai/ai-and-energy-in-2027-forecasting-and-battery-control-will-converge/",
+        "https://www.unite.ai/reynolds-says-uk-law-to-slow-frontier-ai-would-be-counterproductive/",
+        "https://www.unite.ai/blanche-says-doj-currently-has-no-evidence-of-nvidia-crimes/",
+        "https://www.unite.ai/nsa-considers-security-clearances-for-sensitive-ai-cryptography-work/",
+        "https://www.astralcodexten.com/p/open-thread-463",
+        "https://www.unite.ai/tyro-taps-cognizant-for-three-year-merchant-data-and-ai-program/",
+        "https://www.unite.ai/general-inference-raises-a-7-6m-seed-to-run-ai-on-existing-computers/"
+      ],
+      "item_count": 14,
+      "duplicate_count": 0,
+      "score": 42.5,
+      "importance": 0.5,
+      "importance_score": 50,
+      "importance_label": "medium",
+      "importance_breakdown": {
+        "source_tier_diversity": 1.0,
+        "multi_source_confirmation": 1.0,
+        "recent_boost": 0.5
+      },
+      "category": "trendscan",
+      "reasons": [
+        "23 聚合 14 条"
+      ],
+      "earliest_at": "2026-12-06T23:52:05",
+      "latest_at": "2026-12-05T10:30:03",
+      "primary_item": {
+        "title": "Liam Byrne Seeks Confidential METR Report After Anthropic Refusal",
+        "url": "https://www.unite.ai/liam-byrne-seeks-confidential-metr-report-after-anthropic-refusal/",
+        "source": "Unite.AI"
+      }
+    },
+    {
+      "story_id": "trendscan_13",
+      "title": "Verre 0.6.0 发布，降低空闲占用并支持手机推送",
+      "url": "https://www.oschina.net/news/504076",
+      "primary_url": "https://www.oschina.net/news/504076",
+      "source": "开源中国",
+      "source_name": "开源中国",
+      "sources": [
+        "开源中国",
+        "The New Stack",
+        "The New Stack",
+        "The New Stack",
+        "The New Stack"
+      ],
+      "source_count": 2,
+      "source_names": [
+        "开源中国",
+        "The New Stack"
+      ],
+      "items": [
+        "https://www.oschina.net/news/504076",
+        "https://thenewstack.io/claude-ship-verification-bottleneck/",
+        "https://thenewstack.io/claude-prompt-cache-costs/",
+        "https://thenewstack.io/review-decisions-not-diffs/",
+        "https://thenewstack.io/ai-agent-trust-gap/",
+        "https://thenewstack.io/amazon-ergo-vs-chatgpt-astra/",
+        "https://www.oschina.net/news/504081",
+        "https://www.oschina.net/news/504084",
+        "https://www.oschina.net/news/504085",
+        "https://thenewstack.io/camille-fournier-system-context/",
+        "https://thenewstack.io/coding-agents-try-again/",
+        "https://thenewstack.io/compute-pointer-migration-rollback/"
+      ],
+      "item_count": 12,
+      "duplicate_count": 0,
+      "score": 28.05,
+      "importance": 0.3333333333333333,
+      "importance_score": 33,
+      "importance_label": "medium",
+      "importance_breakdown": {
+        "source_tier_diversity": 0.6666666666666666,
+        "multi_source_confirmation": 1.0,
+        "recent_boost": 0.5
+      },
+      "category": "trendscan",
+      "reasons": [
+        "基础软件与工业软件 聚合 12 条"
+      ],
+      "earliest_at": "2026-12-06T16:30:00",
+      "latest_at": "2026-12-04T22:58:11",
+      "primary_item": {
+        "title": "Verre 0.6.0 发布，降低空闲占用并支持手机推送",
+        "url": "https://www.oschina.net/news/504076",
+        "source": "开源中国"
+      }
+    },
+    {
+      "story_id": "trendscan_04",
+      "title": "Putting two and two together",
+      "url": "https://www.pv-magazine.com/2026/12/05/putting-two-and-two-together/",
+      "primary_url": "https://www.pv-magazine.com/2026/12/05/putting-two-and-two-together/",
+      "source": "PV Magazine",
+      "source_name": "PV Magazine",
+      "sources": [
+        "PV Magazine",
+        "PV Magazine",
+        "PV Magazine",
+        "PV Magazine",
+        "PV Magazine"
+      ],
+      "source_count": 2,
+      "source_names": [
+        "PV Magazine",
+        "ScienceDaily Energy"
+      ],
+      "items": [
+        "https://www.pv-magazine.com/2026/12/05/putting-two-and-two-together/",
+        "https://www.pv-magazine.com/2026/12/05/new-platform-to-predict-prices-and-optimize-bess-systems/",
+        "https://www.pv-magazine.com/2026/12/05/emerging-solar-markets-are-being-built-from-the-rooftop-down/",
+        "https://www.pv-magazine.com/2026/12/05/french-irish-interconnector-reaches-milestone-as-converter-station-goes-online/",
+        "https://www.pv-magazine.com/2026/12/05/france-seeks-to-terminate-feed-in-tariff-contracts-for-3-7-gw-of-solar/",
+        "https://www.pv-magazine.com/2026/12/05/chile-to-supply-japan-with-synthetic-gasoline-produced-from-green-hydrogen/",
+        "https://www.pv-magazine.com/2026/12/05/fraunhofer-ise-says-2-gw-of-batteries-could-curb-german-power-price-spikes/",
+        "https://www.pv-magazine.com/2026/12/05/we-can-prevent-a-solar-chernobyl/",
+        "https://www.pv-magazine.com/2026/12/05/standalone-pv-is-pretty-much-dead-in-germany/",
+        "https://www.sciencedaily.com/releases/2026/12/261202080914.htm",
+        "https://www.sciencedaily.com/releases/2026/11/261130075038.htm",
+        "https://www.sciencedaily.com/releases/2026/12/261201005902.htm"
+      ],
+      "item_count": 12,
+      "duplicate_count": 0,
+      "score": 28.05,
+      "importance": 0.3333333333333333,
+      "importance_score": 33,
+      "importance_label": "medium",
+      "importance_breakdown": {
+        "source_tier_diversity": 0.6666666666666666,
+        "multi_source_confirmation": 1.0,
+        "recent_boost": 0.5
+      },
+      "category": "trendscan",
+      "reasons": [
+        "核聚变与先进储能 聚合 12 条"
+      ],
+      "earliest_at": "2026-12-06T07:34:35",
+      "latest_at": "2026-12-05T05:00:00",
+      "primary_item": {
+        "title": "Putting two and two together",
+        "url": "https://www.pv-magazine.com/2026/12/05/putting-two-and-two-together/",
+        "source": "PV Magazine"
+      }
+    },
+    {
+      "story_id": "trendscan_05",
+      "title": "APOD: 2026 December 5 – MESSENGER’s First Day",
+      "url": "https://science.nasa.gov/image-article/apod-2011-october-8-messengers-first-day-2/",
+      "primary_url": "https://science.nasa.gov/image-article/apod-2011-october-8-messengers-first-day-2/",
+      "source": "NASA News",
+      "source_name": "NASA News",
+      "sources": [
+        "NASA News",
+        "Space.com",
+        "Space.com",
+        "Space.com",
+        "Space.com"
+      ],
+      "source_count": 2,
+      "source_names": [
+        "NASA News",
+        "Space.com"
+      ],
+      "items": [
+        "https://science.nasa.gov/image-article/apod-2011-october-8-messengers-first-day-2/",
+        "https://www.space.com/astronomy/exoplanets/hazy-exoplanet-atmospheres-might-fuel-the-chemistry-of-life-scientists-say",
+        "https://www.space.com/astronomy/where-do-fast-radio-bursts-come-from",
+        "https://www.space.com/space-exploration/on-this-day-in-space-december-5-2026",
+        "https://www.space.com/space-exploration/launches-spacecraft/spacex-launches-classified-spy-satellites-from-california-for-us-national-reconnaissance-office-photos",
+        "https://science.nasa.gov/image-article/apod-2026-december-6-parker-sounds-of-the-solar-wind/",
+        "https://www.space.com/astronomy/black-holes/do-black-holes-destroy-information",
+        "https://www.space.com/space-exploration/on-this-day-in-space-december-6-2026",
+        "https://www.space.com/entertainment/space-movies-shows/star-trek-vi-the-undiscovered-country-at-35-this-cold-war-allegory-was-a-fitting-send-off-for-the-enterprise-crew"
+      ],
+      "item_count": 9,
+      "duplicate_count": 0,
+      "score": 28.05,
+      "importance": 0.3333333333333333,
+      "importance_score": 33,
+      "importance_label": "medium",
+      "importance_breakdown": {
+        "source_tier_diversity": 0.6666666666666666,
+        "multi_source_confirmation": 1.0,
+        "recent_boost": 0.5
+      },
+      "category": "trendscan",
+      "reasons": [
+        "商业航天 聚合 9 条"
+      ],
+      "earliest_at": "2026-12-06T15:00:00",
+      "latest_at": "2026-12-05T05:05:00",
+      "primary_item": {
+        "title": "APOD: 2026 December 5 – MESSENGER’s First Day",
+        "url": "https://science.nasa.gov/image-article/apod-2011-october-8-messengers-first-day-2/",
+        "source": "NASA News"
+      }
+    },
+    {
+      "story_id": "trendscan_02",
+      "title": "How to choose the right perception for mobile robots",
+      "url": "https://www.therobotreport.com/how-to-choose-the-right-perception-for-mobile-robots/",
+      "primary_url": "https://www.therobotreport.com/how-to-choose-the-right-perception-for-mobile-robots/",
+      "source": "Robot Report",
+      "source_name": "Robot Report",
+      "sources": [
+        "Robot Report",
+        "ScienceDaily Robotics"
+      ],
+      "source_count": 2,
+      "source_names": [
+        "Robot Report",
+        "ScienceDaily Robotics"
+      ],
+      "items": [
+        "https://www.therobotreport.com/how-to-choose-the-right-perception-for-mobile-robots/",
+        "https://www.sciencedaily.com/releases/2026/11/261130075012.htm"
+      ],
+      "item_count": 2,
+      "duplicate_count": 0,
+      "score": 28.05,
+      "importance": 0.3333333333333333,
+      "importance_score": 33,
+      "importance_label": "medium",
+      "importance_breakdown": {
+        "source_tier_diversity": 0.6666666666666666,
+        "multi_source_confirmation": 0.4,
+        "recent_boost": 0.5
+      },
+      "category": "trendscan",
+      "reasons": [
+        "具身智能与机器人 聚合 2 条"
+      ],
+      "earliest_at": "2026-12-05T22:38:35",
+      "latest_at": "2026-12-05T16:01:05",
+      "primary_item": {
+        "title": "How to choose the right perception for mobile robots",
+        "url": "https://www.therobotreport.com/how-to-choose-the-right-perception-for-mobile-robots/",
+        "source": "Robot Report"
+      }
+    },
+    {
+      "story_id": "trendscan_06",
+      "title": "Aegiq Secures £14 Million Contract to Develop Quantum Computer For UK",
+      "url": "https://thequantuminsider.com/2026/12/05/aegiq-secures-14-million-contract-to-develop-quantum-computer-for-uk/",
+      "primary_url": "https://thequantuminsider.com/2026/12/05/aegiq-secures-14-million-contract-to-develop-quantum-computer-for-uk/",
+      "source": "Quantum Insider",
+      "source_name": "Quantum Insider",
+      "sources": [
+        "Quantum Insider",
+        "Quantum Insider",
+        "Quantum Insider",
+        "Quantum Insider",
+        "Quantum Insider"
+      ],
+      "source_count": 1,
+      "source_names": [
+        "Quantum Insider"
+      ],
+      "items": [
+        "https://thequantuminsider.com/2026/12/05/aegiq-secures-14-million-contract-to-develop-quantum-computer-for-uk/",
+        "https://thequantuminsider.com/2026/12/05/what-keeps-quantum-talent-in-europe-panelists-point-to-social-safety-and-lifestyle-but-warn-its-too-small-scale-to-compete/",
+        "https://thequantuminsider.com/2026/12/05/ionq-selected-for-uks-proqure-national-quantum-computing-program/",
+        "https://thequantuminsider.com/2026/12/05/guest-post-six-layers-six-gaps-where-quantum-computing-stands-today/",
+        "https://thequantuminsider.com/2026/12/05/diraq-expands-into-uk-with-14-million-quantum-computing-contract/",
+        "https://thequantuminsider.com/2026/12/05/oqc-wins-proqure-contract-to-test-quantum-error-correction-and-algorithms/",
+        "https://thequantuminsider.com/2026/12/05/rigetti-wins-uk-quantum-computing-contract-worth-up-to-8-4-million/",
+        "https://thequantuminsider.com/2026/12/05/uk-backs-11-firms-with-140-million-to-build-and-test-quantum-computers/",
+        "https://thequantuminsider.com/2026/12/06/uk-government-selects-quantinuum-to-advance-fault-tolerant-quantum-computing/"
+      ],
+      "item_count": 9,
+      "duplicate_count": 0,
+      "score": 13.6,
+      "importance": 0.16666666666666666,
+      "importance_score": 16,
+      "importance_label": "low",
+      "importance_breakdown": {
+        "source_tier_diversity": 0.3333333333333333,
+        "multi_source_confirmation": 1.0,
+        "recent_boost": 0.5
+      },
+      "category": "trendscan",
+      "reasons": [
+        "量子科技 聚合 9 条"
+      ],
+      "earliest_at": "2026-12-06T09:31:34",
+      "latest_at": "2026-12-05T10:10:24",
+      "primary_item": {
+        "title": "Aegiq Secures £14 Million Contract to Develop Quantum Computer For UK",
+        "url": "https://thequantuminsider.com/2026/12/05/aegiq-secures-14-million-contract-to-develop-quantum-computer-for-uk/",
+        "source": "Quantum Insider"
+      }
+    },
+    {
+      "story_id": "trendscan_10",
+      "title": "Scientists discover a hidden backup power system inside the heart",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261201005907.htm",
+      "primary_url": "https://www.sciencedaily.com/releases/2026/12/261201005907.htm",
+      "source": "ScienceDaily Medical Devices",
+      "source_name": "ScienceDaily Medical Devices",
+      "sources": [
+        "ScienceDaily Medical Devices"
+      ],
+      "source_count": 1,
+      "source_names": [
+        "ScienceDaily Medical Devices"
+      ],
+      "items": [
+        "https://www.sciencedaily.com/releases/2026/12/261201005907.htm"
+      ],
+      "item_count": 1,
+      "duplicate_count": 0,
+      "score": 13.6,
+      "importance": 0.16666666666666666,
+      "importance_score": 16,
+      "importance_label": "low",
+      "importance_breakdown": {
+        "source_tier_diversity": 0.3333333333333333,
+        "multi_source_confirmation": 0.2,
+        "recent_boost": 0.5
+      },
+      "category": "trendscan",
+      "reasons": [
+        "高端医疗器械 聚合 1 条"
+      ],
+      "earliest_at": "2026-12-05T06:02:48",
+      "latest_at": "2026-12-05T06:02:48",
+      "primary_item": {
+        "title": "Scientists discover a hidden backup power system inside the heart",
+        "url": "https://www.sciencedaily.com/releases/2026/12/261201005907.htm",
+        "source": "ScienceDaily Medical Devices"
+      }
+    }
+  ]
+}
