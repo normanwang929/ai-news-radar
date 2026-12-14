@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-12-11T08:20:44.646555+00:00",
+  "generated_at": "2026-12-14T08:20:07.853703+00:00",
   "window_hours": 24,
   "total_stories": 21,
   "stories": [
     {
       "story_id": "trendscan_17",
-      "title": "同行送来一批机器给兄弟们放放漏#18pro超薄改卡#数码科技 #华强北",
-      "url": "https://www.bilibili.com/video/BV146CJzfEua",
-      "primary_url": "https://www.bilibili.com/video/BV146CJzfEua",
+      "title": "iPhone 20首曝光🔥",
+      "url": "https://www.bilibili.com/video/BV1ajC1z3EAD",
+      "primary_url": "https://www.bilibili.com/video/BV1ajC1z3EAD",
       "source": "B站 搜索:科技数码",
       "source_name": "B站 搜索:科技数码",
       "sources": [
@@ -17,41 +17,43 @@
         "B站 搜索:科技数码",
         "B站 搜索:科技数码"
       ],
-      "source_count": 4,
+      "source_count": 6,
       "source_names": [
         "B站 搜索:科技数码",
+        "B站 搜索:机器人",
         "B站 搜索:AI Agent",
+        "B站 搜索:人工智能",
         "B站 搜索:AI 大模型",
         "B站 热门"
       ],
       "items": [
-        "https://www.bilibili.com/video/BV146CJzfEua",
-        "https://www.bilibili.com/video/BV1eCCjzFEK9",
-        "https://www.bilibili.com/video/BV14nC8zpEMW",
-        "https://www.bilibili.com/video/BV1JHCWztEiC",
-        "https://www.bilibili.com/video/BV11eCszMEEJ",
-        "https://www.bilibili.com/video/BV1J2CBzqEZn",
-        "https://www.bilibili.com/video/BV1cXCJzDEUy",
-        "https://www.bilibili.com/video/BV1AHCzzCEJL",
-        "https://www.bilibili.com/video/BV1jdCBzhEpx",
-        "https://www.bilibili.com/video/BV1TdCzznEMj",
-        "https://www.bilibili.com/video/BV17oC6zBEgN",
-        "https://www.bilibili.com/video/BV1VwCzz4E5W",
-        "https://www.bilibili.com/video/BV17XCBzYEJx",
-        "https://www.bilibili.com/video/BV1dwCnzCEaA",
-        "https://www.bilibili.com/video/BV1UWCpzTEs8",
-        "https://www.bilibili.com/video/BV1c4CzzgEJ2",
-        "https://www.bilibili.com/video/BV1ZeCzzeEJX",
-        "https://www.bilibili.com/video/BV1D9CrzbEpe",
-        "https://www.bilibili.com/video/BV1LLjd6tEqV",
-        "https://www.bilibili.com/video/BV1GmCjztEVp"
+        "https://www.bilibili.com/video/BV1ajC1z3EAD",
+        "https://www.bilibili.com/video/BV1VtyAzoEHi",
+        "https://www.bilibili.com/video/BV1EzyPzMEgJ",
+        "https://www.bilibili.com/video/BV1MiCQzQEwX",
+        "https://www.bilibili.com/video/BV17yyKzkEzr",
+        "https://www.bilibili.com/video/BV1G1CtztENS",
+        "https://www.bilibili.com/video/BV1tUC2zMExD",
+        "https://www.bilibili.com/video/BV1bJCCzhEtG",
+        "https://www.bilibili.com/video/BV1JryKzyEKK",
+        "https://www.bilibili.com/video/BV1b1C2zgEnz",
+        "https://www.bilibili.com/video/BV1zzCCzmEyf",
+        "https://www.bilibili.com/video/BV171yMzSEac",
+        "https://www.bilibili.com/video/BV1upC1zTEsT",
+        "https://www.bilibili.com/video/BV13oyKzeEq3",
+        "https://www.bilibili.com/video/BV1bPyuzqEx8",
+        "https://www.bilibili.com/video/BV1SgCDzSE7L",
+        "https://www.bilibili.com/video/BV1NvCSzyEfQ",
+        "https://www.bilibili.com/video/BV1x9CUzkEkY",
+        "https://www.bilibili.com/video/BV17yyKzkEEh",
+        "https://www.bilibili.com/video/BV1SPC2zMEBL"
       ],
-      "item_count": 61,
+      "item_count": 87,
       "duplicate_count": 0,
-      "score": 56.1,
-      "importance": 0.6666666666666666,
-      "importance_score": 66,
-      "importance_label": "medium",
+      "score": 85.0,
+      "importance": 1.0,
+      "importance_score": 100,
+      "importance_label": "high",
       "importance_breakdown": {
         "source_tier_diversity": 1.0,
         "multi_source_confirmation": 1.0,
@@ -59,84 +61,21 @@
       },
       "category": "trendscan",
       "reasons": [
-        "B站 聚合 61 条"
+        "B站 聚合 87 条"
       ],
-      "earliest_at": "2026-12-11 04:30:45",
-      "latest_at": "2026-12-11 04:31:10",
+      "earliest_at": "2026-12-14 04:30:53",
+      "latest_at": "2026-12-14 04:31:07",
       "primary_item": {
-        "title": "同行送来一批机器给兄弟们放放漏#18pro超薄改卡#数码科技 #华强北",
-        "url": "https://www.bilibili.com/video/BV146CJzfEua",
+        "title": "iPhone 20首曝光🔥",
+        "url": "https://www.bilibili.com/video/BV1ajC1z3EAD",
         "source": "B站 搜索:科技数码"
       }
     },
     {
-      "story_id": "trendscan_22",
-      "title": "以色列新政府就职现场爆发争执",
-      "url": "https://www.toutiao.com/trending/7716885713874534410",
-      "primary_url": "https://www.toutiao.com/trending/7716885713874534410",
-      "source": "头条热搜",
-      "source_name": "头条热搜",
-      "sources": [
-        "头条热搜",
-        "头条热搜",
-        "头条热搜",
-        "头条热搜",
-        "头条热搜"
-      ],
-      "source_count": 1,
-      "source_names": [
-        "头条热搜"
-      ],
-      "items": [
-        "https://www.toutiao.com/trending/7716885713874534410",
-        "https://www.toutiao.com/trending/7717829510451904539",
-        "https://www.toutiao.com/article/7717663472187671091",
-        "https://www.toutiao.com/trending/7717811142231330367",
-        "https://www.toutiao.com/trending/7717587047456703014",
-        "https://www.toutiao.com/trending/7717269108383481898",
-        "https://www.toutiao.com/trending/7717131673506332681",
-        "https://www.toutiao.com/trending/7717090915784851510",
-        "https://www.toutiao.com/trending/7717786663576977930",
-        "https://www.toutiao.com/trending/7717830459774763558",
-        "https://www.toutiao.com/trending/7717437826140274698",
-        "https://www.toutiao.com/trending/7717647865733136946",
-        "https://www.toutiao.com/trending/7717850208935382555",
-        "https://www.toutiao.com/trending/7717402785657913382",
-        "https://www.toutiao.com/trending/7717727490165047859",
-        "https://www.toutiao.com/trending/7717781313482244617",
-        "https://www.toutiao.com/trending/7716920605758373930",
-        "https://www.toutiao.com/trending/7717650868937703986",
-        "https://www.toutiao.com/trending/7717856828806283827",
-        "https://www.toutiao.com/trending/7717843790018383423"
-      ],
-      "item_count": 50,
-      "duplicate_count": 0,
-      "score": 13.6,
-      "importance": 0.16666666666666666,
-      "importance_score": 16,
-      "importance_label": "low",
-      "importance_breakdown": {
-        "source_tier_diversity": 0.3333333333333333,
-        "multi_source_confirmation": 1.0,
-        "recent_boost": 0.5
-      },
-      "category": "trendscan",
-      "reasons": [
-        "头条热搜 聚合 50 条"
-      ],
-      "earliest_at": "2026-12-11T04:45:54",
-      "latest_at": "2026-12-11T04:45:54",
-      "primary_item": {
-        "title": "以色列新政府就职现场爆发争执",
-        "url": "https://www.toutiao.com/trending/7716885713874534410",
-        "source": "头条热搜"
-      }
-    },
-    {
       "story_id": "trendscan_19",
-      "title": "希尔顿千金嫌保姆点54美元龙虾",
-      "url": "https://s.weibo.com/weibo?q=%E5%B8%8C%E5%B0%94%E9%A1%BF%E5%8D%83%E9%87%91%E5%AB%8C%E4%BF%9D%E5%A7%86%E7%82%B954%E7%BE%8E%E5%85%83%E9%BE%99%E8%99%BE",
-      "primary_url": "https://s.weibo.com/weibo?q=%E5%B8%8C%E5%B0%94%E9%A1%BF%E5%8D%83%E9%87%91%E5%AB%8C%E4%BF%9D%E5%A7%86%E7%82%B954%E7%BE%8E%E5%85%83%E9%BE%99%E8%99%BE",
+      "title": "孙颖莎总结2026年",
+      "url": "https://s.weibo.com/weibo?q=%E5%AD%99%E9%A2%96%E8%8E%8E%E6%80%BB%E7%BB%932026%E5%B9%B4",
+      "primary_url": "https://s.weibo.com/weibo?q=%E5%AD%99%E9%A2%96%E8%8E%8E%E6%80%BB%E7%BB%932026%E5%B9%B4",
       "source": "微博热搜",
       "source_name": "微博热搜",
       "sources": [
@@ -151,28 +90,28 @@
         "微博热搜"
       ],
       "items": [
-        "https://s.weibo.com/weibo?q=%E5%B8%8C%E5%B0%94%E9%A1%BF%E5%8D%83%E9%87%91%E5%AB%8C%E4%BF%9D%E5%A7%86%E7%82%B954%E7%BE%8E%E5%85%83%E9%BE%99%E8%99%BE",
-        "https://s.weibo.com/weibo?q=%E5%A7%8B%E7%A5%96%E9%B8%9F%E5%9B%9E%E5%BA%94%E6%83%85%E4%BE%A3%E8%B4%AD%E7%89%A9%E8%A2%AB%E9%94%80%E5%94%AE%E5%A4%B8%E5%84%BF%E5%AD%90%E7%9C%9F%E5%B8%85",
-        "https://s.weibo.com/weibo?q=%E6%98%8E%E5%B9%B4%E7%BB%8F%E6%B5%8E%E5%B7%A5%E4%BD%9C%E8%BF%99%E4%BA%9B%E5%86%85%E5%AE%B9%E4%B8%8E%E4%BD%A0%E6%88%91%E6%9C%89%E5%85%B3",
-        "https://s.weibo.com/weibo?q=%E4%B8%AD%E5%A4%AE%E5%AE%9A%E8%B0%83%E7%94%9F%E8%82%B2%E6%94%BF%E7%AD%96",
-        "https://s.weibo.com/weibo?q=%E5%8F%8C%E4%BA%BA%E6%88%90%E8%A1%8C2",
-        "https://s.weibo.com/weibo?q=TGA%E8%8E%B7%E5%A5%96%E6%B1%87%E6%80%BB",
-        "https://s.weibo.com/weibo?q=%E9%9D%92%E7%A8%9A%E4%B8%BB%E5%8A%A8%E5%92%8Csuk%E6%8D%A2%E4%BD%8D%E7%BD%AE",
-        "https://s.weibo.com/weibo?q=%E5%B1%B1%E5%A7%86%E7%A7%B0%E9%97%B2%E9%B1%BC150%E5%85%83%E4%BC%9A%E5%91%98%E8%BF%9B%E4%B8%8D%E5%8E%BB%E4%B8%8D%E8%B4%9F%E8%B4%A3",
-        "https://s.weibo.com/weibo?q=%E5%8E%89%E5%A8%9C%E6%89%BF%E8%AE%A4%E6%8C%87%E6%8E%A7%E8%AE%B8%E9%A3%9E%E4%BB%85%E5%87%AD%E7%8C%9C%E6%B5%8B",
-        "https://s.weibo.com/weibo?q=%E5%96%9C%E4%BA%BA%E5%A5%87%E5%A6%99%E5%A4%9C3",
-        "https://s.weibo.com/weibo?q=%E6%9D%8E%E4%BD%B3%E7%90%A6%E5%9B%9E%E5%BA%94%E6%9C%89%E5%8F%8C%E8%83%9E%E8%83%8E",
-        "https://s.weibo.com/weibo?q=%E5%BC%A0%E6%98%8A%E7%8E%A5%20%E8%99%9E%E4%B9%A6%E6%AC%A3",
-        "https://s.weibo.com/weibo?q=%E5%86%85%E5%A1%94%E5%B0%BC%E4%BA%9A%E8%83%A1%E7%9B%B4%E6%8E%A5%E7%A6%BB%E5%9C%BA",
-        "https://s.weibo.com/weibo?q=%E4%B8%BA%E4%BD%95%E7%8E%8B%E4%B8%80%E5%8D%9A%E7%B6%A6%E7%BE%8E%E5%90%88%E4%BC%A0%E9%97%BB%E5%8F%8D%E5%A4%8D%E5%8F%91%E9%85%B5",
-        "https://s.weibo.com/weibo?q=%E7%88%B1%E5%90%83%E8%8B%B9%E6%9E%9C%E7%B3%96%E7%9A%84%E4%BA%BA%E5%A4%A9%E5%A1%8C%E4%BA%86",
-        "https://s.weibo.com/weibo?q=TGA",
-        "https://s.weibo.com/weibo?q=TGA2026%E6%B8%B8%E6%88%8F%E5%A4%A7%E5%A5%96",
-        "https://s.weibo.com/weibo?q=XYG%E9%80%80%E5%87%BAK%E7%94%B2",
-        "https://s.weibo.com/weibo?q=%E9%99%86%E6%AF%85%E5%A5%B3%E5%84%BF%E5%A4%AE%E8%A7%86%E9%87%87%E8%AE%BF%E8%90%BD%E8%90%BD%E5%A4%A7%E6%96%B9",
-        "https://s.weibo.com/weibo?q=%E5%A5%A5%E8%BF%AAL3%E5%85%A8%E7%90%83%E9%A6%96%E6%AC%BE%E8%BD%A6%E5%9E%8B%E8%90%BD%E5%9C%B0%E4%B8%AD%E5%9B%BD"
+        "https://s.weibo.com/weibo?q=%E5%AD%99%E9%A2%96%E8%8E%8E%E6%80%BB%E7%BB%932026%E5%B9%B4",
+        "https://s.weibo.com/weibo?q=%E9%95%BF%E5%9F%8E%E6%B1%BD%E8%BD%A6%E8%8E%B741%E4%BA%BF%E8%A1%A5%E8%B4%B4%E5%BC%95%E7%88%86%E8%82%A1%E4%BB%B7",
+        "https://s.weibo.com/weibo?q=%E6%96%87%E7%8F%AD%E4%BA%9A%E9%A9%AC%E7%BB%9D%E6%9D%80%E8%B6%85%E6%97%B6",
+        "https://s.weibo.com/weibo?q=PEL%E5%88%BA%E6%BF%80%E6%9D%AF%E5%8D%95%E6%8C%91%E7%8E%8B%E5%90%8D%E5%8D%95",
+        "https://s.weibo.com/weibo?q=%E6%9B%9D%E9%9C%8D%E5%90%AF%E5%B1%B1%E5%A8%9C%E7%84%B6%E4%BC%B4%E6%89%8B%E7%A4%BC75%E5%9D%97",
+        "https://s.weibo.com/weibo?q=%E9%AB%98%E5%B8%82%E6%97%A9%E8%8B%97%E8%AE%BF%E7%BE%8E%E6%97%A0%E7%BA%A2%E6%AF%AF%E6%97%A0%E9%AB%98%E5%AE%98%E6%8E%A5%E6%9C%BA",
+        "https://s.weibo.com/weibo?q=%E8%8C%B6%E7%99%BE%E9%81%93%E7%9A%84%E8%8B%B9%E6%9E%9C%E7%B3%96%E4%B8%BA%E4%BD%95%E6%83%B9%E4%BC%97%E6%80%92",
+        "https://s.weibo.com/weibo?q=%E7%89%B9%E6%96%AF%E6%8B%89FSD%E9%81%AD%E4%BF%84%E7%BD%97%E6%96%AF%E8%BD%A6%E4%B8%BB%E7%A0%B4%E8%A7%A3",
+        "https://s.weibo.com/weibo?q=%E7%89%B9%E6%9C%97%E6%99%AE%E5%90%AF%E7%A8%8B%E5%89%8D%E5%BE%80%E8%BF%88%E9%98%BF%E5%AF%86",
+        "https://s.weibo.com/weibo?q=%E4%B8%BA%E4%BB%80%E4%B9%88%E5%8F%ABG20%E5%8D%B4%E6%9C%8921%E4%B8%AA%E6%88%90%E5%91%98",
+        "https://s.weibo.com/weibo?q=%E7%99%BD%E9%93%B6%E4%B9%8B%E5%9F%8E%E5%BC%80%E6%9C%8D",
+        "https://s.weibo.com/weibo?q=%E7%94%98%E8%82%83%E5%9C%B0%E9%9C%87%E4%BA%B2%E5%8E%86%E8%80%85%E8%AF%B4%E5%90%93%E5%BE%97%E5%BF%83%E8%84%8F%E5%BF%AB%E8%B7%B3%E5%87%BA%E6%9D%A5",
+        "https://s.weibo.com/weibo?q=%E7%94%98%E8%82%83%E4%BC%9A%E5%AE%81%E5%9C%B0%E9%9C%87%E8%87%B4%E7%94%98%E8%82%836380%E9%97%B4%E6%88%BF%E5%B1%8B%E5%80%92%E6%8D%9F",
+        "https://s.weibo.com/weibo?q=PEL%E5%8D%95%E6%8C%91%E7%8E%8B",
+        "https://s.weibo.com/weibo?q=%E4%BC%9A%E5%AE%815.8%E7%BA%A7%E5%9C%B0%E9%9C%87%E5%B1%85%E6%B0%91%E5%85%89%E8%84%9A%E5%BE%80%E5%A4%96%E8%B7%91",
+        "https://s.weibo.com/weibo?q=%E5%8E%9F%E6%9D%A5%E7%8E%8B%E5%98%89%E5%B0%9411%E5%8F%B7%E6%99%9A%E4%B8%8A%E7%8A%B6%E6%80%81%E5%B7%B2%E7%BB%8F%E4%B8%8D%E5%AF%B9%E4%BA%86",
+        "https://s.weibo.com/weibo?q=GPT6.3%E5%A4%8D%E5%8E%9F%E5%9C%86%E6%98%8E%E5%9B%AD",
+        "https://s.weibo.com/weibo?q=%E9%9D%92%E7%A8%9AWonderland",
+        "https://s.weibo.com/weibo?q=%E5%90%B4%E5%AE%A3%E4%BB%AA%E5%AE%B6%E5%9C%A8%E6%BE%B3%E9%97%A8%E5%AE%9A%E6%A1%A3",
+        "https://s.weibo.com/weibo?q=%E5%AE%B6%E9%95%BF%E5%9B%9E%E5%BA%949%E5%B2%81%E5%AD%A6%E7%94%9F%E9%81%AD%E7%8F%AD%E7%BA%A7%E7%BE%A4%E6%8E%A5%E9%BE%99%E9%A9%B1%E9%80%90"
       ],
-      "item_count": 49,
+      "item_count": 74,
       "duplicate_count": 0,
       "score": 13.6,
       "importance": 0.16666666666666666,
@@ -185,21 +124,84 @@
       },
       "category": "trendscan",
       "reasons": [
-        "微博热搜 聚合 49 条"
+        "微博热搜 聚合 74 条"
       ],
-      "earliest_at": "2026-12-11T04:45:48",
-      "latest_at": "2026-12-11T04:45:48",
+      "earliest_at": "2026-12-14T03:10:00",
+      "latest_at": "2026-12-14T04:45:55",
       "primary_item": {
-        "title": "希尔顿千金嫌保姆点54美元龙虾",
-        "url": "https://s.weibo.com/weibo?q=%E5%B8%8C%E5%B0%94%E9%A1%BF%E5%8D%83%E9%87%91%E5%AB%8C%E4%BF%9D%E5%A7%86%E7%82%B954%E7%BE%8E%E5%85%83%E9%BE%99%E8%99%BE",
+        "title": "孙颖莎总结2026年",
+        "url": "https://s.weibo.com/weibo?q=%E5%AD%99%E9%A2%96%E8%8E%8E%E6%80%BB%E7%BB%932026%E5%B9%B4",
         "source": "微博热搜"
       }
     },
     {
+      "story_id": "trendscan_22",
+      "title": "杭州下雪了",
+      "url": "https://www.toutiao.com/trending/7718970588933456422",
+      "primary_url": "https://www.toutiao.com/trending/7718970588933456422",
+      "source": "头条热搜",
+      "source_name": "头条热搜",
+      "sources": [
+        "头条热搜",
+        "头条热搜",
+        "头条热搜",
+        "头条热搜",
+        "头条热搜"
+      ],
+      "source_count": 1,
+      "source_names": [
+        "头条热搜"
+      ],
+      "items": [
+        "https://www.toutiao.com/trending/7718970588933456422",
+        "https://www.toutiao.com/trending/7717515574603009555",
+        "https://www.toutiao.com/trending/7718976160037634098",
+        "https://www.toutiao.com/trending/7717515574603058707",
+        "https://www.toutiao.com/trending/7718608142431830537",
+        "https://www.toutiao.com/trending/7718979973272666651",
+        "https://www.toutiao.com/trending/7718983836202107443",
+        "https://www.toutiao.com/trending/7718988598250311231",
+        "https://www.toutiao.com/trending/7718995169860652571",
+        "https://www.toutiao.com/trending/7718990604725653019",
+        "https://www.toutiao.com/trending/7718972796663300635",
+        "https://www.toutiao.com/trending/7718902212215882249",
+        "https://www.toutiao.com/trending/7719000022620048950",
+        "https://www.toutiao.com/trending/7718980701760815626",
+        "https://www.toutiao.com/trending/7718959839854068274",
+        "https://www.toutiao.com/trending/7719003600005562918",
+        "https://www.toutiao.com/trending/7718703508040073778",
+        "https://www.toutiao.com/trending/7718995062113177107",
+        "https://www.toutiao.com/trending/7718976065695121929",
+        "https://www.toutiao.com/trending/7718915023196373555"
+      ],
+      "item_count": 71,
+      "duplicate_count": 0,
+      "score": 13.6,
+      "importance": 0.16666666666666666,
+      "importance_score": 16,
+      "importance_label": "low",
+      "importance_breakdown": {
+        "source_tier_diversity": 0.3333333333333333,
+        "multi_source_confirmation": 1.0,
+        "recent_boost": 0.5
+      },
+      "category": "trendscan",
+      "reasons": [
+        "头条热搜 聚合 71 条"
+      ],
+      "earliest_at": "2026-12-14T03:10:17",
+      "latest_at": "2026-12-14T04:46:14",
+      "primary_item": {
+        "title": "杭州下雪了",
+        "url": "https://www.toutiao.com/trending/7718970588933456422",
+        "source": "头条热搜"
+      }
+    },
+    {
       "story_id": "trendscan_20",
-      "title": "影之刃零获TGA最佳动作游戏",
-      "url": "https://www.douyin.com/search/%E5%BD%B1%E4%B9%8B%E5%88%83%E9%9B%B6%E8%8E%B7TGA%E6%9C%80%E4%BD%B3%E5%8A%A8%E4%BD%9C%E6%B8%B8%E6%88%8F",
-      "primary_url": "https://www.douyin.com/search/%E5%BD%B1%E4%B9%8B%E5%88%83%E9%9B%B6%E8%8E%B7TGA%E6%9C%80%E4%BD%B3%E5%8A%A8%E4%BD%9C%E6%B8%B8%E6%88%8F",
+      "title": "甘肃会宁地震已致39人遇难",
+      "url": "https://www.douyin.com/search/%E7%94%98%E8%82%83%E4%BC%9A%E5%AE%81%E5%9C%B0%E9%9C%87%E5%B7%B2%E8%87%B439%E4%BA%BA%E9%81%87%E9%9A%BE",
+      "primary_url": "https://www.douyin.com/search/%E7%94%98%E8%82%83%E4%BC%9A%E5%AE%81%E5%9C%B0%E9%9C%87%E5%B7%B2%E8%87%B439%E4%BA%BA%E9%81%87%E9%9A%BE",
       "source": "抖音热搜",
       "source_name": "抖音热搜",
       "sources": [
@@ -214,28 +216,28 @@
         "抖音热搜"
       ],
       "items": [
-        "https://www.douyin.com/search/%E5%BD%B1%E4%B9%8B%E5%88%83%E9%9B%B6%E8%8E%B7TGA%E6%9C%80%E4%BD%B3%E5%8A%A8%E4%BD%9C%E6%B8%B8%E6%88%8F",
-        "https://www.douyin.com/search/%E6%AE%8B%E9%98%B5%E6%B4%BB%E5%A1%9E%E5%A4%A7%E8%83%9C76%E4%BA%BA",
-        "https://www.douyin.com/search/2026%E4%BD%95%E4%BB%A5%E4%B8%AD%E5%9B%BD%E7%90%86%E6%83%B3%E9%83%BD%E5%9F%8E",
-        "https://www.douyin.com/search/%E5%A4%A9%E6%B4%A5%E8%BF%8E%E6%9D%A5%E4%BA%86%E7%9C%9F%E6%AD%A3%E7%9A%84%E5%AE%A3%E5%8F%91%E6%9C%9F",
-        "https://www.douyin.com/search/%E5%8F%91%E6%94%B9%E5%A7%94%E5%AE%A3%E5%B8%83%E6%B2%B9%E4%BB%B7%E6%9C%AC%E6%AC%A1%E4%B8%8D%E4%BD%9C%E8%B0%83%E6%95%B4",
-        "https://www.douyin.com/search/%E6%96%B0%E7%96%86%E4%B8%89%E6%96%87%E9%B1%BC%E8%BF%99%E5%9B%9E%E9%B2%9C%E5%88%B0%E7%9C%BC%E5%89%8D%E4%BA%86",
-        "https://www.douyin.com/search/%E5%86%85%E5%A1%94%E5%B0%BC%E4%BA%9A%E8%83%A1%E4%B8%8B%E5%8F%B0%E6%84%8F%E5%91%B3%E7%9D%80%E4%BB%80%E4%B9%88",
-        "https://www.douyin.com/search/%E7%94%A8%E9%9D%9E%E9%81%97%E5%A5%BD%E7%89%A9%E6%8E%A5%E4%BD%8F%E6%96%B0%E5%B9%B4%E5%A5%BD%E8%BF%90",
-        "https://www.douyin.com/search/%E5%86%AC%E5%A4%A9%E4%B8%80%E8%B5%B7%E5%8E%BB%E6%B1%A4%E6%B3%89%E5%92%95%E5%98%9F%E5%92%95%E5%98%9F",
-        "https://www.douyin.com/search/%E8%80%83%E6%96%87%E5%9E%82%E5%85%A5%E9%A9%BB%E6%8A%96%E9%9F%B3%E5%A4%AA%E6%8E%A5%E5%9C%B0%E6%B0%94%E4%BA%86",
-        "https://www.douyin.com/search/%E5%A4%8D%E4%BB%87%E8%80%85%E8%81%94%E7%9B%9F5%E4%B8%8A%E6%B5%B7%E8%A7%81%E9%9D%A2%E4%BC%9A",
-        "https://www.douyin.com/search/2026TGA%E5%B9%B4%E5%BA%A6%E6%B8%B8%E6%88%8F%E9%A2%81%E5%A5%96%E5%85%B8%E7%A4%BC",
-        "https://www.douyin.com/search/%E7%89%B9%E6%9C%97%E6%99%AE%E7%AD%BE%E8%A1%8C%E6%94%BF%E4%BB%A4%E4%B8%A5%E7%AE%A1%E5%B0%91%E5%B9%B4%E6%9A%B4%E5%BE%92",
-        "https://www.douyin.com/search/%E9%BE%99%E9%BE%99%E5%8E%86%E9%99%A9%E8%AE%B0%E9%81%87%E5%88%B0%E5%A5%B3%E7%89%88%E9%BE%99%E9%BE%99%E4%BA%86",
-        "https://www.douyin.com/search/%E4%BB%A5%E8%89%B2%E5%88%97%E6%96%B0%E4%B8%80%E5%B1%8A%E6%94%BF%E5%BA%9C%E6%88%90%E7%AB%8B",
-        "https://www.douyin.com/search/2027%E5%B9%B4%E6%B6%88%E8%B4%B9%E5%93%81%E4%BB%A5%E6%97%A7%E6%8D%A2%E6%96%B0%E5%9B%BD%E8%A1%A5%E5%B0%86%E5%BB%B6%E7%BB%AD",
-        "https://www.douyin.com/search/%E8%A2%AB%E6%AD%A4%E5%88%BB%E7%9A%84%E7%94%9F%E6%B4%BB%E8%BF%99%E4%B8%80%E5%B8%A7%E6%88%B3%E7%97%9B",
-        "https://www.douyin.com/search/%E4%BA%91%E5%88%9D%E4%BB%A4%E8%83%8C%E5%90%8E%E7%8E%A9%E8%84%91%E7%AD%8B%E8%BF%9B%E8%A1%8C%E6%9B%B2",
-        "https://www.douyin.com/search/%E7%BE%8E%E6%9C%AF%E7%94%9F%E5%85%88%E8%BF%87%E8%BF%99%E5%85%B3%E8%B0%83%E8%89%B2%E6%8C%91%E6%88%98",
-        "https://www.douyin.com/search/%E4%B8%9C%E5%8C%97%E5%B8%88%E5%A4%A7%E6%98%8E%E5%B9%B4%E6%9A%91%E5%81%87%E6%94%BE106%E5%A4%A9"
+        "https://www.douyin.com/search/%E7%94%98%E8%82%83%E4%BC%9A%E5%AE%81%E5%9C%B0%E9%9C%87%E5%B7%B2%E8%87%B439%E4%BA%BA%E9%81%87%E9%9A%BE",
+        "https://www.douyin.com/search/%E6%9C%80%E5%BC%BA%E9%85%92%E4%BF%9D%E6%8E%A8%E6%9D%AF%E6%8C%91%E6%88%98",
+        "https://www.douyin.com/search/%E7%99%BD%E9%93%B6%E4%B9%8B%E5%9F%8E%E5%85%A8%E7%90%83%E5%85%AC%E6%B5%8B",
+        "https://www.douyin.com/search/%E6%88%91%E5%B0%86%E4%BC%9A%E5%9C%A8%E5%A4%8D%E8%81%945%E4%B8%AD%E5%9B%9E%E5%BD%92",
+        "https://www.douyin.com/search/%E6%AD%A6%E5%8A%A8%E4%B9%BE%E5%9D%A4%E6%9E%97%E5%8A%A8%E6%95%91%E5%9C%BA%E5%BA%94%E6%AC%A2%E6%AC%A2",
+        "https://www.douyin.com/search/%E8%82%96%E5%A4%AE%E5%8D%81%E5%B9%B4%E6%B2%A1%E4%B8%8A%E7%BB%BC%E8%89%BA%E5%8A%9F%E5%8A%9B%E4%B8%8D%E5%87%8F",
+        "https://www.douyin.com/search/%E4%B9%A0%E8%BF%91%E5%B9%B3%E5%AF%B9%E7%94%98%E8%82%83%E4%BC%9A%E5%AE%81%E5%9C%B0%E9%9C%87%E4%BD%9C%E5%87%BA%E9%87%8D%E8%A6%81%E6%8C%87%E7%A4%BA",
+        "https://www.douyin.com/search/%E4%B8%80%E8%B5%B7%E7%A7%92%E6%87%82G20",
+        "https://www.douyin.com/search/%E6%8F%90%E5%87%BA%E5%80%A1%E8%AE%AE%E6%8E%A8%E5%8A%A8%E5%90%88%E4%BD%9C%E4%BC%A0%E9%80%92%E4%BF%A1%E5%BF%83",
+        "https://www.douyin.com/search/%E6%B0%B4%E6%99%B6%E5%AE%AB2%3A1%E5%87%BB%E8%B4%A5%E6%9B%BC%E8%81%94",
+        "https://www.douyin.com/search/%E4%BF%84%E5%A4%96%E9%95%BF%E6%8B%89%E5%A4%AB%E7%BD%97%E5%A4%AB%E6%8A%B5%E8%BE%BE%E7%BE%8E%E5%9B%BD%E8%BF%88%E9%98%BF%E5%AF%86",
+        "https://www.douyin.com/search/%E5%AD%99%E9%A2%96%E8%8E%8E%E8%8E%B7WTT%E9%A6%99%E6%B8%AF%E6%80%BB%E5%86%B3%E8%B5%9B%E5%A5%B3%E5%8D%95%E5%86%A0%E5%86%9B",
+        "https://www.douyin.com/search/%E4%B8%89%E4%B8%AA%E7%BB%B4%E5%BA%A6%E8%AF%BB%E6%87%82%E6%98%8E%E5%B9%B4%E7%BB%8F%E6%B5%8E%E5%B7%A5%E4%BD%9C",
+        "https://www.douyin.com/search/%E7%9B%B4%E5%87%BB%E7%94%98%E8%82%83%E4%BC%9A%E5%AE%81%E5%9C%B0%E9%9C%87%E7%8E%B0%E5%9C%BA",
+        "https://www.douyin.com/search/%E7%9C%9F%E7%9A%84%E6%B2%A1%E6%9C%89%E4%B8%80%E4%B8%AA%E4%BA%BA%E8%A6%81%E5%90%97",
+        "https://www.douyin.com/search/%E5%90%83%E6%9F%9A%E5%AD%90%E8%83%BD%E5%87%8F%E8%82%A5%E5%90%97",
+        "https://www.douyin.com/search/%E9%81%87%E5%88%B0%E4%BA%86%E5%B0%8F%E6%97%B6%E5%80%99%E7%9A%84%E8%87%AA%E5%B7%B1",
+        "https://www.douyin.com/search/%E6%88%91%E7%9A%84%E8%84%91%E8%A2%8B%E4%BD%8F%E7%9D%80%E4%B8%80%E5%BA%A7%E6%B8%B8%E4%B9%90%E5%9B%AD",
+        "https://www.douyin.com/search/%E7%A7%8B%E5%86%AC%E5%A5%B3%E7%94%9F%E7%9A%84%E5%B9%B4%E5%BA%A6%E9%A3%8E%E6%A0%BC%E7%A9%BF%E6%90%AD",
+        "https://www.douyin.com/search/%E6%88%91%E7%9A%84%E5%86%AC%E6%97%A5%E9%9B%AA%E6%99%AF%E5%B7%B2%E4%B8%8A%E7%BA%BF"
       ],
-      "item_count": 45,
+      "item_count": 53,
       "duplicate_count": 0,
       "score": 13.6,
       "importance": 0.16666666666666666,
@@ -248,58 +250,199 @@
       },
       "category": "trendscan",
       "reasons": [
-        "抖音热搜 聚合 45 条"
+        "抖音热搜 聚合 53 条"
       ],
-      "earliest_at": "2026-12-11T04:45:51",
-      "latest_at": "2026-12-11T04:45:51",
+      "earliest_at": "2026-12-14T03:10:15",
+      "latest_at": "2026-12-14T04:45:58",
       "primary_item": {
-        "title": "影之刃零获TGA最佳动作游戏",
-        "url": "https://www.douyin.com/search/%E5%BD%B1%E4%B9%8B%E5%88%83%E9%9B%B6%E8%8E%B7TGA%E6%9C%80%E4%BD%B3%E5%8A%A8%E4%BD%9C%E6%B8%B8%E6%88%8F",
+        "title": "甘肃会宁地震已致39人遇难",
+        "url": "https://www.douyin.com/search/%E7%94%98%E8%82%83%E4%BC%9A%E5%AE%81%E5%9C%B0%E9%9C%87%E5%B7%B2%E8%87%B439%E4%BA%BA%E9%81%87%E9%9A%BE",
         "source": "抖音热搜"
       }
     },
     {
-      "story_id": "trendscan_13",
-      "title": "来开物基地做三天增长实战｜Mini 增长加速营",
-      "url": "https://www.oschina.net/news/504189",
-      "primary_url": "https://www.oschina.net/news/504189",
-      "source": "开源中国",
-      "source_name": "开源中国",
+      "story_id": "trendscan_18",
+      "title": "12年花掉近 40 亿美元，贾跃亭宣布不再造车，转攻具身机器人，造车为何做不下去了？新赛道优势有多大？",
+      "url": "https://www.zhihu.com/question/2115736236908351496",
+      "primary_url": "https://www.zhihu.com/question/2115736236908351496",
+      "source": "知乎热榜",
+      "source_name": "知乎热榜",
       "sources": [
-        "开源中国",
-        "开源中国",
-        "开源中国",
-        "开源中国",
-        "开源中国"
+        "知乎热榜",
+        "知乎热榜",
+        "知乎热榜",
+        "知乎热榜",
+        "知乎热榜"
+      ],
+      "source_count": 5,
+      "source_names": [
+        "知乎热榜",
+        "知乎搜索:机器人",
+        "知乎搜索:人工智能",
+        "知乎搜索:大模型",
+        "知乎搜索:AI"
+      ],
+      "items": [
+        "https://www.zhihu.com/question/2115736236908351496",
+        "https://www.zhihu.com/question/2113287899252891819",
+        "https://www.zhihu.com/question/2115569814114788462",
+        "https://www.zhihu.com/question/2114703051990766102",
+        "https://www.zhihu.com/question/647875854",
+        "https://www.zhihu.com/question/2108308915473625476",
+        "https://www.zhihu.com/question/2112866615469646222",
+        "https://api.zhihu.com/answers/2115546748638777383",
+        "https://www.zhihu.com/pin/2115761481245528603",
+        "https://api.zhihu.com/articles/2108955886676862724",
+        "https://api.zhihu.com/answers/2111078368108077352",
+        "https://api.zhihu.com/answers/2115589382157752052",
+        "https://api.zhihu.com/answers/2114673336970233646",
+        "https://api.zhihu.com/articles/2114736896115074292",
+        "https://www.zhihu.com/question/2114981466127995868",
+        "https://www.zhihu.com/question/2115708293750583412",
+        "https://www.zhihu.com/question/2114401830511965008",
+        "https://www.zhihu.com/question/2115085628043948340",
+        "https://www.zhihu.com/question/2113225323785490771",
+        "https://www.zhihu.com/question/2114668642109617343"
+      ],
+      "item_count": 44,
+      "duplicate_count": 0,
+      "score": 70.55,
+      "importance": 0.8333333333333334,
+      "importance_score": 83,
+      "importance_label": "high",
+      "importance_breakdown": {
+        "source_tier_diversity": 1.0,
+        "multi_source_confirmation": 1.0,
+        "recent_boost": 0.5
+      },
+      "category": "trendscan",
+      "reasons": [
+        "知乎 聚合 44 条"
+      ],
+      "earliest_at": "2026-12-14 03:09:57",
+      "latest_at": "2026-12-14T04:46:17",
+      "primary_item": {
+        "title": "12年花掉近 40 亿美元，贾跃亭宣布不再造车，转攻具身机器人，造车为何做不下去了？新赛道优势有多大？",
+        "url": "https://www.zhihu.com/question/2115736236908351496",
+        "source": "知乎热榜"
+      }
+    },
+    {
+      "story_id": "trendscan_25",
+      "title": "公告自115年12月1日起CCC0301.92.20.10-9「鰻線（白鰻線）（每公斤5000尾以上）」等3項貨品增列輸出規定代號「441」，並列入「海關協助查核輸出貨品表」。",
+      "url": "https://www.trade.gov.tw/Pages/Detail.aspx?nodeID=39&pid=822646&dl_DateRange=all&txt_SD=&txt_ED=&txt_Keyword=&pageindex=2&history=",
+      "primary_url": "https://www.trade.gov.tw/Pages/Detail.aspx?nodeID=39&pid=822646&dl_DateRange=all&txt_SD=&txt_ED=&txt_Keyword=&pageindex=2&history=",
+      "source": "台湾·國際貿易署 公告（繁体）",
+      "source_name": "台湾·國際貿易署 公告（繁体）",
+      "sources": [
+        "台湾·國際貿易署 公告（繁体）",
+        "EAEU·欧亚经济委员会文件登记库（俄语）",
+        "EAEU·欧亚经济委员会文件登记库（俄语）",
+        "印度·外贸总局 DGFT（Notification / Public Notice）",
+        "印度·外贸总局 DGFT（Notification / Public Notice）"
+      ],
+      "source_count": 12,
+      "source_names": [
+        "台湾·國際貿易署 公告（繁体）",
+        "EAEU·欧亚经济委员会文件登记库（俄语）",
+        "印度·外贸总局 DGFT（Notification / Public Notice）",
+        "欧盟·EUR-Lex 官方公报 OJ L（英语，CELLAR SPARQL）",
+        "泰国·国际贸易谈判厅 DTN（泰语）",
+        "韩国·产业通商资源部 MOTIE（韩语）",
+        "印尼·检疫局 BARANTIN（印尼语）",
+        "台湾·關務署 業務公告（繁体）",
+        "日本·METI ニュースリリース（日语）",
+        "墨西哥·DOF 官方日报（西语）",
+        "Federal Register（贸易/海关/出口管制）",
+        "商务部·对外贸易政策发布"
+      ],
+      "items": [
+        "https://www.trade.gov.tw/Pages/Detail.aspx?nodeID=39&pid=822646&dl_DateRange=all&txt_SD=&txt_ED=&txt_Keyword=&pageindex=2&history=",
+        "https://docs.eaeunion.org/documents/463/11089/",
+        "https://docs.eaeunion.org/documents/463/11088/",
+        "https://content.dgft.gov.in/Website/dgftprod/a648e4de-2f0c-4465-b1d7-28d503665321/Public%20Notice%20No-44%20(2).pdf",
+        "https://content.dgft.gov.in/Website/dgftprod/f134410a-4c01-4324-aace-fc0503d1b733/Notification%20No-54%20(1).pdf",
+        "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=OJ:L_202602713",
+        "https://www.dtn.go.th/th/content/category/detail/id/22/iid/15182",
+        "https://www.dtn.go.th/th/content/category/detail/id/22/iid/15181",
+        "https://www.motie.go.kr/kor/article/ATCL3f49a5a8c/172536/view",
+        "https://karantinaindonesia.go.id/berita/damar-mata-kucing-lampung-tembus-10-negara-16-ton-senilai-rp1-miliar-diekspor",
+        "https://karantinaindonesia.go.id/berita/ekspor-tepung-tapioka-sultra-tembus-rp72-miliar-barantin-perkuat-daya-saing-umkm",
+        "https://web.customs.gov.tw/taipei/singlehtml/84?cntId=baa110f4cf854b789aa608a6b31b0120",
+        "https://web.customs.gov.tw/keelung/singlehtml/180?cntId=454038042c194522a523a771fdcebff5",
+        "https://web.customs.gov.tw/keelung/singlehtml/180?cntId=a9c2c611537a48b5b87645f1b5c3a8ec",
+        "/singlehtml/698?cntId=da08854f9a584f3a8e2bd20d01267aff",
+        "https://www.trade.gov.tw/Pages/Detail.aspx?nodeID=39&pid=822939&dl_DateRange=all&txt_SD=&txt_ED=&txt_Keyword=&pageindex=1&history=",
+        "https://www.trade.gov.tw/Pages/Detail.aspx?nodeID=39&pid=822961&dl_DateRange=all&txt_SD=&txt_ED=&txt_Keyword=&pageindex=1&history=",
+        "https://www.meti.go.jp/press/2026/12/20261211002.html",
+        "https://dof.gob.mx/nota_detalle.php?codigo=5807527&fecha=14/12/2026",
+        "https://dof.gob.mx/nota_detalle.php?codigo=5807545&fecha=14/12/2026"
+      ],
+      "item_count": 42,
+      "duplicate_count": 0,
+      "score": 85.0,
+      "importance": 1.0,
+      "importance_score": 100,
+      "importance_label": "high",
+      "importance_breakdown": {
+        "source_tier_diversity": 1.0,
+        "multi_source_confirmation": 1.0,
+        "recent_boost": 0.5
+      },
+      "category": "trendscan",
+      "reasons": [
+        "25 聚合 42 条"
+      ],
+      "earliest_at": "2026-01-01",
+      "latest_at": "2026-12-01",
+      "primary_item": {
+        "title": "公告自115年12月1日起CCC0301.92.20.10-9「鰻線（白鰻線）（每公斤5000尾以上）」等3項貨品增列輸出規定代號「441」，並列入「海關協助查核輸出貨品表」。",
+        "url": "https://www.trade.gov.tw/Pages/Detail.aspx?nodeID=39&pid=822646&dl_DateRange=all&txt_SD=&txt_ED=&txt_Keyword=&pageindex=2&history=",
+        "source": "台湾·國際貿易署 公告（繁体）"
+      }
+    },
+    {
+      "story_id": "trendscan_05",
+      "title": "Processing a 10-billion-pixel picture: How the Roman Space Telescope's gorgeous images are made",
+      "url": "https://www.space.com/astronomy/processing-a-10-billion-pixel-picture-how-the-roman-space-telescopes-gorgeous-images-are-made",
+      "primary_url": "https://www.space.com/astronomy/processing-a-10-billion-pixel-picture-how-the-roman-space-telescopes-gorgeous-images-are-made",
+      "source": "Space.com",
+      "source_name": "Space.com",
+      "sources": [
+        "Space.com",
+        "Space.com",
+        "Space.com",
+        "Space.com",
+        "Space.com"
       ],
       "source_count": 4,
       "source_names": [
-        "开源中国",
-        "The New Stack",
-        "CNCF Blog",
-        "SD Times"
+        "Space.com",
+        "Ars Technica Space",
+        "NASA News",
+        "Space News"
       ],
       "items": [
-        "https://www.oschina.net/news/504189",
-        "https://www.oschina.net/news/504190",
-        "https://www.oschina.net/news/504191",
-        "https://www.oschina.net/news/504192",
-        "https://www.oschina.net/news/504194/openrouter-ai-state-of-ai-2026",
-        "https://www.oschina.net/news/504197",
-        "https://www.oschina.net/news/504198/how-much-water-and-electricity-does-ai-use",
-        "https://thenewstack.io/proton-lumo-code-privacy/",
-        "https://www.cncf.io/blog/2026/12/10/federated-anchors-simplifying-linkerd-multicluster-trust-and-certificate-rotation/",
-        "https://www.cncf.io/blog/2026/12/10/more-than-fake-nodes-who-uses-kwok-and-how/",
-        "https://thenewstack.io/yugabyte-postgres-ai-agents/",
-        "https://thenewstack.io/ai-agents-outpacing-testing/",
-        "https://www.oschina.net/news/504199",
-        "https://thenewstack.io/own-the-code-agents-write/",
-        "https://thenewstack.io/qwen4-qwen38-coding-comparison/",
-        "https://thenewstack.io/claude-code-bun-aot/",
-        "https://thenewstack.io/vespa-ai-agent-search/",
-        "https://www.oschina.net/news/504200",
-        "https://thenewstack.io/relevance-is-your-moat/",
-        "https://thenewstack.io/ai-rewriting-open-source/"
+        "https://www.space.com/astronomy/processing-a-10-billion-pixel-picture-how-the-roman-space-telescopes-gorgeous-images-are-made",
+        "https://www.space.com/space-exploration/satellites/wow-japanese-space-junk-probe-gets-within-50-feet-of-discarded-rocket-body-video",
+        "https://www.space.com/entertainment/space-movies-shows/how-to-watch-dune-part-one-and-two-online-stream-the-denis-villeneuve-sci-fi-films-from-anywhere",
+        "https://www.space.com/entertainment/space-games/every-space-and-sci-fi-game-at-the-game-awards-2026",
+        "https://www.space.com/space-exploration/launches-spacecraft/spacex-falcon-9-launch-classified-spy-satellite-nrol-53",
+        "https://www.space.com/stargazing/skywatching-kit/this-next-gen-holographic-3d-star-projector-took-me-on-a-journey-to-the-far-reaches-of-the-universe-my-full-review",
+        "https://www.space.com/astronomy/earth/europa-clipper-probe-looks-back-at-earth-on-its-way-to-jupiter-system-space-photo-of-the-day-for-dec-11-2026",
+        "https://www.space.com/space-exploration/voyager/nasas-voyager-1-probe-phones-home-from-interstellar-space-after-4-weeks-of-silence",
+        "https://arstechnica.com/science/2026/12/we-may-have-spotted-the-first-exomoons/",
+        "https://arstechnica.com/culture/2026/12/mosquitoes-seem-to-have-a-taste-for-people-who-party-hard/",
+        "https://www.space.com/astronomy/black-holes/not-guilty-black-holes-may-not-kill-their-galaxies-after-all",
+        "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/aircraft-translations/",
+        "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/aircraft-motion-newtons-first-law/",
+        "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/falling-object-with-air-resistance/",
+        "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/free-fall-without-air-resistance/",
+        "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/motion-of-free-falling-object/",
+        "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/basic-object-motion/",
+        "https://www.space.com/stargazing/meteor-showers/watch-the-geminid-meteor-shower-peak-online-with-these-free-livestreams",
+        "https://www.space.com/space-exploration/human-spaceflight/hannukah-in-space-nasa-astronaut-spins-a-dreidel-aboard-the-international-space-station-video",
+        "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/historical-wind-tunnel-gallery/"
       ],
       "item_count": 35,
       "duplicate_count": 0,
@@ -314,63 +457,64 @@
       },
       "category": "trendscan",
       "reasons": [
-        "基础软件与工业软件 聚合 35 条"
+        "商业航天 聚合 35 条"
       ],
-      "earliest_at": "2026-12-11T03:15:56",
-      "latest_at": "2026-12-10T05:52:37",
+      "earliest_at": "2026-12-13T16:59:26",
+      "latest_at": "2026-12-11T11:00:00",
       "primary_item": {
-        "title": "来开物基地做三天增长实战｜Mini 增长加速营",
-        "url": "https://www.oschina.net/news/504189",
-        "source": "开源中国"
+        "title": "Processing a 10-billion-pixel picture: How the Roman Space Telescope's gorgeous images are made",
+        "url": "https://www.space.com/astronomy/processing-a-10-billion-pixel-picture-how-the-roman-space-telescopes-gorgeous-images-are-made",
+        "source": "Space.com"
       }
     },
     {
-      "story_id": "trendscan_23",
-      "title": "An AI Startup Is Enlisting Robots to Break China’s Grip on Manufacturing",
-      "url": "https://www.wired.com/story/black-forest-labs-acquires-mimic-robotics/",
-      "primary_url": "https://www.wired.com/story/black-forest-labs-acquires-mimic-robotics/",
-      "source": "Wired AI",
-      "source_name": "Wired AI",
+      "story_id": "trendscan_13",
+      "title": "LinkAndroid v2.7.0 投屏不再中断，AI 会话可查过程日志",
+      "url": "https://www.oschina.net/news/504212",
+      "primary_url": "https://www.oschina.net/news/504212",
+      "source": "开源中国",
+      "source_name": "开源中国",
       "sources": [
-        "Wired AI",
-        "Wired AI",
-        "Unite.AI",
-        "Wired AI",
-        "Unite.AI"
+        "开源中国",
+        "开源中国",
+        "开源中国",
+        "开源中国",
+        "开源中国"
       ],
-      "source_count": 3,
+      "source_count": 4,
       "source_names": [
-        "Wired AI",
-        "Unite.AI",
-        "Astral Codex Ten"
+        "开源中国",
+        "CNCF Blog",
+        "The New Stack",
+        "SD Times"
       ],
       "items": [
-        "https://www.wired.com/story/black-forest-labs-acquires-mimic-robotics/",
-        "https://www.wired.com/story/flora-ai-ivy-agent/",
-        "https://www.unite.ai/google-expands-geminis-connected-app-catalog-with-seven-integrations/",
-        "https://www.wired.com/story/great-the-robots-are-speaking-in-tongues-now/",
-        "https://www.unite.ai/cox-automotive-unveils-dealer-data-links-for-claude-and-chatgpt/",
-        "https://www.unite.ai/us-air-force-limits-platform-one-access-after-chinese-code-findings/",
-        "https://www.unite.ai/perplexity-adds-chromium-browser-control-to-its-agent-api/",
-        "https://www.unite.ai/aws-brings-sagemaker-ai-assets-and-lineage-to-glue-data-catalog/",
-        "https://www.unite.ai/getty-images-loses-uk-copyright-appeal-over-model-weights/",
-        "https://www.unite.ai/nvidia-details-72-public-datasets-behind-nemotron-model-training/",
-        "https://www.unite.ai/nvidia-plans-to-retain-ownership-of-ai-systems-at-smaller-clouds/",
-        "https://www.unite.ai/aws-adds-persistent-failure-tracking-to-amazon-bedrock-agentcore/",
-        "https://www.unite.ai/gojiberry-4-million-seed-ai-sales-agent/",
-        "https://www.unite.ai/gastro-health-deploys-openevidence-across-150-us-locations/",
-        "https://www.unite.ai/anthropic-ends-claude-duet-research-preview-and-removes-waitlist/",
-        "https://www.unite.ai/amazon-plans-mobile-ai-devices-with-a-more-proactive-alexa/",
-        "https://www.wired.com/story/the-nvidia-scandal-is-reshaping-the-chipmakers-business-model/",
-        "https://www.unite.ai/tollbit-lets-ai-agents-complete-tasks-on-10-000-plus-agent-sites/",
-        "https://www.unite.ai/supported-voice-assistant-apps-can-now-appear-on-homeview-27-3/",
-        "https://www.unite.ai/openai-benchmarks-gpt-6-2-astra-on-molecular-reconstruction/"
+        "https://www.oschina.net/news/504212",
+        "https://www.oschina.net/news/504213",
+        "https://www.oschina.net/news/504217",
+        "https://www.oschina.net/news/504218",
+        "https://www.oschina.net/news/504219",
+        "https://www.oschina.net/news/504222",
+        "https://www.oschina.net/news/504225",
+        "https://www.oschina.net/news/504228",
+        "https://www.cncf.io/blog/2026/12/11/how-to-trace-multi-stage-ai-agent-workflows-with-opentelemetry/",
+        "https://thenewstack.io/curated-hardened-container-images/",
+        "https://thenewstack.io/ai-generated-tests-false-passes/",
+        "https://thenewstack.io/vercel-us-inference-chinese-models/",
+        "https://thenewstack.io/cloudflare-infire-inference-engine/",
+        "https://thenewstack.io/trace-act-chinese-open-weight/",
+        "https://thenewstack.io/openai-gpt-6-3-astra/",
+        "https://sdtimes.com/softwaredev/three-laws-of-programming-definitely-arent-enough/",
+        "https://sdtimes.com/ai/openai-unveils-gpt-6-3-astra-a-faster-smarter-ai-partner-for-complex-work/",
+        "https://thenewstack.io/nextlm-restricts-nemotron-ranking/",
+        "https://sdtimes.com/mobile/how-iot-apps-landed-on-the-island-of-misfit-toys/",
+        "https://www.oschina.net/news/504237"
       ],
-      "item_count": 32,
+      "item_count": 33,
       "duplicate_count": 0,
-      "score": 42.5,
-      "importance": 0.5,
-      "importance_score": 50,
+      "score": 56.1,
+      "importance": 0.6666666666666666,
+      "importance_score": 66,
       "importance_label": "medium",
       "importance_breakdown": {
         "source_tier_diversity": 1.0,
@@ -379,131 +523,65 @@
       },
       "category": "trendscan",
       "reasons": [
-        "23 聚合 32 条"
+        "基础软件与工业软件 聚合 33 条"
       ],
-      "earliest_at": "2026-12-11T03:11:03",
-      "latest_at": "2026-12-10T08:00:00",
+      "earliest_at": "2026-12-14T02:47:46",
+      "latest_at": "2026-12-11T05:13:43",
       "primary_item": {
-        "title": "An AI Startup Is Enlisting Robots to Break China’s Grip on Manufacturing",
-        "url": "https://www.wired.com/story/black-forest-labs-acquires-mimic-robotics/",
-        "source": "Wired AI"
+        "title": "LinkAndroid v2.7.0 投屏不再中断，AI 会话可查过程日志",
+        "url": "https://www.oschina.net/news/504212",
+        "source": "开源中国"
       }
     },
     {
-      "story_id": "trendscan_18",
-      "title": "男子上班时间取奶茶摔骨裂，申请工伤被拒，人社局称奶茶非「必需的基本生理需要」，有道理吗？该算工伤吗？",
-      "url": "https://www.zhihu.com/question/2114364810188084083",
-      "primary_url": "https://www.zhihu.com/question/2114364810188084083",
-      "source": "知乎热榜",
-      "source_name": "知乎热榜",
+      "story_id": "trendscan_23",
+      "title": "The AI Avalanche Continues to Sweep Over Math",
+      "url": "https://www.quantamagazine.org/the-ai-avalanche-continues-to-sweep-over-math-20261211/",
+      "primary_url": "https://www.quantamagazine.org/the-ai-avalanche-continues-to-sweep-over-math-20261211/",
+      "source": "Quanta Magazine",
+      "source_name": "Quanta Magazine",
       "sources": [
-        "知乎热榜",
-        "知乎热榜",
-        "知乎热榜",
-        "知乎热榜",
-        "知乎热榜"
+        "Quanta Magazine",
+        "Unite.AI",
+        "Unite.AI",
+        "Unite.AI",
+        "Unite.AI"
       ],
-      "source_count": 1,
+      "source_count": 5,
       "source_names": [
-        "知乎热榜"
+        "Quanta Magazine",
+        "Unite.AI",
+        "MIT Technology Review (AI)",
+        "Astral Codex Ten",
+        "Wired AI"
       ],
       "items": [
-        "https://www.zhihu.com/question/2114364810188084083",
-        "https://www.zhihu.com/question/2114620563402650464",
-        "https://www.zhihu.com/question/2114655328629551593",
-        "https://www.zhihu.com/question/2108932831141258721",
-        "https://www.zhihu.com/question/2113772134317278906",
-        "https://www.zhihu.com/question/2111297818770010754",
-        "https://www.zhihu.com/question/2113569864786957188",
-        "https://www.zhihu.com/question/2114323739173320127",
-        "https://www.zhihu.com/question/2114328287409467941",
-        "https://www.zhihu.com/question/2113212514574005607",
-        "https://www.zhihu.com/question/2114493683508835707",
-        "https://www.zhihu.com/question/2114315371897436119",
-        "https://www.zhihu.com/question/2114295966706700752",
-        "https://www.zhihu.com/question/2112675521561638816",
-        "https://www.zhihu.com/question/2114289504978728775",
-        "https://www.zhihu.com/question/2114360448929764263",
-        "https://www.zhihu.com/question/2113961965425055731",
-        "https://www.zhihu.com/question/2114636953568141725",
-        "https://www.zhihu.com/question/2113713744870166806",
-        "https://www.zhihu.com/question/2111835959717270661"
+        "https://www.quantamagazine.org/the-ai-avalanche-continues-to-sweep-over-math-20261211/",
+        "https://www.unite.ai/agentic-ai-tax-payments/",
+        "https://www.unite.ai/delightful-ai-raises-12-5m-seed-to-turn-private-records-into-ai-training/",
+        "https://www.unite.ai/matt-biringer-co-founder-and-ceo-of-north-cloud-interview-series/",
+        "https://www.unite.ai/cerebras-starts-limited-cloud-preview-for-inkling-2-small/",
+        "https://www.technologyreview.com/2026/12/11/1152208/why-dim-software-factories-are-the-way-forward/",
+        "https://www.unite.ai/allegheny-health-network-adds-24-da-vinci-5-surgical-robots/",
+        "https://www.unite.ai/us-officials-discuss-ai-soft-nationalization-amid-clearance-hurdles/",
+        "https://www.unite.ai/oura-closes-counsel-health-deal-to-connect-ai-guidance-with-physicians/",
+        "https://www.unite.ai/openai-launches-gpt-6-3-astra-with-native-audio-and-video-perception/",
+        "https://www.unite.ai/tom-brown-pledges-anthropic-shares-to-nearly-20-million-children/",
+        "https://www.unite.ai/senate-advances-bill-to-let-president-appoint-copyright-chief/",
+        "https://www.unite.ai/maryland-mobilizes-national-guard-for-cyber-incidents-it-attributes-to-ai/",
+        "https://www.unite.ai/waters-seeks-sec-probe-of-nvidias-reinstatement-of-jensen-huang/",
+        "https://www.astralcodexten.com/p/questionable-metaphors",
+        "https://www.unite.ai/thinking-machines-lab-shares-pre-assistant-checkpoint-for-research/",
+        "https://www.unite.ai/trump-orders-civilian-agencies-to-use-si-for-cybersecurity/",
+        "https://www.wired.com/story/whatsapp-launches-a-scam-alert-tool-heres-how-it-works-and-how-to-turn-it-on/",
+        "https://www.wired.com/story/kernel-panic-jen-easterly-ai-encryption-security/",
+        "https://www.unite.ai/ai-media-in-2027-localization-becomes-part-of-production/"
       ],
-      "item_count": 30,
+      "item_count": 31,
       "duplicate_count": 0,
-      "score": 13.6,
-      "importance": 0.16666666666666666,
-      "importance_score": 16,
-      "importance_label": "low",
-      "importance_breakdown": {
-        "source_tier_diversity": 0.3333333333333333,
-        "multi_source_confirmation": 1.0,
-        "recent_boost": 0.5
-      },
-      "category": "trendscan",
-      "reasons": [
-        "知乎 聚合 30 条"
-      ],
-      "earliest_at": "2026-12-11T04:46:07",
-      "latest_at": "2026-12-11T04:46:07",
-      "primary_item": {
-        "title": "男子上班时间取奶茶摔骨裂，申请工伤被拒，人社局称奶茶非「必需的基本生理需要」，有道理吗？该算工伤吗？",
-        "url": "https://www.zhihu.com/question/2114364810188084083",
-        "source": "知乎热榜"
-      }
-    },
-    {
-      "story_id": "trendscan_25",
-      "title": "Notification No. 53/2026-27 — Extension of Minimum Import Price (MIP) Condition of specific items covered under Chapter 29 of ITC HS, 2022, Schedule -I (Import Policy)- regarding.",
-      "url": "https://content.dgft.gov.in/Website/dgftprod/173e0807-22e7-4b88-adaf-fae66bd67791/Notification%2053%20in%20english_0001.pdf",
-      "primary_url": "https://content.dgft.gov.in/Website/dgftprod/173e0807-22e7-4b88-adaf-fae66bd67791/Notification%2053%20in%20english_0001.pdf",
-      "source": "印度·外贸总局 DGFT（Notification / Public Notice）",
-      "source_name": "印度·外贸总局 DGFT（Notification / Public Notice）",
-      "sources": [
-        "印度·外贸总局 DGFT（Notification / Public Notice）",
-        "印度·外贸总局 DGFT（Notification / Public Notice）",
-        "欧盟·EUR-Lex 官方公报 OJ L（英语，CELLAR SPARQL）",
-        "欧盟·EUR-Lex 官方公报 OJ L（英语，CELLAR SPARQL）",
-        "欧盟·EUR-Lex 官方公报 OJ L（英语，CELLAR SPARQL）"
-      ],
-      "source_count": 8,
-      "source_names": [
-        "印度·外贸总局 DGFT（Notification / Public Notice）",
-        "欧盟·EUR-Lex 官方公报 OJ L（英语，CELLAR SPARQL）",
-        "泰国·国际贸易谈判厅 DTN（泰语）",
-        "印尼·检疫局 BARANTIN（印尼语）",
-        "越南·政府法规库（越南语）",
-        "印度·DGTR 贸易救济总局（反倾销 / 反补贴 / 保障措施）",
-        "韩国·产业通商资源部 MOTIE（韩语）",
-        "Federal Register（贸易/海关/出口管制）"
-      ],
-      "items": [
-        "https://content.dgft.gov.in/Website/dgftprod/173e0807-22e7-4b88-adaf-fae66bd67791/Notification%2053%20in%20english_0001.pdf",
-        "https://content.dgft.gov.in/Website/dgftprod/8083fa37-246f-4ecd-8460-5f08e72fb711/Notification%20no.%2052%20English_0001.pdf",
-        "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=OJ:L_202691055",
-        "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=OJ:L_202602724",
-        "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=OJ:L_202602702",
-        "https://www.dtn.go.th/th/content/category/detail/id/22/iid/15179",
-        "https://www.dtn.go.th/th/content/category/detail/id/22/iid/15178",
-        "https://karantinaindonesia.go.id/berita/sebanyak-15-kg-kuskus-beku-tanpa-dokumen-ditahan-di-ambon-karantina-soroti-risiko-penyakit",
-        "https://vanban.chinhphu.vn/?pageid=27160&docid=220566",
-        "https://vanban.chinhphu.vn/?pageid=27160&docid=220570",
-        "https://dgtr.gov.in/sites/default/files/2026-12/Notice_Alu_Extrusion_PUC_PCN_Second_Extension (1).pdf",
-        "https://www.motie.go.kr/kor/article/ATCL3f49a5a8c/172528/view",
-        "https://karantinaindonesia.go.id/berita/ikan-hias-desa-jampang-tembus-3-negara-karding-harus-jadi-role-model-desa-ekspor",
-        "https://karantinaindonesia.go.id/berita/lepas-ekspor-ikan-hias-rp964-miliar-karding-kaji-pembebasan-tarif-karantina-umkm-mikro",
-        "https://vanban.chinhphu.vn/?pageid=27160&docid=220551",
-        "https://vanban.chinhphu.vn/?pageid=27160&docid=220567",
-        "https://www.federalregister.gov/documents/2026/12/10/2026-25127/certain-low-speed-personal-transportation-vehicles-from-the-peoples-republic-of-china-notice-of",
-        "https://www.federalregister.gov/documents/2026/12/10/2026-25126/silicomanganese-from-india-final-results-of-antidumping-duty-administrative-review-2024-2025",
-        "https://www.federalregister.gov/documents/2026/12/10/2026-25121/certain-shopping-carts-and-parts-thereof-from-the-peoples-republic-of-china-initiation-of",
-        "https://www.federalregister.gov/documents/2026/12/10/2026-25119/certain-steel-racks-and-parts-thereof-from-the-peoples-republic-of-china-preliminary-results-and"
-      ],
-      "item_count": 30,
-      "duplicate_count": 0,
-      "score": 85.0,
-      "importance": 1.0,
-      "importance_score": 100,
+      "score": 70.55,
+      "importance": 0.8333333333333334,
+      "importance_score": 83,
       "importance_label": "high",
       "importance_breakdown": {
         "source_tier_diversity": 1.0,
@@ -512,121 +590,58 @@
       },
       "category": "trendscan",
       "reasons": [
-        "25 聚合 30 条"
+        "23 聚合 31 条"
       ],
-      "earliest_at": "2026-12-10",
-      "latest_at": "2026-11-30",
+      "earliest_at": "2026-12-14T03:19:03",
+      "latest_at": "2026-12-11T16:15:03",
       "primary_item": {
-        "title": "Notification No. 53/2026-27 — Extension of Minimum Import Price (MIP) Condition of specific items covered under Chapter 29 of ITC HS, 2022, Schedule -I (Import Policy)- regarding.",
-        "url": "https://content.dgft.gov.in/Website/dgftprod/173e0807-22e7-4b88-adaf-fae66bd67791/Notification%2053%20in%20english_0001.pdf",
-        "source": "印度·外贸总局 DGFT（Notification / Public Notice）"
-      }
-    },
-    {
-      "story_id": "trendscan_05",
-      "title": "A Wet Turnaround for the Four Corners",
-      "url": "https://science.nasa.gov/earth/earth-observatory/a-wet-turnaround-for-the-four-corners/",
-      "primary_url": "https://science.nasa.gov/earth/earth-observatory/a-wet-turnaround-for-the-four-corners/",
-      "source": "NASA News",
-      "source_name": "NASA News",
-      "sources": [
-        "NASA News",
-        "NASA News",
-        "Space.com",
-        "Space.com",
-        "NASA News"
-      ],
-      "source_count": 4,
-      "source_names": [
-        "NASA News",
-        "Space.com",
-        "Space News",
-        "Ars Technica Space"
-      ],
-      "items": [
-        "https://science.nasa.gov/earth/earth-observatory/a-wet-turnaround-for-the-four-corners/",
-        "https://science.nasa.gov/image-article/apod-2026-december-10-toward-the-galactic-center-with-roman/",
-        "https://www.space.com/astronomy/dwarf-planets/claude-ai-discovered-a-possible-dwarf-planet-hiding-in-public-data-in-just-5-hours",
-        "https://www.space.com/stargazing/meteor-showers/the-geminid-meteor-shower-is-a-cosmic-mystery-and-its-days-may-be-numbered",
-        "https://www.nasa.gov/centers-and-facilities/langley/nasas-hicam-project-advances-aircraft-manufacturing-technologies/",
-        "https://www.space.com/stargazing/astrophotography/chinas-space-station-photobombs-jupiter-space-photo-of-the-day-for-dec-10-2026",
-        "https://spacenews.com/a-new-test-for-space-force-acquisition/",
-        "https://arstechnica.com/science/2026/12/the-us-needs-rare-earth-minerals-this-startup-has-a-cleaner-way-to-get-them/",
-        "https://spacenews.com/space-force-targets-budget-and-procurement-rules-in-next-phase-of-reforms/",
-        "https://www.space.com/astronomy/sun/monster-solar-storms-may-be-triggered-by-colliding-sunspots-study-suggests",
-        "https://www.nasa.gov/image-article/replica-spacesuit-at-embassy-of-italy/",
-        "https://www.nasa.gov/missions/station/iss-research/nasas-space-station-research-advances-future-moon-mars-infrastructure/",
-        "https://www.space.com/astronomy/exoplanets/james-webb-space-telescope-discovers-some-planets-might-flare-like-stars-were-seeing-a-lot-of-things-that-weve-never-seen-before",
-        "https://www.space.com/stargazing/skywatching-kit/is-canons-mirrorless-video-camera-a-stellar-choice-for-astrophotography",
-        "https://www.space.com/entertainment/galileo-the-musical-neil-degrasse-tyson-says-i-wept-during-emotional-telescope-scene",
-        "https://www.space.com/space-exploration/on-this-day-in-space-december-10-2026",
-        "https://www.space.com/space-exploration/launches-spacecraft/10-000-starship-launches-per-year-audacious-cadence-wont-affect-air-travel-spacex-says",
-        "https://www.space.com/astronomy/galaxies/the-mystery-of-a-distant-dead-galaxy-deepens-as-its-cause-of-death-is-called-into-question",
-        "https://www.space.com/entertainment/space-movies-shows/spaceballs-the-new-one-20-movie-references-and-callbacks-we-spotted-in-the-hilarious-new-trailer",
-        "https://science.nasa.gov/get-involved/citizen-science/1000-nasa-volunteers-have-co-authored-scientific-papers/"
-      ],
-      "item_count": 20,
-      "duplicate_count": 0,
-      "score": 56.1,
-      "importance": 0.6666666666666666,
-      "importance_score": 66,
-      "importance_label": "medium",
-      "importance_breakdown": {
-        "source_tier_diversity": 1.0,
-        "multi_source_confirmation": 1.0,
-        "recent_boost": 0.5
-      },
-      "category": "trendscan",
-      "reasons": [
-        "商业航天 聚合 20 条"
-      ],
-      "earliest_at": "2026-12-10T22:55:00",
-      "latest_at": "2026-12-10T05:01:00",
-      "primary_item": {
-        "title": "A Wet Turnaround for the Four Corners",
-        "url": "https://science.nasa.gov/earth/earth-observatory/a-wet-turnaround-for-the-four-corners/",
-        "source": "NASA News"
+        "title": "The AI Avalanche Continues to Sweep Over Math",
+        "url": "https://www.quantamagazine.org/the-ai-avalanche-continues-to-sweep-over-math-20261211/",
+        "source": "Quanta Magazine"
       }
     },
     {
       "story_id": "trendscan_04",
-      "title": "Global energy storage cost reductions slow sharply in 2026 as lithium-ion prices rise: BNEF",
-      "url": "https://www.energy-storage.news/global-energy-storage-cost-reductions-slow-sharply-in-2026-as-lithium-ion-prices-rise-bnef/",
-      "primary_url": "https://www.energy-storage.news/global-energy-storage-cost-reductions-slow-sharply-in-2026-as-lithium-ion-prices-rise-bnef/",
+      "title": "CATL opens 6.9GWh battery cell factory in Indonesia serving EV and BESS markets",
+      "url": "https://www.energy-storage.news/catl-opens-6-9gwh-battery-cell-factory-in-indonesia-serving-ev-and-bess-markets/",
+      "primary_url": "https://www.energy-storage.news/catl-opens-6-9gwh-battery-cell-factory-in-indonesia-serving-ev-and-bess-markets/",
       "source": "Energy Storage News",
       "source_name": "Energy Storage News",
       "sources": [
         "Energy Storage News",
-        "PV Magazine",
         "Energy Storage News",
         "Energy Storage News",
-        "PV Magazine"
+        "ScienceDaily Energy",
+        "Energy Storage News"
       ],
       "source_count": 3,
       "source_names": [
         "Energy Storage News",
-        "PV Magazine",
-        "ScienceDaily Energy"
+        "ScienceDaily Energy",
+        "PV Magazine"
       ],
       "items": [
-        "https://www.energy-storage.news/global-energy-storage-cost-reductions-slow-sharply-in-2026-as-lithium-ion-prices-rise-bnef/",
-        "https://www.pv-magazine.com/2026/12/10/nicaragua-targets-100-mw-of-battery-storage-capacity-by-june-2027/",
-        "https://www.energy-storage.news/amea-power-closes-financing-for-egypts-first-standalone-battery-storage-projects/",
-        "https://www.energy-storage.news/kyon-starts-building-200mwh-battery-in-germany-alight-building-60mwh-in-finland/",
-        "https://www.pv-magazine.com/2026/12/10/german-study-puts-co-located-battery-revenues-within-4-of-standalone/",
-        "https://www.pv-magazine.com/2026/12/10/masdar-inks-ppa-for-400-mw-floating-pv-project-in-malaysia/",
-        "https://www.pv-magazine.com/2026/12/10/swiss-manufacturer-installs-115-kwp-adaptive-solar-facade-at-new-factory/",
-        "https://www.energy-storage.news/utility-ppc-group-brings-greeces-first-4-hour-duration-large-scale-bess-online/",
-        "https://www.pv-magazine.com/2026/12/10/eu-targets-solar-inverters-in-push-to-cut-high-risk-dependencies/",
-        "https://www.pv-magazine.com/2026/12/10/chile-receives-11-bids-in-2-6-twh-annual-electricity-tender-2/",
-        "https://www.pv-magazine.com/2026/12/10/australias-edify-energy-wins-3-8-gwh-across-state-tenders/",
-        "https://www.sciencedaily.com/releases/2026/12/261209235651.htm",
-        "https://www.energy-storage.news/otero-county-approves-up-to-us468-million-in-bonds-for-two-nextera-bess-projects-in-new-mexico/",
-        "https://www.pv-magazine.com/2026/12/10/masdar-secures-0-02485-kwh-tariff-for-dubai-solar-plus-storage-project/",
-        "https://www.pv-magazine.com/2026/12/10/rystad-forecasts-159-gw-of-new-battery-storage-and-462-gw-of-solar-in-2027/",
-        "https://www.pv-magazine.com/2026/12/10/publishers-pick-building-a-global-brand/"
+        "https://www.energy-storage.news/catl-opens-6-9gwh-battery-cell-factory-in-indonesia-serving-ev-and-bess-markets/",
+        "https://www.energy-storage.news/saft-signs-200mwh-battery-storage-supply-deal-in-japan-with-rs-asset-advisors/",
+        "https://www.energy-storage.news/new-york-power-authority-targets-2-8gw-of-new-battery-storage-in-draft-strategic-plan/",
+        "https://www.sciencedaily.com/releases/2026/12/261210215145.htm",
+        "https://www.energy-storage.news/from-macse-to-merchant-how-italian-bess-industry-has-matured-through-the-cold-shower-of-state-backed-auctions/",
+        "https://www.pv-magazine.com/2026/12/11/chinese-pv-industry-brief-pv-exports-up-16-9-as-output-falls/",
+        "https://www.pv-magazine.com/2026/12/11/eu-cross-border-tender-backs-eight-solar-projects-in-finland-bulgaria/",
+        "https://www.pv-magazine.com/2026/12/11/sri-lanka-plans-1-2-gw-of-batteries-as-storage-bid-drops-11/",
+        "https://www.pv-magazine.com/2026/12/11/projects-rapid-rollout/",
+        "https://www.pv-magazine.com/2026/12/12/tracker-evolution/",
+        "https://www.pv-magazine.com/2026/12/12/spain-allocates-e581-million-to-722-renewable-energy-projects/",
+        "https://www.pv-magazine.com/2026/12/12/france-considers-25-mw-grid-connections-for-hybrid-solar-and-storage/",
+        "https://www.pv-magazine.com/2026/12/12/agradiance-uses-ai-to-map-284-gw-of-global-agrivoltaics-capacity-launches-web-tool/",
+        "https://www.pv-magazine.com/2026/12/12/greece-passes-law-letting-households-businesses-share-renewable-power/",
+        "https://www.pv-magazine.com/2026/12/12/the-hydrogen-stream-reolum-selects-eh2-for-200-mw-electrolyzer-in-spain/",
+        "https://www.sciencedaily.com/releases/2026/12/261209235654.htm",
+        "https://www.sciencedaily.com/releases/2026/12/261210215141.htm",
+        "https://www.sciencedaily.com/releases/2026/12/261209235644.htm",
+        "https://www.sciencedaily.com/releases/2026/12/261212222916.htm"
       ],
-      "item_count": 16,
+      "item_count": 19,
       "duplicate_count": 0,
       "score": 42.5,
       "importance": 0.5,
@@ -639,84 +654,25 @@
       },
       "category": "trendscan",
       "reasons": [
-        "核聚变与先进储能 聚合 16 条"
+        "核聚变与先进储能 聚合 19 条"
       ],
-      "earliest_at": "2026-12-10T17:00:00",
-      "latest_at": "2026-12-10T06:03:27",
+      "earliest_at": "2026-12-13T13:13:20",
+      "latest_at": "2026-12-11T06:50:34",
       "primary_item": {
-        "title": "Global energy storage cost reductions slow sharply in 2026 as lithium-ion prices rise: BNEF",
-        "url": "https://www.energy-storage.news/global-energy-storage-cost-reductions-slow-sharply-in-2026-as-lithium-ion-prices-rise-bnef/",
+        "title": "CATL opens 6.9GWh battery cell factory in Indonesia serving EV and BESS markets",
+        "url": "https://www.energy-storage.news/catl-opens-6-9gwh-battery-cell-factory-in-indonesia-serving-ev-and-bess-markets/",
         "source": "Energy Storage News"
       }
     },
     {
-      "story_id": "trendscan_09",
-      "title": "A Scalable and Integrated Reconfigurable Intelligent Surface",
-      "url": "https://doi.org/10.1002/aelm.202500674",
-      "primary_url": "https://doi.org/10.1002/aelm.202500674",
-      "source": "AnySearch 信息 (6G与下一代通信)",
-      "source_name": "AnySearch 信息 (6G与下一代通信)",
-      "sources": [
-        "AnySearch 信息 (6G与下一代通信)",
-        "AnySearch 信息 (6G与下一代通信)",
-        "AnySearch 信息 (6G与下一代通信)",
-        "Nature Photonics",
-        "Light Reading"
-      ],
-      "source_count": 4,
-      "source_names": [
-        "AnySearch 信息 (6G与下一代通信)",
-        "Nature Photonics",
-        "Light Reading",
-        "IEEE ComSoc"
-      ],
-      "items": [
-        "https://doi.org/10.1002/aelm.202500674",
-        "https://doi.org/10.48550/arxiv.2104.13291",
-        "https://doi.org/10.1109/tmtt.2022.3195224",
-        "https://www.nature.com/articles/s41566-026-02060-5",
-        "https://www.lightreading.com/security/ai-speeds-up-attacks-but-doesn-t-change-cybersecurity-basics-orange",
-        "https://www.lightreading.com/ai-machine-learning/indonesia-s-ioh-is-caught-up-in-the-nvidia-crisis",
-        "https://www.lightreading.com/operations/eurobites-bics-agrees-to-buy-ibasis-for-107m",
-        "https://www.lightreading.com/regulatory-politics/at-t-joins-california-puc-fcc-copper-fight",
-        "https://www.lightreading.com/semiconductors/verizon-debuts-intel-s-granite-rapids-for-5g-with-samsung",
-        "https://www.lightreading.com/broadband/rightfiber-hires-two-svps",
-        "https://www.lightreading.com/satellite/amazon-leo-to-ride-relativity-s-terran-r-rocket-for-70-plus-launches",
-        "https://www.lightreading.com/regulatory-politics/carr-cheers-court-win-in-fcc-tv-ownership-rewrite",
-        "https://www.comsoc.org/publications/magazines/ieee-communications-magazine/presidents-page/presidents-page-december-2026"
-      ],
-      "item_count": 13,
-      "duplicate_count": 0,
-      "score": 56.1,
-      "importance": 0.6666666666666666,
-      "importance_score": 66,
-      "importance_label": "medium",
-      "importance_breakdown": {
-        "source_tier_diversity": 1.0,
-        "multi_source_confirmation": 1.0,
-        "recent_boost": 0.5
-      },
-      "category": "trendscan",
-      "reasons": [
-        "6G与通信 聚合 13 条"
-      ],
-      "earliest_at": "2026-12-10T21:46:35",
-      "latest_at": "2026-12-11 04:09:51",
-      "primary_item": {
-        "title": "A Scalable and Integrated Reconfigurable Intelligent Surface",
-        "url": "https://doi.org/10.1002/aelm.202500674",
-        "source": "AnySearch 信息 (6G与下一代通信)"
-      }
-    },
-    {
       "story_id": "trendscan_06",
-      "title": "Discovering quantum phenomena with interpretable machine learning",
-      "url": "https://www.nature.com/articles/s42005-026-02977-x",
-      "primary_url": "https://www.nature.com/articles/s42005-026-02977-x",
-      "source": "Nature Physics Quantum",
-      "source_name": "Nature Physics Quantum",
+      "title": "That’s Hot (And Mobile): Magnetic Dopants Help Hot Electrons Travel Farther in Quantum Dot Solids",
+      "url": "https://thequantuminsider.com/2026/12/11/thats-hot-and-mobile-magnetic-dopants-help-hot-electrons-travel-farther-in-quantum-dot-solids/",
+      "primary_url": "https://thequantuminsider.com/2026/12/11/thats-hot-and-mobile-magnetic-dopants-help-hot-electrons-travel-farther-in-quantum-dot-solids/",
+      "source": "Quantum Insider",
+      "source_name": "Quantum Insider",
       "sources": [
-        "Nature Physics Quantum",
+        "Quantum Insider",
         "Quantum Insider",
         "Quantum Insider",
         "Quantum Insider",
@@ -724,21 +680,21 @@
       ],
       "source_count": 2,
       "source_names": [
-        "Nature Physics Quantum",
-        "Quantum Insider"
+        "Quantum Insider",
+        "Nature Physics Quantum"
       ],
       "items": [
-        "https://www.nature.com/articles/s42005-026-02977-x",
-        "https://thequantuminsider.com/2026/12/10/gsma-foundry-qcentroid-quantum-computing-mobile-operators/",
-        "https://thequantuminsider.com/2026/12/10/sealsq-texas-instruments-long-term-technology-agreements/",
-        "https://thequantuminsider.com/2026/12/10/phantom-photonics-quantum-sensors-underwater-detection/",
-        "https://thequantuminsider.com/2026/12/10/universal-quantum-japan-advanced-packaging-project/",
-        "https://thequantuminsider.com/2026/12/10/eib-group-approves-up-to-e300-million-for-scaleup-europe-fund/",
-        "https://thequantuminsider.com/2026/12/10/how-quantum-companies-can-tap-europes-latest-round-of-tech-financing/",
-        "https://thequantuminsider.com/2026/12/10/ibm-showcases-scale-of-its-quantum-business-projects-annual-revenue-potential-of-30-billion-within-a-decade/",
-        "https://thequantuminsider.com/2026/12/10/new-protocol-purifies-qubits-to-preserve-fragile-states/",
-        "https://thequantuminsider.com/2026/12/10/jpmorganchase-infleqtion-30-logical-qubits-mortgage-pooling/",
-        "https://thequantuminsider.com/2026/12/10/classiq-parityqc-connectivity-aware-quantum-compilation/"
+        "https://thequantuminsider.com/2026/12/11/thats-hot-and-mobile-magnetic-dopants-help-hot-electrons-travel-farther-in-quantum-dot-solids/",
+        "https://thequantuminsider.com/2026/12/11/nsf-33-million-quantum-x-research-challenge/",
+        "https://thequantuminsider.com/2026/12/11/google-org-3-million-illinois-quantum-technology-workforce-training/",
+        "https://thequantuminsider.com/2026/12/11/ionq-honeywell-aerospace-quantum-navigation-collaboration/",
+        "https://thequantuminsider.com/2026/12/11/quix-quantum-eurohpc-quantum-grand-challenge/",
+        "https://thequantuminsider.com/2026/12/11/sealsq-forecasts-56-percent-revenue-growth-fy2026/",
+        "https://thequantuminsider.com/2026/12/11/eigenorbit-tunable-measurement-protocol-quantum-reservoir-computing/",
+        "https://thequantuminsider.com/2026/12/11/study-offers-estimates-on-when-linked-quantum-processors-could-match-a-single-machine/",
+        "https://thequantuminsider.com/2026/12/11/infleqtion-founder-dana-anderson-national-academy-inventors/",
+        "https://thequantuminsider.com/2026/12/11/alice-bob-selected-phase-2-france-proqcima/",
+        "https://www.nature.com/articles/s42005-026-02952-6"
       ],
       "item_count": 11,
       "duplicate_count": 0,
@@ -755,40 +711,146 @@
       "reasons": [
         "量子科技 聚合 11 条"
       ],
-      "earliest_at": "2026-12-10T17:10:42",
-      "latest_at": "2026-12-10T00:00:00",
+      "earliest_at": "2026-12-12T00:00:00",
+      "latest_at": "2026-12-11T09:09:49",
       "primary_item": {
-        "title": "Discovering quantum phenomena with interpretable machine learning",
-        "url": "https://www.nature.com/articles/s42005-026-02977-x",
-        "source": "Nature Physics Quantum"
+        "title": "That’s Hot (And Mobile): Magnetic Dopants Help Hot Electrons Travel Farther in Quantum Dot Solids",
+        "url": "https://thequantuminsider.com/2026/12/11/thats-hot-and-mobile-magnetic-dopants-help-hot-electrons-travel-farther-in-quantum-dot-solids/",
+        "source": "Quantum Insider"
       }
     },
     {
-      "story_id": "trendscan_07",
-      "title": "Green Bioactives engages biomanufacturing expert John",
-      "url": "https://rss.globenewswire.com/en/news-release/2023/02/21/2611738/0/en/Green-Bioactives-engages-biomanufacturing-expert-John-Stevenson-to-lead-production-scale-up.html",
-      "primary_url": "https://rss.globenewswire.com/en/news-release/2023/02/21/2611738/0/en/Green-Bioactives-engages-biomanufacturing-expert-John-Stevenson-to-lead-production-scale-up.html",
-      "source": "AnySearch 健康 (合成生物学与生物制造)",
-      "source_name": "AnySearch 健康 (合成生物学与生物制造)",
+      "story_id": "trendscan_16",
+      "title": "黄仁勋承诺将加强监管,防止芯片流入中国,外交部回应",
+      "url": "https://news.ifeng.com/c/8ylm4uogRL3",
+      "primary_url": "https://news.ifeng.com/c/8ylm4uogRL3",
+      "source": "AnySearch 政策 (中国政策与监管)",
+      "source_name": "AnySearch 政策 (中国政策与监管)",
       "sources": [
-        "AnySearch 健康 (合成生物学与生物制造)",
-        "AnySearch 健康 (合成生物学与生物制造)",
-        "AnySearch 健康 (合成生物学与生物制造)",
-        "AnySearch 健康 (合成生物学与生物制造)",
-        "AnySearch 健康 (合成生物学与生物制造)"
+        "AnySearch 政策 (中国政策与监管)",
+        "AnySearch 政策 (中国政策与监管)",
+        "AnySearch 政策 (中国政策与监管)",
+        "AnySearch 政策 (中国政策与监管)",
+        "AnySearch 政策 (中国政策与监管)"
+      ],
+      "source_count": 1,
+      "source_names": [
+        "AnySearch 政策 (中国政策与监管)"
+      ],
+      "items": [
+        "https://news.ifeng.com/c/8ylm4uogRL3",
+        "https://www.stcn.com/article/detail/4356783.html",
+        "https://1162962419pez.scd.wanwang.xin/Runtime/RPreviewPage?url=/PrevNewsContentPage/11218031",
+        "https://www.mca.gov.cn/n152/n163/c1662004999980007272/content.html",
+        "https://invest.teda.gov.cn/contents/1491/99800.html",
+        "https://www.stcn.com/article/detail/3682192.html",
+        "https://m.chinanews.com/wap/detail/cht/zw/10631791.shtml",
+        "https://mp.weixin.qq.com/s/8Bzh2gmgAFBYkTGuL016Lg",
+        "https://www.shanghai.gov.cn/nw4411/20250422/0112dece78b546a4b6cf401d021ac830.html",
+        "https://cacs.mofcom.gov.cn/cacscms/article/cgal?articleId=177113&type="
+      ],
+      "item_count": 10,
+      "duplicate_count": 0,
+      "score": 13.6,
+      "importance": 0.16666666666666666,
+      "importance_score": 16,
+      "importance_label": "low",
+      "importance_breakdown": {
+        "source_tier_diversity": 0.3333333333333333,
+        "multi_source_confirmation": 1.0,
+        "recent_boost": 0.5
+      },
+      "category": "trendscan",
+      "reasons": [
+        "16 聚合 10 条"
+      ],
+      "earliest_at": "2026-12-14 03:06:39",
+      "latest_at": "2026-12-14 03:06:41",
+      "primary_item": {
+        "title": "黄仁勋承诺将加强监管,防止芯片流入中国,外交部回应",
+        "url": "https://news.ifeng.com/c/8ylm4uogRL3",
+        "source": "AnySearch 政策 (中国政策与监管)"
+      }
+    },
+    {
+      "story_id": "trendscan_09",
+      "title": "Eurobites: Ericsson bags Italian job",
+      "url": "https://www.lightreading.com/5g/eurobites-ericsson-bags-italian-job",
+      "primary_url": "https://www.lightreading.com/5g/eurobites-ericsson-bags-italian-job",
+      "source": "Light Reading",
+      "source_name": "Light Reading",
+      "sources": [
+        "Light Reading",
+        "Light Reading",
+        "Light Reading",
+        "Light Reading",
+        "Light Reading"
       ],
       "source_count": 2,
       "source_names": [
-        "AnySearch 健康 (合成生物学与生物制造)",
-        "ScienceDaily Biotech"
+        "Light Reading",
+        "IEEE ComSoc"
       ],
       "items": [
-        "https://rss.globenewswire.com/en/news-release/2023/02/21/2611738/0/en/Green-Bioactives-engages-biomanufacturing-expert-John-Stevenson-to-lead-production-scale-up.html",
-        "https://www.ennolys.fr/en/news/cdmo-industrial-biomanufacturing/scaling-up-fermentation/",
-        "https://www.thecellbase.com/news/differential-bio-secures-2m-pre-seed-funding-to-scale-up-biomanufacturing-efforts",
-        "https://doi.org/10.1017/9781108847209.005",
-        "https://www.precedenceresearch.com/news/ai-designed-genetic-circuits-synthetic-biology",
-        "https://www.sciencedaily.com/releases/2026/12/261209014632.htm"
+        "https://www.lightreading.com/5g/eurobites-ericsson-bags-italian-job",
+        "https://www.lightreading.com/broadband/the-buildout-zayo-kicks-off-nevada-middle-mile-project",
+        "https://www.lightreading.com/broadband/fidium-pushes-copper-retirements-as-verizon-deal-enters-play",
+        "https://www.lightreading.com/ai-machine-learning/ai-s-growing-pull-on-business-internet-requirements",
+        "https://www.lightreading.com/finance/ciena-still-constrained-by-supply-issues-amid-booming-demand",
+        "https://www.lightreading.com/cable-technology/cable-one-dodges-bankruptcy-for-now-but-talks-with-cobank-fail",
+        "https://www.lightreading.com/cable-technology/optimum-on-verge-of-bankruptcy-report",
+        "https://www.lightreading.com/cable-technology/judge-lifts-temporary-restraining-order-on-cable-one-mega-broadband-deal",
+        "https://www.comsoc.org/about/news/global-communications-newsletter-gcn-december-2026"
+      ],
+      "item_count": 9,
+      "duplicate_count": 0,
+      "score": 28.05,
+      "importance": 0.3333333333333333,
+      "importance_score": 33,
+      "importance_label": "medium",
+      "importance_breakdown": {
+        "source_tier_diversity": 0.6666666666666666,
+        "multi_source_confirmation": 1.0,
+        "recent_boost": 0.5
+      },
+      "category": "trendscan",
+      "reasons": [
+        "6G与通信 聚合 9 条"
+      ],
+      "earliest_at": "2026-12-12T02:22:33",
+      "latest_at": "2026-12-11T12:08:25",
+      "primary_item": {
+        "title": "Eurobites: Ericsson bags Italian job",
+        "url": "https://www.lightreading.com/5g/eurobites-ericsson-bags-italian-job",
+        "source": "Light Reading"
+      }
+    },
+    {
+      "story_id": "trendscan_01",
+      "title": "Generative Deep Neural Networks for Inverse Materials Design Using Backpropagation and Active…",
+      "url": "https://doi.org/10.1002/advs.201902607",
+      "primary_url": "https://doi.org/10.1002/advs.201902607",
+      "source": "AnySearch 信息 (AI+科学)",
+      "source_name": "AnySearch 信息 (AI+科学)",
+      "sources": [
+        "AnySearch 信息 (AI+科学)",
+        "AnySearch 信息 (AI+科学)",
+        "AnySearch 信息 (AI+科学)",
+        "AnySearch 信息 (AI+科学)",
+        "AnySearch 信息 (AI+科学)"
+      ],
+      "source_count": 2,
+      "source_names": [
+        "AnySearch 信息 (AI+科学)",
+        "ScienceDaily AI"
+      ],
+      "items": [
+        "https://doi.org/10.1002/advs.201902607",
+        "https://arxiv.org/abs/2104.00746",
+        "https://doi.org/10.22214/ijraset.2025.67567",
+        "https://doi.org/10.26434/chemrxiv-2024-1zwr6-v2",
+        "https://arxiv.org/abs/2609.15973",
+        "https://www.sciencedaily.com/releases/2026/12/261209235637.htm"
       ],
       "item_count": 6,
       "duplicate_count": 0,
@@ -803,27 +865,123 @@
       },
       "category": "trendscan",
       "reasons": [
-        "合成生物学与生物制造 聚合 6 条"
+        "AI+科学 聚合 6 条"
       ],
-      "earliest_at": "2026-12-10T11:35:19",
-      "latest_at": "2026-12-11 04:10:10",
+      "earliest_at": "2026-12-11T12:54:29",
+      "latest_at": "2026-12-14 04:10:12",
       "primary_item": {
-        "title": "Green Bioactives engages biomanufacturing expert John",
-        "url": "https://rss.globenewswire.com/en/news-release/2023/02/21/2611738/0/en/Green-Bioactives-engages-biomanufacturing-expert-John-Stevenson-to-lead-production-scale-up.html",
+        "title": "Generative Deep Neural Networks for Inverse Materials Design Using Backpropagation and Active…",
+        "url": "https://doi.org/10.1002/advs.201902607",
+        "source": "AnySearch 信息 (AI+科学)"
+      }
+    },
+    {
+      "story_id": "trendscan_10",
+      "title": "Author Correction: Tension-induced directional migration of hepatic stellate cells potentially coordinates liver fibrosis progression",
+      "url": "https://www.nature.com/articles/s41551-026-01883-5",
+      "primary_url": "https://www.nature.com/articles/s41551-026-01883-5",
+      "source": "Nature Biomedical Engineering",
+      "source_name": "Nature Biomedical Engineering",
+      "sources": [
+        "Nature Biomedical Engineering",
+        "Nature Biomedical Engineering",
+        "MedTech Dive",
+        "ScienceDaily Medical Devices",
+        "MedTech Dive"
+      ],
+      "source_count": 3,
+      "source_names": [
+        "Nature Biomedical Engineering",
+        "MedTech Dive",
+        "ScienceDaily Medical Devices"
+      ],
+      "items": [
+        "https://www.nature.com/articles/s41551-026-01883-5",
+        "https://www.nature.com/articles/s41551-026-01833-1",
+        "https://www.medtechdive.com/news/labcorp-partners-with-openai-to-integrate-test-results-into-chatgpt/877045/",
+        "https://www.sciencedaily.com/releases/2026/12/261209060235.htm",
+        "https://www.medtechdive.com/news/cfos-report-a-lack-of-control-over-agentic-ai-related-costs/876828/",
+        "https://www.medtechdive.com/news/stryker-wins-fda-clearance-for-intravascular-lithotripsy-system/877101/"
+      ],
+      "item_count": 6,
+      "duplicate_count": 0,
+      "score": 42.5,
+      "importance": 0.5,
+      "importance_score": 50,
+      "importance_label": "medium",
+      "importance_breakdown": {
+        "source_tier_diversity": 1.0,
+        "multi_source_confirmation": 1.0,
+        "recent_boost": 0.5
+      },
+      "category": "trendscan",
+      "reasons": [
+        "高端医疗器械 聚合 6 条"
+      ],
+      "earliest_at": "2026-12-11T16:34:01",
+      "latest_at": "2026-12-11T00:00:00",
+      "primary_item": {
+        "title": "Author Correction: Tension-induced directional migration of hepatic stellate cells potentially coordinates liver fibrosis progression",
+        "url": "https://www.nature.com/articles/s41551-026-01883-5",
+        "source": "Nature Biomedical Engineering"
+      }
+    },
+    {
+      "story_id": "trendscan_07",
+      "title": "Kira Podolsky, \"Constructing and Deconstructing Life\"",
+      "url": "https://www.youtube.com/watch?v=m2OldzdkH00",
+      "primary_url": "https://www.youtube.com/watch?v=m2OldzdkH00",
+      "source": "AnySearch 健康 (合成生物学与生物制造)",
+      "source_name": "AnySearch 健康 (合成生物学与生物制造)",
+      "sources": [
+        "AnySearch 健康 (合成生物学与生物制造)",
+        "AnySearch 健康 (合成生物学与生物制造)",
+        "ScienceDaily Biotech",
+        "ScienceDaily Biotech"
+      ],
+      "source_count": 2,
+      "source_names": [
+        "AnySearch 健康 (合成生物学与生物制造)",
+        "ScienceDaily Biotech"
+      ],
+      "items": [
+        "https://www.youtube.com/watch?v=m2OldzdkH00",
+        "https://www.facebook.com/BreakthroughPrize/videos/stream-the-2026-breakthrough-prize-ceremony-now-and-watch-the-stars-come-out-to/877688885340914/",
+        "https://www.sciencedaily.com/releases/2026/12/261212075347.htm",
+        "https://www.sciencedaily.com/releases/2026/12/261212075349.htm"
+      ],
+      "item_count": 4,
+      "duplicate_count": 0,
+      "score": 28.05,
+      "importance": 0.3333333333333333,
+      "importance_score": 33,
+      "importance_label": "medium",
+      "importance_breakdown": {
+        "source_tier_diversity": 0.6666666666666666,
+        "multi_source_confirmation": 0.8,
+        "recent_boost": 0.5
+      },
+      "category": "trendscan",
+      "reasons": [
+        "合成生物学与生物制造 聚合 4 条"
+      ],
+      "earliest_at": "2026-12-13T02:00:44",
+      "latest_at": "2026-12-14 04:10:53",
+      "primary_item": {
+        "title": "Kira Podolsky, \"Constructing and Deconstructing Life\"",
+        "url": "https://www.youtube.com/watch?v=m2OldzdkH00",
         "source": "AnySearch 健康 (合成生物学与生物制造)"
       }
     },
     {
       "story_id": "trendscan_02",
-      "title": "AI uncovers hidden Ozempic side effects in 400,000 Reddit posts",
-      "url": "https://www.sciencedaily.com/releases/2026/12/261209015451.htm",
-      "primary_url": "https://www.sciencedaily.com/releases/2026/12/261209015451.htm",
+      "title": "This metal normally needs 1,800°F to restructure. Researchers did it at room temperature",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261209060230.htm",
+      "primary_url": "https://www.sciencedaily.com/releases/2026/12/261209060230.htm",
       "source": "ScienceDaily Robotics",
       "source_name": "ScienceDaily Robotics",
       "sources": [
         "ScienceDaily Robotics",
-        "ScienceDaily Robotics",
-        "Robot Report",
         "Robot Report",
         "Robot Report"
       ],
@@ -833,13 +991,11 @@
         "Robot Report"
       ],
       "items": [
-        "https://www.sciencedaily.com/releases/2026/12/261209015451.htm",
-        "https://www.sciencedaily.com/releases/2026/12/261209060250.htm",
-        "https://www.therobotreport.com/teradyne-robotics-sues-chinas-dobot-over-cobot-patents/",
-        "https://www.therobotreport.com/black-forest-labs-acquires-mimic-robotics/",
-        "https://www.therobotreport.com/how-hai-robotics-doubled-its-contracted-robots-in-three-months/"
+        "https://www.sciencedaily.com/releases/2026/12/261209060230.htm",
+        "https://www.therobotreport.com/why-cataract-surgery-is-an-eye-opening-challenge-for-robots/",
+        "https://www.therobotreport.com/the-hidden-data-problem-holding-back-physical-ai/"
       ],
-      "item_count": 5,
+      "item_count": 3,
       "duplicate_count": 0,
       "score": 28.05,
       "importance": 0.3333333333333333,
@@ -847,87 +1003,82 @@
       "importance_label": "medium",
       "importance_breakdown": {
         "source_tier_diversity": 0.6666666666666666,
-        "multi_source_confirmation": 1.0,
+        "multi_source_confirmation": 0.6,
         "recent_boost": 0.5
       },
       "category": "trendscan",
       "reasons": [
-        "具身智能与机器人 聚合 5 条"
+        "具身智能与机器人 聚合 3 条"
       ],
-      "earliest_at": "2026-12-10T23:49:12",
-      "latest_at": "2026-12-10T01:15:44",
+      "earliest_at": "2026-12-11T22:37:08",
+      "latest_at": "2026-12-11T11:50:52",
       "primary_item": {
-        "title": "AI uncovers hidden Ozempic side effects in 400,000 Reddit posts",
-        "url": "https://www.sciencedaily.com/releases/2026/12/261209015451.htm",
+        "title": "This metal normally needs 1,800°F to restructure. Researchers did it at room temperature",
+        "url": "https://www.sciencedaily.com/releases/2026/12/261209060230.htm",
         "source": "ScienceDaily Robotics"
       }
     },
     {
-      "story_id": "trendscan_10",
-      "title": "Multimodal clinical AI needs traceable evidence",
-      "url": "https://www.nature.com/articles/s41551-026-01848-8",
-      "primary_url": "https://www.nature.com/articles/s41551-026-01848-8",
-      "source": "Nature Biomedical Engineering",
-      "source_name": "Nature Biomedical Engineering",
+      "story_id": "trendscan_08",
+      "title": "Metal matrix composites towards structural applications in extreme service conditions",
+      "url": "https://www.nature.com/articles/s41563-026-02825-x",
+      "primary_url": "https://www.nature.com/articles/s41563-026-02825-x",
+      "source": "Nature Materials",
+      "source_name": "Nature Materials",
       "sources": [
-        "Nature Biomedical Engineering",
-        "ScienceDaily Medical Devices",
-        "MedTech Dive",
-        "MedTech Dive"
+        "Nature Materials",
+        "AnySearch 材料 (二维材料与原子级制造)"
       ],
-      "source_count": 3,
+      "source_count": 2,
       "source_names": [
-        "Nature Biomedical Engineering",
-        "ScienceDaily Medical Devices",
-        "MedTech Dive"
+        "Nature Materials",
+        "AnySearch 材料 (二维材料与原子级制造)"
       ],
       "items": [
-        "https://www.nature.com/articles/s41551-026-01848-8",
-        "https://www.sciencedaily.com/releases/2026/12/261208005152.htm",
-        "https://www.medtechdive.com/news/kaon-raises-265m-to-decode-brain-signals-and-restore-communication/876920/",
-        "https://www.medtechdive.com/news/startup-looks-to-make-the-cologuard-of-breast-cancer/876959/"
+        "https://www.nature.com/articles/s41563-026-02825-x",
+        "https://www.acsmaterial.com/blog-detail/introduction-to-mofs-cofs.html?srsltid=AY6E960S7EDU_LPkeP3ZF_7spxubI5KCPmAvFau7ZRfllyFYEBQofzsZ"
       ],
-      "item_count": 4,
+      "item_count": 2,
       "duplicate_count": 0,
-      "score": 42.5,
-      "importance": 0.5,
-      "importance_score": 50,
+      "score": 28.05,
+      "importance": 0.3333333333333333,
+      "importance_score": 33,
       "importance_label": "medium",
       "importance_breakdown": {
-        "source_tier_diversity": 1.0,
-        "multi_source_confirmation": 0.8,
+        "source_tier_diversity": 0.6666666666666666,
+        "multi_source_confirmation": 0.4,
         "recent_boost": 0.5
       },
       "category": "trendscan",
       "reasons": [
-        "高端医疗器械 聚合 4 条"
+        "二维材料与原子制造 聚合 2 条"
       ],
-      "earliest_at": "2026-12-10T15:29:56",
-      "latest_at": "2026-12-10T00:00:00",
+      "earliest_at": "2026-12-14 03:06:36",
+      "latest_at": "2026-12-11T00:00:00",
       "primary_item": {
-        "title": "Multimodal clinical AI needs traceable evidence",
-        "url": "https://www.nature.com/articles/s41551-026-01848-8",
-        "source": "Nature Biomedical Engineering"
+        "title": "Metal matrix composites towards structural applications in extreme service conditions",
+        "url": "https://www.nature.com/articles/s41563-026-02825-x",
+        "source": "Nature Materials"
       }
     },
     {
-      "story_id": "trendscan_15",
-      "title": "Early-career researchers have a place in peer review",
-      "url": "https://www.nature.com/articles/s41567-026-03568-x",
-      "primary_url": "https://www.nature.com/articles/s41567-026-03568-x",
-      "source": "Nature Physics",
-      "source_name": "Nature Physics",
+      "story_id": "trendscan_12",
+      "title": "Polyphosphates in samples from asteroid Bennu",
+      "url": "https://www.nature.com/articles/s41550-026-03037-8",
+      "primary_url": "https://www.nature.com/articles/s41550-026-03037-8",
+      "source": "Nature Astronomy",
+      "source_name": "Nature Astronomy",
       "sources": [
-        "Nature Physics",
-        "Nature Physics"
+        "Nature Astronomy",
+        "Nature Astronomy"
       ],
       "source_count": 1,
       "source_names": [
-        "Nature Physics"
+        "Nature Astronomy"
       ],
       "items": [
-        "https://www.nature.com/articles/s41567-026-03568-x",
-        "https://www.nature.com/articles/s41567-026-03569-w"
+        "https://www.nature.com/articles/s41550-026-03037-8",
+        "https://www.nature.com/articles/s41550-026-03028-9"
       ],
       "item_count": 2,
       "duplicate_count": 0,
@@ -942,34 +1093,34 @@
       },
       "category": "trendscan",
       "reasons": [
-        "超导与量子材料 聚合 2 条"
+        "深空与深地探测 聚合 2 条"
       ],
-      "earliest_at": "2026-12-10T00:00:00",
-      "latest_at": "2026-12-10T00:00:00",
+      "earliest_at": "2026-12-11T00:00:00",
+      "latest_at": "2026-12-11T00:00:00",
       "primary_item": {
-        "title": "Early-career researchers have a place in peer review",
-        "url": "https://www.nature.com/articles/s41567-026-03568-x",
-        "source": "Nature Physics"
+        "title": "Polyphosphates in samples from asteroid Bennu",
+        "url": "https://www.nature.com/articles/s41550-026-03037-8",
+        "source": "Nature Astronomy"
       }
     },
     {
-      "story_id": "trendscan_24",
-      "title": "Opening address – Nobel Prize award ceremony 2026",
-      "url": "https://www.nobelprize.org/ceremonies/opening-address-2026/",
-      "primary_url": "https://www.nobelprize.org/ceremonies/opening-address-2026/",
-      "source": "Nobel Prize",
-      "source_name": "Nobel Prize",
+      "story_id": "trendscan_14",
+      "title": "Assembly history shapes peptide catalysis",
+      "url": "https://www.nature.com/articles/s41565-026-02337-4",
+      "primary_url": "https://www.nature.com/articles/s41565-026-02337-4",
+      "source": "Nature Nanotechnology",
+      "source_name": "Nature Nanotechnology",
       "sources": [
-        "Nobel Prize",
-        "Nobel Prize"
+        "Nature Nanotechnology",
+        "Nature Nanotechnology"
       ],
       "source_count": 1,
       "source_names": [
-        "Nobel Prize"
+        "Nature Nanotechnology"
       ],
       "items": [
-        "https://www.nobelprize.org/ceremonies/opening-address-2026/",
-        "https://www.nobelprize.org/ceremonies/nobel-prize-banquet-menu-2026/"
+        "https://www.nature.com/articles/s41565-026-02337-4",
+        "https://www.nature.com/articles/s41565-026-02355-2"
       ],
       "item_count": 2,
       "duplicate_count": 0,
@@ -984,21 +1135,21 @@
       },
       "category": "trendscan",
       "reasons": [
-        "24 聚合 2 条"
+        "纳米技术 聚合 2 条"
       ],
-      "earliest_at": "2026-12-10T18:01:15",
-      "latest_at": "2026-12-10T15:00:17",
+      "earliest_at": "2026-12-11T00:00:00",
+      "latest_at": "2026-12-11T00:00:00",
       "primary_item": {
-        "title": "Opening address – Nobel Prize award ceremony 2026",
-        "url": "https://www.nobelprize.org/ceremonies/opening-address-2026/",
-        "source": "Nobel Prize"
+        "title": "Assembly history shapes peptide catalysis",
+        "url": "https://www.nature.com/articles/s41565-026-02337-4",
+        "source": "Nature Nanotechnology"
       }
     },
     {
       "story_id": "trendscan_11",
-      "title": "Digital Twins: Innovations & Challenges in Reliability",
-      "url": "https://itea.org/journals/volume-46-3/digital-twins-in-reliability-engineering/",
-      "primary_url": "https://itea.org/journals/volume-46-3/digital-twins-in-reliability-engineering/",
+      "title": "Digital twin-driven additive manufacturing : advancements and future prospects",
+      "url": "https://strathprints.strath.ac.uk/88377/",
+      "primary_url": "https://strathprints.strath.ac.uk/88377/",
       "source": "AnySearch 制造 (绿色制造与工业互联网)",
       "source_name": "AnySearch 制造 (绿色制造与工业互联网)",
       "sources": [
@@ -1009,7 +1160,7 @@
         "AnySearch 制造 (绿色制造与工业互联网)"
       ],
       "items": [
-        "https://itea.org/journals/volume-46-3/digital-twins-in-reliability-engineering/"
+        "https://strathprints.strath.ac.uk/88377/"
       ],
       "item_count": 1,
       "duplicate_count": 0,
@@ -1026,132 +1177,12 @@
       "reasons": [
         "绿色制造与工业互联网 聚合 1 条"
       ],
-      "earliest_at": "2026-12-11 04:10:00",
-      "latest_at": "2026-12-11 04:10:00",
+      "earliest_at": "2026-12-14 04:10:48",
+      "latest_at": "2026-12-14 04:10:48",
       "primary_item": {
-        "title": "Digital Twins: Innovations & Challenges in Reliability",
-        "url": "https://itea.org/journals/volume-46-3/digital-twins-in-reliability-engineering/",
+        "title": "Digital twin-driven additive manufacturing : advancements and future prospects",
+        "url": "https://strathprints.strath.ac.uk/88377/",
         "source": "AnySearch 制造 (绿色制造与工业互联网)"
-      }
-    },
-    {
-      "story_id": "trendscan_03",
-      "title": "Overnight circuit remodeling enables the onset of caregiving in juveniles",
-      "url": "https://www.nature.com/articles/s41593-026-02522-7",
-      "primary_url": "https://www.nature.com/articles/s41593-026-02522-7",
-      "source": "Nature Neuroscience",
-      "source_name": "Nature Neuroscience",
-      "sources": [
-        "Nature Neuroscience"
-      ],
-      "source_count": 1,
-      "source_names": [
-        "Nature Neuroscience"
-      ],
-      "items": [
-        "https://www.nature.com/articles/s41593-026-02522-7"
-      ],
-      "item_count": 1,
-      "duplicate_count": 0,
-      "score": 13.6,
-      "importance": 0.16666666666666666,
-      "importance_score": 16,
-      "importance_label": "low",
-      "importance_breakdown": {
-        "source_tier_diversity": 0.3333333333333333,
-        "multi_source_confirmation": 0.2,
-        "recent_boost": 0.5
-      },
-      "category": "trendscan",
-      "reasons": [
-        "脑机接口与神经工程 聚合 1 条"
-      ],
-      "earliest_at": "2026-12-10T00:00:00",
-      "latest_at": "2026-12-10T00:00:00",
-      "primary_item": {
-        "title": "Overnight circuit remodeling enables the onset of caregiving in juveniles",
-        "url": "https://www.nature.com/articles/s41593-026-02522-7",
-        "source": "Nature Neuroscience"
-      }
-    },
-    {
-      "story_id": "trendscan_14",
-      "title": "Engineering life and matter with synthetic biology",
-      "url": "https://www.nature.com/articles/s41565-026-02368-x",
-      "primary_url": "https://www.nature.com/articles/s41565-026-02368-x",
-      "source": "Nature Nanotechnology",
-      "source_name": "Nature Nanotechnology",
-      "sources": [
-        "Nature Nanotechnology"
-      ],
-      "source_count": 1,
-      "source_names": [
-        "Nature Nanotechnology"
-      ],
-      "items": [
-        "https://www.nature.com/articles/s41565-026-02368-x"
-      ],
-      "item_count": 1,
-      "duplicate_count": 0,
-      "score": 13.6,
-      "importance": 0.16666666666666666,
-      "importance_score": 16,
-      "importance_label": "low",
-      "importance_breakdown": {
-        "source_tier_diversity": 0.3333333333333333,
-        "multi_source_confirmation": 0.2,
-        "recent_boost": 0.5
-      },
-      "category": "trendscan",
-      "reasons": [
-        "纳米技术 聚合 1 条"
-      ],
-      "earliest_at": "2026-12-10T00:00:00",
-      "latest_at": "2026-12-10T00:00:00",
-      "primary_item": {
-        "title": "Engineering life and matter with synthetic biology",
-        "url": "https://www.nature.com/articles/s41565-026-02368-x",
-        "source": "Nature Nanotechnology"
-      }
-    },
-    {
-      "story_id": "trendscan_01",
-      "title": "Reasoning system guides LLMs to choose the best problem-solving strategy",
-      "url": "https://news.mit.edu/2026/reasoning-system-guides-llms-choose-best-problem-solving-strategy-1210",
-      "primary_url": "https://news.mit.edu/2026/reasoning-system-guides-llms-choose-best-problem-solving-strategy-1210",
-      "source": "MIT News AI",
-      "source_name": "MIT News AI",
-      "sources": [
-        "MIT News AI"
-      ],
-      "source_count": 1,
-      "source_names": [
-        "MIT News AI"
-      ],
-      "items": [
-        "https://news.mit.edu/2026/reasoning-system-guides-llms-choose-best-problem-solving-strategy-1210"
-      ],
-      "item_count": 1,
-      "duplicate_count": 0,
-      "score": 13.6,
-      "importance": 0.16666666666666666,
-      "importance_score": 16,
-      "importance_label": "low",
-      "importance_breakdown": {
-        "source_tier_diversity": 0.3333333333333333,
-        "multi_source_confirmation": 0.2,
-        "recent_boost": 0.5
-      },
-      "category": "trendscan",
-      "reasons": [
-        "AI+科学 聚合 1 条"
-      ],
-      "earliest_at": "2026-12-10T05:00:00",
-      "latest_at": "2026-12-10T05:00:00",
-      "primary_item": {
-        "title": "Reasoning system guides LLMs to choose the best problem-solving strategy",
-        "url": "https://news.mit.edu/2026/reasoning-system-guides-llms-choose-best-problem-solving-strategy-1210",
-        "source": "MIT News AI"
       }
     }
   ]
