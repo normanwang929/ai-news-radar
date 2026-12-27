@@ -1,247 +1,13 @@
 {
-  "generated_at": "2026-12-26T08:20:36.018416+00:00",
+  "generated_at": "2026-12-27T14:11:36.128145+00:00",
   "window_hours": 24,
-  "total_stories": 12,
+  "total_stories": 6,
   "stories": [
     {
-      "story_id": "trendscan_17",
-      "title": "这透明条的设计也太帅了",
-      "url": "https://www.bilibili.com/video/BV1LUSTz4EXg",
-      "primary_url": "https://www.bilibili.com/video/BV1LUSTz4EXg",
-      "source": "B站 搜索:科技数码",
-      "source_name": "B站 搜索:科技数码",
-      "sources": [
-        "B站 搜索:科技数码",
-        "B站 搜索:科技数码",
-        "B站 搜索:科技数码",
-        "B站 搜索:科技数码",
-        "B站 搜索:科技数码"
-      ],
-      "source_count": 6,
-      "source_names": [
-        "B站 搜索:科技数码",
-        "B站 搜索:AI Agent",
-        "B站 搜索:AI 大模型",
-        "B站 热门",
-        "B站 搜索:机器人",
-        "B站 搜索:人工智能"
-      ],
-      "items": [
-        "https://www.bilibili.com/video/BV1LUSTz4EXg",
-        "https://www.bilibili.com/video/BV1BdS3zMEvv",
-        "https://www.bilibili.com/video/BV13NSgzWEmF",
-        "https://www.bilibili.com/video/BV1eLSuzoEQY",
-        "https://www.bilibili.com/video/BV1yTSszEEKc",
-        "https://www.bilibili.com/video/BV1m2SMz2ESP",
-        "https://www.bilibili.com/video/BV1BUSTz4EHD",
-        "https://www.bilibili.com/video/BV1AjSMzMEnL",
-        "https://www.bilibili.com/video/BV1i7S3zPEzK",
-        "https://www.bilibili.com/video/BV1kzSTzYEh9",
-        "https://www.bilibili.com/video/BV1MuSgzDEkU",
-        "https://www.bilibili.com/video/BV1XwSgzxEwA",
-        "https://www.bilibili.com/video/BV1sCS3zjEFw",
-        "https://www.bilibili.com/video/BV1eRSTzpEmT",
-        "https://www.bilibili.com/video/BV1A6SuzzEJe",
-        "https://www.bilibili.com/video/BV1F5SLzXE4h",
-        "https://www.bilibili.com/video/BV1BBS5z7EtV",
-        "https://www.bilibili.com/video/BV1KPUrzaEb7",
-        "https://www.bilibili.com/video/BV1xZSYzjEQ4",
-        "https://www.bilibili.com/video/BV1wgUrztE7T"
-      ],
-      "item_count": 96,
-      "duplicate_count": 0,
-      "score": 85.0,
-      "importance": 1.0,
-      "importance_score": 100,
-      "importance_label": "high",
-      "importance_breakdown": {
-        "source_tier_diversity": 1.0,
-        "multi_source_confirmation": 1.0,
-        "recent_boost": 0.5
-      },
-      "category": "trendscan",
-      "reasons": [
-        "B站 聚合 96 条"
-      ],
-      "earliest_at": "2026-12-26 00:55:40",
-      "latest_at": "2026-12-26 04:31:01",
-      "primary_item": {
-        "title": "这透明条的设计也太帅了",
-        "url": "https://www.bilibili.com/video/BV1LUSTz4EXg",
-        "source": "B站 搜索:科技数码"
-      }
-    },
-    {
-      "story_id": "trendscan_18",
-      "title": "无记忆的基础 VLA 机器人在记忆类任务上成功率极低，该如何为机器人配备实用的记事能力？",
-      "url": "https://api.zhihu.com/questions/2119969959338170338",
-      "primary_url": "https://api.zhihu.com/questions/2119969959338170338",
-      "source": "知乎搜索:机器人",
-      "source_name": "知乎搜索:机器人",
-      "sources": [
-        "知乎搜索:机器人",
-        "知乎热榜",
-        "知乎热榜",
-        "知乎热榜",
-        "知乎热榜"
-      ],
-      "source_count": 2,
-      "source_names": [
-        "知乎搜索:机器人",
-        "知乎热榜"
-      ],
-      "items": [
-        "https://api.zhihu.com/questions/2119969959338170338",
-        "https://www.zhihu.com/question/2119833953964253442",
-        "https://www.zhihu.com/question/2118281782281892036",
-        "https://www.zhihu.com/question/2119253685511381176",
-        "https://www.zhihu.com/question/2119789079772525164",
-        "https://www.zhihu.com/question/2119522648602456794",
-        "https://www.zhihu.com/question/2119741571449087526",
-        "https://www.zhihu.com/question/2119390845027738898",
-        "https://www.zhihu.com/question/2118407780948362050",
-        "https://www.zhihu.com/question/2119782644141528806",
-        "https://www.zhihu.com/question/2118358766618001675",
-        "https://www.zhihu.com/question/340063491",
-        "https://www.zhihu.com/question/2117561818784720447",
-        "https://www.zhihu.com/question/2045099176170623537",
-        "https://www.zhihu.com/question/2119774451172762511"
-      ],
-      "item_count": 15,
-      "duplicate_count": 0,
-      "score": 28.05,
-      "importance": 0.3333333333333333,
-      "importance_score": 33,
-      "importance_label": "medium",
-      "importance_breakdown": {
-        "source_tier_diversity": 0.6666666666666666,
-        "multi_source_confirmation": 1.0,
-        "recent_boost": 0.5
-      },
-      "category": "trendscan",
-      "reasons": [
-        "知乎 聚合 15 条"
-      ],
-      "earliest_at": "2026-12-26 00:55:40",
-      "latest_at": "2026-12-26 00:55:53",
-      "primary_item": {
-        "title": "无记忆的基础 VLA 机器人在记忆类任务上成功率极低，该如何为机器人配备实用的记事能力？",
-        "url": "https://api.zhihu.com/questions/2119969959338170338",
-        "source": "知乎搜索:机器人"
-      }
-    },
-    {
-      "story_id": "trendscan_13",
-      "title": "qData 主数据平台（qData-mdm）开源版 v1.1.0 发布：新增流程管理与任务管理，提升主数据审批与协同效率",
-      "url": "https://www.oschina.net/news/504549",
-      "primary_url": "https://www.oschina.net/news/504549",
-      "source": "开源中国",
-      "source_name": "开源中国",
-      "sources": [
-        "开源中国",
-        "开源中国",
-        "开源中国",
-        "开源中国",
-        "开源中国"
-      ],
-      "source_count": 3,
-      "source_names": [
-        "开源中国",
-        "CNCF Blog",
-        "The New Stack"
-      ],
-      "items": [
-        "https://www.oschina.net/news/504549",
-        "https://www.oschina.net/news/504550",
-        "https://www.oschina.net/news/504553",
-        "https://www.oschina.net/news/504555",
-        "https://www.oschina.net/news/504556",
-        "https://www.oschina.net/doc/866",
-        "https://www.cncf.io/blog/2026/12/25/when-opentelemetry-context-survives-a-message-broker-and-when-it-doesnt/",
-        "https://www.cncf.io/blog/2026/12/25/when-can-you-retire-a-signing-algorithm/",
-        "https://thenewstack.io/pi-roam-agent-multiplayer/",
-        "https://thenewstack.io/ruby-ai-agent-debugger/"
-      ],
-      "item_count": 10,
-      "duplicate_count": 0,
-      "score": 42.5,
-      "importance": 0.5,
-      "importance_score": 50,
-      "importance_label": "medium",
-      "importance_breakdown": {
-        "source_tier_diversity": 1.0,
-        "multi_source_confirmation": 1.0,
-        "recent_boost": 0.5
-      },
-      "category": "trendscan",
-      "reasons": [
-        "基础软件与工业软件 聚合 10 条"
-      ],
-      "earliest_at": "2026-12-25T20:09:27",
-      "latest_at": "2026-12-25T06:58:20",
-      "primary_item": {
-        "title": "qData 主数据平台（qData-mdm）开源版 v1.1.0 发布：新增流程管理与任务管理，提升主数据审批与协同效率",
-        "url": "https://www.oschina.net/news/504549",
-        "source": "开源中国"
-      }
-    },
-    {
-      "story_id": "trendscan_01",
-      "title": "How AI Infrastructure Accelerates Scientific Discovery",
-      "url": "https://www.voltagepark.com/blog/usability-at-scale-how-ai-accelerates-scientific-discovery",
-      "primary_url": "https://www.voltagepark.com/blog/usability-at-scale-how-ai-accelerates-scientific-discovery",
-      "source": "AnySearch 信息 (AI+科学)",
-      "source_name": "AnySearch 信息 (AI+科学)",
-      "sources": [
-        "AnySearch 信息 (AI+科学)",
-        "AnySearch 信息 (AI+科学)",
-        "AnySearch 信息 (AI+科学)",
-        "AnySearch 信息 (AI+科学)",
-        "AnySearch 信息 (AI+科学)"
-      ],
-      "source_count": 1,
-      "source_names": [
-        "AnySearch 信息 (AI+科学)"
-      ],
-      "items": [
-        "https://www.voltagepark.com/blog/usability-at-scale-how-ai-accelerates-scientific-discovery",
-        "https://www.quora.com/What-role-will-AI-play-in-scientific-breakthroughs",
-        "https://www.youtube.com/watch?v=kmDyi3SxZA8",
-        "https://www.miragenews.com/ai-scientist-autonomously-makes-new-biological-1752599/",
-        "https://www.youtube.com/watch?v=2q057jngG8M",
-        "https://www.miragenews.com/accelerating-scientific-discovery-with-ai-1487586/",
-        "https://www.youtube.com/watch?v=dIkgRRoF8Mg",
-        "https://www.youtube.com/watch?v=mK3uqd_f-PU",
-        "https://www.youtube.com/watch?v=hAPugF-9Ry8"
-      ],
-      "item_count": 9,
-      "duplicate_count": 0,
-      "score": 13.6,
-      "importance": 0.16666666666666666,
-      "importance_score": 16,
-      "importance_label": "low",
-      "importance_breakdown": {
-        "source_tier_diversity": 0.3333333333333333,
-        "multi_source_confirmation": 1.0,
-        "recent_boost": 0.5
-      },
-      "category": "trendscan",
-      "reasons": [
-        "AI+科学 聚合 9 条"
-      ],
-      "earliest_at": "2026-12-26 04:08:32",
-      "latest_at": "2026-12-26 04:08:32",
-      "primary_item": {
-        "title": "How AI Infrastructure Accelerates Scientific Discovery",
-        "url": "https://www.voltagepark.com/blog/usability-at-scale-how-ai-accelerates-scientific-discovery",
-        "source": "AnySearch 信息 (AI+科学)"
-      }
-    },
-    {
       "story_id": "trendscan_05",
-      "title": "APOD: 2026 December 25 – Star Forming Region S106: The Celestial Snow Angel",
-      "url": "https://science.nasa.gov/image-article/apod-2026-december-25-star-forming-region-s106-the-celestial-snow-angel/",
-      "primary_url": "https://science.nasa.gov/image-article/apod-2026-december-25-star-forming-region-s106-the-celestial-snow-angel/",
+      "title": "APOD: 2026 December 26 – Starry Night by Jean-François Millet",
+      "url": "https://science.nasa.gov/image-article/apod-2026-december-26-starry-night-by-jean-francois-millet/",
+      "primary_url": "https://science.nasa.gov/image-article/apod-2026-december-26-starry-night-by-jean-francois-millet/",
       "source": "NASA News",
       "source_name": "NASA News",
       "sources": [
@@ -249,7 +15,7 @@
         "Space.com",
         "Space.com",
         "Space.com",
-        "Space.com"
+        "NASA News"
       ],
       "source_count": 2,
       "source_names": [
@@ -257,13 +23,13 @@
         "Space.com"
       ],
       "items": [
-        "https://science.nasa.gov/image-article/apod-2026-december-25-star-forming-region-s106-the-celestial-snow-angel/",
-        "https://www.space.com/astronomy/james-webb-space-telescope/5-years-of-the-james-webb-space-telescope-see-5-cosmic-gifts-nasas-flagship-space-telescope-has-given-astronomers",
-        "https://www.space.com/space-exploration/international-space-station/astronauts-beam-christmas-cheer-to-the-people-of-earth-ive-spent-christmas-away-a-lot-before-but-never-away-from-the-planet-video",
-        "https://www.space.com/stargazing/explore-the-christmas-night-sky-from-a-celestial-cross-to-a-heavenly-manger",
-        "https://www.space.com/space-exploration/on-this-day-in-space-december-25-2026",
-        "https://www.space.com/space-exploration/international-space-station/high-flying-holiday-portrait-space-photo-of-the-day-for-dec-25-2026",
-        "https://www.space.com/technology/scientists-make-dune-sandworms-a-reality-for-underground-and-undersea-exploration"
+        "https://science.nasa.gov/image-article/apod-2026-december-26-starry-night-by-jean-francois-millet/",
+        "https://www.space.com/stargazing/dont-miss-the-moon-jupiter-and-mars-complete-a-stunning-celestial-lineup-on-dec-26-27",
+        "https://www.space.com/stargazing/january-full-moon-2027-when-where-and-how-to-see-the-wolf-moon",
+        "https://www.space.com/space-exploration/on-this-day-in-space-december-26-2026",
+        "https://science.nasa.gov/image-article/apod-2026-december-27-geminid-meteors-over-the-mangyu-waterfall/",
+        "https://www.space.com/space-exploration/international-space-station/watch-2-astronauts-take-a-year-end-spacewalk-to-repair-vital-iss-cooling-system-today",
+        "https://www.space.com/stargazing/astrophotography/our-6-favorite-astrophotos-of-2026-captured-by-you"
       ],
       "item_count": 7,
       "duplicate_count": 0,
@@ -280,85 +46,43 @@
       "reasons": [
         "商业航天 聚合 7 条"
       ],
-      "earliest_at": "2026-12-25T17:00:00",
-      "latest_at": "2026-12-25T05:05:00",
+      "earliest_at": "2026-12-27T13:00:00",
+      "latest_at": "2026-12-26T05:05:00",
       "primary_item": {
-        "title": "APOD: 2026 December 25 – Star Forming Region S106: The Celestial Snow Angel",
-        "url": "https://science.nasa.gov/image-article/apod-2026-december-25-star-forming-region-s106-the-celestial-snow-angel/",
+        "title": "APOD: 2026 December 26 – Starry Night by Jean-François Millet",
+        "url": "https://science.nasa.gov/image-article/apod-2026-december-26-starry-night-by-jean-francois-millet/",
         "source": "NASA News"
       }
     },
     {
-      "story_id": "trendscan_09",
-      "title": "Starlink | Technology",
-      "url": "https://starlink.com/technology?srsltid=AY6E963T018eovkJ2RU-YC7JGtGmPMZgKFceb7ycfj9OhZ4kOcXWfmFv",
-      "primary_url": "https://starlink.com/technology?srsltid=AY6E963T018eovkJ2RU-YC7JGtGmPMZgKFceb7ycfj9OhZ4kOcXWfmFv",
-      "source": "AnySearch 信息 (6G与下一代通信)",
-      "source_name": "AnySearch 信息 (6G与下一代通信)",
+      "story_id": "trendscan_23",
+      "title": "Ant Group Releases Ling-3.3-flash for Multimodal Agentic Workflows",
+      "url": "https://www.unite.ai/ant-group-releases-ling-3-3-flash-for-multimodal-agentic-workflows/",
+      "primary_url": "https://www.unite.ai/ant-group-releases-ling-3-3-flash-for-multimodal-agentic-workflows/",
+      "source": "Unite.AI",
+      "source_name": "Unite.AI",
       "sources": [
-        "AnySearch 信息 (6G与下一代通信)",
-        "AnySearch 信息 (6G与下一代通信)",
-        "AnySearch 信息 (6G与下一代通信)",
-        "AnySearch 信息 (6G与下一代通信)"
-      ],
-      "source_count": 1,
-      "source_names": [
-        "AnySearch 信息 (6G与下一代通信)"
-      ],
-      "items": [
-        "https://starlink.com/technology?srsltid=AY6E963T018eovkJ2RU-YC7JGtGmPMZgKFceb7ycfj9OhZ4kOcXWfmFv",
-        "https://ieeetv.ieee.org/event/brooklyn-ai-native-6g-summit-2026",
-        "https://www.ntia.gov/press-release/2026/ntia-launches-global-call-action-6g-leadership-and-security",
-        "https://www.youtube.com/watch?v=7ufi2Qca7U8"
-      ],
-      "item_count": 4,
-      "duplicate_count": 0,
-      "score": 13.6,
-      "importance": 0.16666666666666666,
-      "importance_score": 16,
-      "importance_label": "low",
-      "importance_breakdown": {
-        "source_tier_diversity": 0.3333333333333333,
-        "multi_source_confirmation": 0.8,
-        "recent_boost": 0.5
-      },
-      "category": "trendscan",
-      "reasons": [
-        "6G与通信 聚合 4 条"
-      ],
-      "earliest_at": "2026-12-26 04:08:56",
-      "latest_at": "2026-12-26 04:09:03",
-      "primary_item": {
-        "title": "Starlink | Technology",
-        "url": "https://starlink.com/technology?srsltid=AY6E963T018eovkJ2RU-YC7JGtGmPMZgKFceb7ycfj9OhZ4kOcXWfmFv",
-        "source": "AnySearch 信息 (6G与下一代通信)"
-      }
-    },
-    {
-      "story_id": "trendscan_02",
-      "title": "Humanoid robots had a strong 2026",
-      "url": "https://www.zdnet.com/video/humanoid-robots-had-a-strong-2026/",
-      "primary_url": "https://www.zdnet.com/video/humanoid-robots-had-a-strong-2026/",
-      "source": "AnySearch 信息 (具身智能与机器人)",
-      "source_name": "AnySearch 信息 (具身智能与机器人)",
-      "sources": [
-        "AnySearch 信息 (具身智能与机器人)",
-        "AnySearch 信息 (具身智能与机器人)",
-        "AnySearch 信息 (具身智能与机器人)",
-        "IEEE Spectrum Robotics"
+        "Unite.AI",
+        "Wired AI",
+        "Wired AI",
+        "Unite.AI",
+        "Unite.AI"
       ],
       "source_count": 2,
       "source_names": [
-        "AnySearch 信息 (具身智能与机器人)",
-        "IEEE Spectrum Robotics"
+        "Unite.AI",
+        "Wired AI"
       ],
       "items": [
-        "https://www.zdnet.com/video/humanoid-robots-had-a-strong-2026/",
-        "https://www.insidedeeptech.com/humanoid-robots-2026-full-guide/",
-        "https://investors.serverobotics.com/news-releases/news-release-details/serve-robotics-launches-shared-space-foundation-model-bringing",
-        "https://spectrum.ieee.org/video-friday-christmas-robot-2026"
+        "https://www.unite.ai/ant-group-releases-ling-3-3-flash-for-multimodal-agentic-workflows/",
+        "https://www.wired.com/story/youll-need-to-update-your-phone-more-often-now/",
+        "https://www.wired.com/story/google-gemini-ai-gems-are-becoming-skills-and-theyre-free-for-everyone-to-use/",
+        "https://www.unite.ai/soop-demonstrates-supers-humanoid-for-event-based-streamer-support/",
+        "https://www.unite.ai/sk-hynix-starts-early-mass-production-of-32gb-hbm4e-for-ai-systems/",
+        "https://www.wired.com/story/its-official-im-a-widget-guy-now-anthropic-claude/",
+        "https://www.wired.com/story/expired-tired-wired-ai-home-manufacturing/"
       ],
-      "item_count": 4,
+      "item_count": 7,
       "duplicate_count": 0,
       "score": 28.05,
       "importance": 0.3333333333333333,
@@ -366,203 +90,37 @@
       "importance_label": "medium",
       "importance_breakdown": {
         "source_tier_diversity": 0.6666666666666666,
-        "multi_source_confirmation": 0.8,
+        "multi_source_confirmation": 1.0,
         "recent_boost": 0.5
       },
       "category": "trendscan",
       "reasons": [
-        "具身智能与机器人 聚合 4 条"
+        "23 聚合 7 条"
       ],
-      "earliest_at": "2026-12-25T17:00:02",
-      "latest_at": "2026-12-26 04:08:49",
+      "earliest_at": "2026-12-27T11:00:00",
+      "latest_at": "2026-12-26T08:19:03",
       "primary_item": {
-        "title": "Humanoid robots had a strong 2026",
-        "url": "https://www.zdnet.com/video/humanoid-robots-had-a-strong-2026/",
-        "source": "AnySearch 信息 (具身智能与机器人)"
-      }
-    },
-    {
-      "story_id": "trendscan_07",
-      "title": "In 2026 scientists came the closest yet to creating artificial ...",
-      "url": "https://www.scientificamerican.com/article/in-2026-scientists-came-the-closest-yet-to-creating-artificial-life/",
-      "primary_url": "https://www.scientificamerican.com/article/in-2026-scientists-came-the-closest-yet-to-creating-artificial-life/",
-      "source": "AnySearch 健康 (合成生物学与生物制造)",
-      "source_name": "AnySearch 健康 (合成生物学与生物制造)",
-      "sources": [
-        "AnySearch 健康 (合成生物学与生物制造)",
-        "AnySearch 健康 (合成生物学与生物制造)"
-      ],
-      "source_count": 1,
-      "source_names": [
-        "AnySearch 健康 (合成生物学与生物制造)"
-      ],
-      "items": [
-        "https://www.scientificamerican.com/article/in-2026-scientists-came-the-closest-yet-to-creating-artificial-life/",
-        "https://www.youtube.com/watch?v=LOCBfZJY0f8"
-      ],
-      "item_count": 2,
-      "duplicate_count": 0,
-      "score": 13.6,
-      "importance": 0.16666666666666666,
-      "importance_score": 16,
-      "importance_label": "low",
-      "importance_breakdown": {
-        "source_tier_diversity": 0.3333333333333333,
-        "multi_source_confirmation": 0.4,
-        "recent_boost": 0.5
-      },
-      "category": "trendscan",
-      "reasons": [
-        "合成生物学与生物制造 聚合 2 条"
-      ],
-      "earliest_at": "2026-12-26 04:09:21",
-      "latest_at": "2026-12-26 04:09:21",
-      "primary_item": {
-        "title": "In 2026 scientists came the closest yet to creating artificial ...",
-        "url": "https://www.scientificamerican.com/article/in-2026-scientists-came-the-closest-yet-to-creating-artificial-life/",
-        "source": "AnySearch 健康 (合成生物学与生物制造)"
-      }
-    },
-    {
-      "story_id": "trendscan_25",
-      "title": "ทปษ. นันท์ฐิตาฯ และคณะ เข้าร่วมการประชุมคณะทำงานส่งเสริมการนำเข้าวัตถุดิบรีไซเคิลเพื่อเสริมความเข้มแข็งของภาคอุตสาหกรรม ครั้งที่ 1/2569",
-      "url": "https://www.customs.go.th/th/what-s-new/201892",
-      "primary_url": "https://www.customs.go.th/th/what-s-new/201892",
-      "source": "泰国·海关 customs.go.th（公告 + 新闻）",
-      "source_name": "泰国·海关 customs.go.th（公告 + 新闻）",
-      "sources": [
-        "泰国·海关 customs.go.th（公告 + 新闻）",
-        "泰国·海关 customs.go.th（公告 + 新闻）"
-      ],
-      "source_count": 1,
-      "source_names": [
-        "泰国·海关 customs.go.th（公告 + 新闻）"
-      ],
-      "items": [
-        "https://www.customs.go.th/th/what-s-new/201892",
-        "https://www.customs.go.th/th/what-s-new/202108"
-      ],
-      "item_count": 2,
-      "duplicate_count": 0,
-      "score": 13.6,
-      "importance": 0.16666666666666666,
-      "importance_score": 16,
-      "importance_label": "low",
-      "importance_breakdown": {
-        "source_tier_diversity": 0.3333333333333333,
-        "multi_source_confirmation": 0.4,
-        "recent_boost": 0.5
-      },
-      "category": "trendscan",
-      "reasons": [
-        "25 聚合 2 条"
-      ],
-      "earliest_at": "2026-12-25",
-      "latest_at": "2026-12-23",
-      "primary_item": {
-        "title": "ทปษ. นันท์ฐิตาฯ และคณะ เข้าร่วมการประชุมคณะทำงานส่งเสริมการนำเข้าวัตถุดิบรีไซเคิลเพื่อเสริมความเข้มแข็งของภาคอุตสาหกรรม ครั้งที่ 1/2569",
-        "url": "https://www.customs.go.th/th/what-s-new/201892",
-        "source": "泰国·海关 customs.go.th（公告 + 新闻）"
-      }
-    },
-    {
-      "story_id": "trendscan_23",
-      "title": "Japan’s Cabinet Approves Five-Year AI and Chip Investment Plan",
-      "url": "https://www.unite.ai/japans-cabinet-approves-five-year-ai-and-chip-investment-plan/",
-      "primary_url": "https://www.unite.ai/japans-cabinet-approves-five-year-ai-and-chip-investment-plan/",
-      "source": "Unite.AI",
-      "source_name": "Unite.AI",
-      "sources": [
-        "Unite.AI",
-        "Unite.AI"
-      ],
-      "source_count": 1,
-      "source_names": [
-        "Unite.AI"
-      ],
-      "items": [
-        "https://www.unite.ai/japans-cabinet-approves-five-year-ai-and-chip-investment-plan/",
-        "https://www.unite.ai/sakana-ai-selected-for-nedos-physical-ai-model-development-project/"
-      ],
-      "item_count": 2,
-      "duplicate_count": 0,
-      "score": 13.6,
-      "importance": 0.16666666666666666,
-      "importance_score": 16,
-      "importance_label": "low",
-      "importance_breakdown": {
-        "source_tier_diversity": 0.3333333333333333,
-        "multi_source_confirmation": 0.4,
-        "recent_boost": 0.5
-      },
-      "category": "trendscan",
-      "reasons": [
-        "23 聚合 2 条"
-      ],
-      "earliest_at": "2026-12-25T12:56:02",
-      "latest_at": "2026-12-25T08:02:05",
-      "primary_item": {
-        "title": "Japan’s Cabinet Approves Five-Year AI and Chip Investment Plan",
-        "url": "https://www.unite.ai/japans-cabinet-approves-five-year-ai-and-chip-investment-plan/",
+        "title": "Ant Group Releases Ling-3.3-flash for Multimodal Agentic Workflows",
+        "url": "https://www.unite.ai/ant-group-releases-ling-3-3-flash-for-multimodal-agentic-workflows/",
         "source": "Unite.AI"
       }
     },
     {
-      "story_id": "trendscan_11",
-      "title": "Tomorrow's Factory: Envisioning the Future of Manufacturing",
-      "url": "https://www.3ds.com/products/delmia/blog/tomorrows-factory-envisioning-future-manufacturing/",
-      "primary_url": "https://www.3ds.com/products/delmia/blog/tomorrows-factory-envisioning-future-manufacturing/",
-      "source": "AnySearch 制造 (绿色制造与工业互联网)",
-      "source_name": "AnySearch 制造 (绿色制造与工业互联网)",
-      "sources": [
-        "AnySearch 制造 (绿色制造与工业互联网)"
-      ],
-      "source_count": 1,
-      "source_names": [
-        "AnySearch 制造 (绿色制造与工业互联网)"
-      ],
-      "items": [
-        "https://www.3ds.com/products/delmia/blog/tomorrows-factory-envisioning-future-manufacturing/"
-      ],
-      "item_count": 1,
-      "duplicate_count": 0,
-      "score": 13.6,
-      "importance": 0.16666666666666666,
-      "importance_score": 16,
-      "importance_label": "low",
-      "importance_breakdown": {
-        "source_tier_diversity": 0.3333333333333333,
-        "multi_source_confirmation": 0.2,
-        "recent_boost": 0.5
-      },
-      "category": "trendscan",
-      "reasons": [
-        "绿色制造与工业互联网 聚合 1 条"
-      ],
-      "earliest_at": "2026-12-26 04:09:09",
-      "latest_at": "2026-12-26 04:09:09",
-      "primary_item": {
-        "title": "Tomorrow's Factory: Envisioning the Future of Manufacturing",
-        "url": "https://www.3ds.com/products/delmia/blog/tomorrows-factory-envisioning-future-manufacturing/",
-        "source": "AnySearch 制造 (绿色制造与工业互联网)"
-      }
-    },
-    {
       "story_id": "trendscan_04",
-      "title": "Agrivoltaic system increases grape production at Spanish vineyard",
-      "url": "https://www.pv-magazine.com/2026/12/25/agrivoltaic-system-increases-grape-production-at-spanish-vineyard/",
-      "primary_url": "https://www.pv-magazine.com/2026/12/25/agrivoltaic-system-increases-grape-production-at-spanish-vineyard/",
-      "source": "PV Magazine",
-      "source_name": "PV Magazine",
+      "title": "James Webb spots a monster black hole from the dawn of time",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261214215237.htm",
+      "primary_url": "https://www.sciencedaily.com/releases/2026/12/261214215237.htm",
+      "source": "ScienceDaily Energy",
+      "source_name": "ScienceDaily Energy",
       "sources": [
-        "PV Magazine"
+        "ScienceDaily Energy"
       ],
       "source_count": 1,
       "source_names": [
-        "PV Magazine"
+        "ScienceDaily Energy"
       ],
       "items": [
-        "https://www.pv-magazine.com/2026/12/25/agrivoltaic-system-increases-grape-production-at-spanish-vineyard/"
+        "https://www.sciencedaily.com/releases/2026/12/261214215237.htm"
       ],
       "item_count": 1,
       "duplicate_count": 0,
@@ -579,12 +137,132 @@
       "reasons": [
         "核聚变与先进储能 聚合 1 条"
       ],
-      "earliest_at": "2026-12-25T08:30:00",
-      "latest_at": "2026-12-25T08:30:00",
+      "earliest_at": "2026-12-26T10:08:27",
+      "latest_at": "2026-12-26T10:08:27",
       "primary_item": {
-        "title": "Agrivoltaic system increases grape production at Spanish vineyard",
-        "url": "https://www.pv-magazine.com/2026/12/25/agrivoltaic-system-increases-grape-production-at-spanish-vineyard/",
-        "source": "PV Magazine"
+        "title": "James Webb spots a monster black hole from the dawn of time",
+        "url": "https://www.sciencedaily.com/releases/2026/12/261214215237.htm",
+        "source": "ScienceDaily Energy"
+      }
+    },
+    {
+      "story_id": "trendscan_06",
+      "title": "Quantum computers keep breaking records. So why does a Los Alamos scientist call them “just toys”?",
+      "url": "https://thequantuminsider.com/2026/12/26/quantum-computers-keep-breaking-records-so-why-does-a-los-alamos-scientist-call-them-just-toys/",
+      "primary_url": "https://thequantuminsider.com/2026/12/26/quantum-computers-keep-breaking-records-so-why-does-a-los-alamos-scientist-call-them-just-toys/",
+      "source": "Quantum Insider",
+      "source_name": "Quantum Insider",
+      "sources": [
+        "Quantum Insider"
+      ],
+      "source_count": 1,
+      "source_names": [
+        "Quantum Insider"
+      ],
+      "items": [
+        "https://thequantuminsider.com/2026/12/26/quantum-computers-keep-breaking-records-so-why-does-a-los-alamos-scientist-call-them-just-toys/"
+      ],
+      "item_count": 1,
+      "duplicate_count": 0,
+      "score": 13.6,
+      "importance": 0.16666666666666666,
+      "importance_score": 16,
+      "importance_label": "low",
+      "importance_breakdown": {
+        "source_tier_diversity": 0.3333333333333333,
+        "multi_source_confirmation": 0.2,
+        "recent_boost": 0.5
+      },
+      "category": "trendscan",
+      "reasons": [
+        "量子科技 聚合 1 条"
+      ],
+      "earliest_at": "2026-12-26T13:04:10",
+      "latest_at": "2026-12-26T13:04:10",
+      "primary_item": {
+        "title": "Quantum computers keep breaking records. So why does a Los Alamos scientist call them “just toys”?",
+        "url": "https://thequantuminsider.com/2026/12/26/quantum-computers-keep-breaking-records-so-why-does-a-los-alamos-scientist-call-them-just-toys/",
+        "source": "Quantum Insider"
+      }
+    },
+    {
+      "story_id": "trendscan_13",
+      "title": "Perplexity’s AI agents audit its code every morning — session switching is now 37% faster",
+      "url": "https://thenewstack.io/perplexity-agents-faster-sessions/",
+      "primary_url": "https://thenewstack.io/perplexity-agents-faster-sessions/",
+      "source": "The New Stack",
+      "source_name": "The New Stack",
+      "sources": [
+        "The New Stack"
+      ],
+      "source_count": 1,
+      "source_names": [
+        "The New Stack"
+      ],
+      "items": [
+        "https://thenewstack.io/perplexity-agents-faster-sessions/"
+      ],
+      "item_count": 1,
+      "duplicate_count": 0,
+      "score": 13.6,
+      "importance": 0.16666666666666666,
+      "importance_score": 16,
+      "importance_label": "low",
+      "importance_breakdown": {
+        "source_tier_diversity": 0.3333333333333333,
+        "multi_source_confirmation": 0.2,
+        "recent_boost": 0.5
+      },
+      "category": "trendscan",
+      "reasons": [
+        "基础软件与工业软件 聚合 1 条"
+      ],
+      "earliest_at": "2026-12-26T15:00:00",
+      "latest_at": "2026-12-26T15:00:00",
+      "primary_item": {
+        "title": "Perplexity’s AI agents audit its code every morning — session switching is now 37% faster",
+        "url": "https://thenewstack.io/perplexity-agents-faster-sessions/",
+        "source": "The New Stack"
+      }
+    },
+    {
+      "story_id": "trendscan_02",
+      "title": "AI may have solved one of math’s greatest mysteries, but no human understands the proof",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261220235615.htm",
+      "primary_url": "https://www.sciencedaily.com/releases/2026/12/261220235615.htm",
+      "source": "ScienceDaily Robotics",
+      "source_name": "ScienceDaily Robotics",
+      "sources": [
+        "ScienceDaily Robotics"
+      ],
+      "source_count": 1,
+      "source_names": [
+        "ScienceDaily Robotics"
+      ],
+      "items": [
+        "https://www.sciencedaily.com/releases/2026/12/261220235615.htm"
+      ],
+      "item_count": 1,
+      "duplicate_count": 0,
+      "score": 13.6,
+      "importance": 0.16666666666666666,
+      "importance_score": 16,
+      "importance_label": "low",
+      "importance_breakdown": {
+        "source_tier_diversity": 0.3333333333333333,
+        "multi_source_confirmation": 0.2,
+        "recent_boost": 0.5
+      },
+      "category": "trendscan",
+      "reasons": [
+        "具身智能与机器人 聚合 1 条"
+      ],
+      "earliest_at": "2026-12-26T17:47:54",
+      "latest_at": "2026-12-26T17:47:54",
+      "primary_item": {
+        "title": "AI may have solved one of math’s greatest mysteries, but no human understands the proof",
+        "url": "https://www.sciencedaily.com/releases/2026/12/261220235615.htm",
+        "source": "ScienceDaily Robotics"
       }
     }
   ]
