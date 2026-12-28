@@ -1,37 +1,117 @@
 {
-  "generated_at": "2026-12-27T14:11:36.128145+00:00",
+  "generated_at": "2026-12-28T08:20:29.312060+00:00",
   "window_hours": 24,
-  "total_stories": 6,
+  "total_stories": 10,
   "stories": [
     {
-      "story_id": "trendscan_05",
-      "title": "APOD: 2026 December 26 – Starry Night by Jean-François Millet",
-      "url": "https://science.nasa.gov/image-article/apod-2026-december-26-starry-night-by-jean-francois-millet/",
-      "primary_url": "https://science.nasa.gov/image-article/apod-2026-december-26-starry-night-by-jean-francois-millet/",
-      "source": "NASA News",
-      "source_name": "NASA News",
+      "story_id": "trendscan_17",
+      "title": "【科技新知】Oppo Find N7 Wide 无痕折叠，就是这么阔！",
+      "url": "https://www.bilibili.com/video/BV1p2UDz9Eo9",
+      "primary_url": "https://www.bilibili.com/video/BV1p2UDz9Eo9",
+      "source": "B站 搜索:科技数码",
+      "source_name": "B站 搜索:科技数码",
       "sources": [
-        "NASA News",
-        "Space.com",
-        "Space.com",
-        "Space.com",
-        "NASA News"
+        "B站 搜索:科技数码",
+        "B站 搜索:科技数码",
+        "B站 搜索:科技数码",
+        "B站 搜索:科技数码",
+        "B站 搜索:科技数码"
+      ],
+      "source_count": 5,
+      "source_names": [
+        "B站 搜索:科技数码",
+        "B站 搜索:机器人",
+        "B站 搜索:AI Agent",
+        "B站 搜索:人工智能",
+        "B站 热门"
+      ],
+      "items": [
+        "https://www.bilibili.com/video/BV1p2UDz9Eo9",
+        "https://www.bilibili.com/video/BV1TxSTzVEUp",
+        "https://www.bilibili.com/video/BV1bK2GzSEMX",
+        "https://www.bilibili.com/video/BV1TD2GzSEX8",
+        "https://www.bilibili.com/video/BV1ed23z4Ej6",
+        "https://www.bilibili.com/video/BV1rWSJzwEYK",
+        "https://www.bilibili.com/video/BV1RDSEz9Ekx",
+        "https://www.bilibili.com/video/BV13n23zHEjJ",
+        "https://www.bilibili.com/video/BV1XP25zfELq",
+        "https://www.bilibili.com/video/BV1uN2HzGE6n",
+        "https://www.bilibili.com/video/BV1eB2GzZEN4",
+        "https://www.bilibili.com/video/BV1rX27zXEj5",
+        "https://www.bilibili.com/video/BV1CLSJzqEsn",
+        "https://www.bilibili.com/video/BV1BS23zhEWg",
+        "https://www.bilibili.com/video/BV1N52HzKENt",
+        "https://www.bilibili.com/video/BV1sB2VzmEeQ",
+        "https://www.bilibili.com/video/BV1qd2VzNEJu",
+        "https://www.bilibili.com/video/BV1Xn23znEAm",
+        "https://www.bilibili.com/video/BV18K2GzSEtv",
+        "https://www.bilibili.com/video/BV1fP23zwE2t"
+      ],
+      "item_count": 107,
+      "duplicate_count": 0,
+      "score": 70.55,
+      "importance": 0.8333333333333334,
+      "importance_score": 83,
+      "importance_label": "high",
+      "importance_breakdown": {
+        "source_tier_diversity": 1.0,
+        "multi_source_confirmation": 1.0,
+        "recent_boost": 0.5
+      },
+      "category": "trendscan",
+      "reasons": [
+        "B站 聚合 107 条"
+      ],
+      "earliest_at": "2026-12-28 00:50:54",
+      "latest_at": "2026-12-28 04:30:54",
+      "primary_item": {
+        "title": "【科技新知】Oppo Find N7 Wide 无痕折叠，就是这么阔！",
+        "url": "https://www.bilibili.com/video/BV1p2UDz9Eo9",
+        "source": "B站 搜索:科技数码"
+      }
+    },
+    {
+      "story_id": "trendscan_18",
+      "title": "深圳100越野赛陈霖因没带充电线被取消冠军，她称赛事强制装备清单并未明确要求携带充电线，判罚合理吗？",
+      "url": "https://www.zhihu.com/question/2120584693955420271",
+      "primary_url": "https://www.zhihu.com/question/2120584693955420271",
+      "source": "知乎热榜",
+      "source_name": "知乎热榜",
+      "sources": [
+        "知乎热榜",
+        "知乎热榜",
+        "知乎热榜",
+        "知乎热榜",
+        "知乎热榜"
       ],
       "source_count": 2,
       "source_names": [
-        "NASA News",
-        "Space.com"
+        "知乎热榜",
+        "知乎搜索:大模型"
       ],
       "items": [
-        "https://science.nasa.gov/image-article/apod-2026-december-26-starry-night-by-jean-francois-millet/",
-        "https://www.space.com/stargazing/dont-miss-the-moon-jupiter-and-mars-complete-a-stunning-celestial-lineup-on-dec-26-27",
-        "https://www.space.com/stargazing/january-full-moon-2027-when-where-and-how-to-see-the-wolf-moon",
-        "https://www.space.com/space-exploration/on-this-day-in-space-december-26-2026",
-        "https://science.nasa.gov/image-article/apod-2026-december-27-geminid-meteors-over-the-mangyu-waterfall/",
-        "https://www.space.com/space-exploration/international-space-station/watch-2-astronauts-take-a-year-end-spacewalk-to-repair-vital-iss-cooling-system-today",
-        "https://www.space.com/stargazing/astrophotography/our-6-favorite-astrophotos-of-2026-captured-by-you"
+        "https://www.zhihu.com/question/2120584693955420271",
+        "https://www.zhihu.com/question/2120202979970229602",
+        "https://www.zhihu.com/question/2118723447006220932",
+        "https://www.zhihu.com/question/2120515155012407828",
+        "https://www.zhihu.com/question/2120120332002580351",
+        "https://www.zhihu.com/question/2120604546082924378",
+        "https://www.zhihu.com/question/14449867144",
+        "https://www.zhihu.com/question/2120678505843266434",
+        "https://www.zhihu.com/question/2116334293404357819",
+        "https://www.zhihu.com/question/2120261987703714511",
+        "https://www.zhihu.com/question/2119082943712907717",
+        "https://www.zhihu.com/question/2120794651191931316",
+        "https://www.zhihu.com/question/2120716373022209879",
+        "https://www.zhihu.com/question/2119179127756539365",
+        "https://www.zhihu.com/question/2118339430805267308",
+        "https://www.zhihu.com/question/2119104021361451622",
+        "https://www.zhihu.com/question/2118773133691901361",
+        "https://www.zhihu.com/question/2111189693903663433",
+        "https://www.zhihu.com/question/2112484229200221605",
+        "https://www.zhihu.com/question/2118078304557258535"
       ],
-      "item_count": 7,
+      "item_count": 37,
       "duplicate_count": 0,
       "score": 28.05,
       "importance": 0.3333333333333333,
@@ -44,72 +124,308 @@
       },
       "category": "trendscan",
       "reasons": [
-        "商业航天 聚合 7 条"
+        "知乎 聚合 37 条"
       ],
-      "earliest_at": "2026-12-27T13:00:00",
-      "latest_at": "2026-12-26T05:05:00",
+      "earliest_at": "2026-12-28 00:50:55",
+      "latest_at": "2026-12-28T04:46:12",
       "primary_item": {
-        "title": "APOD: 2026 December 26 – Starry Night by Jean-François Millet",
-        "url": "https://science.nasa.gov/image-article/apod-2026-december-26-starry-night-by-jean-francois-millet/",
-        "source": "NASA News"
+        "title": "深圳100越野赛陈霖因没带充电线被取消冠军，她称赛事强制装备清单并未明确要求携带充电线，判罚合理吗？",
+        "url": "https://www.zhihu.com/question/2120584693955420271",
+        "source": "知乎热榜"
+      }
+    },
+    {
+      "story_id": "trendscan_25",
+      "title": "Corrigendum to Council Regulation (EU) 2022/576 of 8 April 2022 amending Regulation (EU) No 833/2014 concerning restrictive measures in view of Russia’s actions destabilising the situation in Ukraine",
+      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=OJ:L_202691082",
+      "primary_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=OJ:L_202691082",
+      "source": "欧盟·EUR-Lex 官方公报 OJ L（英语，CELLAR SPARQL）",
+      "source_name": "欧盟·EUR-Lex 官方公报 OJ L（英语，CELLAR SPARQL）",
+      "sources": [
+        "欧盟·EUR-Lex 官方公报 OJ L（英语，CELLAR SPARQL）",
+        "欧盟·EUR-Lex 官方公报 OJ L（英语，CELLAR SPARQL）",
+        "欧盟·EUR-Lex 官方公报 OJ L（英语，CELLAR SPARQL）",
+        "韩国·产业通商资源部 MOTIE（韩语）",
+        "韩国·产业通商资源部 MOTIE（韩语）"
+      ],
+      "source_count": 4,
+      "source_names": [
+        "欧盟·EUR-Lex 官方公报 OJ L（英语，CELLAR SPARQL）",
+        "韩国·产业通商资源部 MOTIE（韩语）",
+        "台湾·關務署 業務公告（繁体）",
+        "墨西哥·DOF 官方日报（西语）"
+      ],
+      "items": [
+        "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=OJ:L_202691082",
+        "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=OJ:L_202691081",
+        "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=OJ:L_202691083",
+        "https://www.motie.go.kr/kor/article/ATCL0c554f816/65146/view",
+        "https://www.motie.go.kr/kor/article/ATCL3f49a5a8c/172590/view",
+        "https://web.customs.gov.tw/keelung/singlehtml/180?cntId=bd4fde0fcded482fbaddcb537b87c205",
+        "https://dof.gob.mx/nota_detalle.php?codigo=5809027&fecha=28/12/2026",
+        "https://dof.gob.mx/nota_detalle.php?codigo=5809028&fecha=28/12/2026",
+        "https://dof.gob.mx/nota_detalle.php?codigo=5809033&fecha=28/12/2026"
+      ],
+      "item_count": 9,
+      "duplicate_count": 0,
+      "score": 56.1,
+      "importance": 0.6666666666666666,
+      "importance_score": 66,
+      "importance_label": "medium",
+      "importance_breakdown": {
+        "source_tier_diversity": 1.0,
+        "multi_source_confirmation": 1.0,
+        "recent_boost": 0.5
+      },
+      "category": "trendscan",
+      "reasons": [
+        "25 聚合 9 条"
+      ],
+      "earliest_at": "2026-12-28",
+      "latest_at": "2026-12-28",
+      "primary_item": {
+        "title": "Corrigendum to Council Regulation (EU) 2022/576 of 8 April 2022 amending Regulation (EU) No 833/2014 concerning restrictive measures in view of Russia’s actions destabilising the situation in Ukraine",
+        "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=OJ:L_202691082",
+        "source": "欧盟·EUR-Lex 官方公报 OJ L（英语，CELLAR SPARQL）"
+      }
+    },
+    {
+      "story_id": "trendscan_13",
+      "title": "通用代码生成器光船，特默尔尝鲜版四，上传生成哑数据模式",
+      "url": "https://www.oschina.net/news/504561",
+      "primary_url": "https://www.oschina.net/news/504561",
+      "source": "开源中国",
+      "source_name": "开源中国",
+      "sources": [
+        "开源中国",
+        "开源中国",
+        "开源中国",
+        "开源中国",
+        "开源中国"
+      ],
+      "source_count": 1,
+      "source_names": [
+        "开源中国"
+      ],
+      "items": [
+        "https://www.oschina.net/news/504561",
+        "https://www.oschina.net/news/504562/mateone-0-3-0-released",
+        "https://www.oschina.net/news/504563",
+        "https://www.oschina.net/news/504564",
+        "https://www.oschina.net/news/504566",
+        "https://www.oschina.net/news/504567",
+        "https://www.oschina.net/news/504568",
+        "https://www.oschina.net/news/504570",
+        "https://www.oschina.net/news/504572"
+      ],
+      "item_count": 9,
+      "duplicate_count": 0,
+      "score": 13.6,
+      "importance": 0.16666666666666666,
+      "importance_score": 16,
+      "importance_label": "low",
+      "importance_breakdown": {
+        "source_tier_diversity": 0.3333333333333333,
+        "multi_source_confirmation": 1.0,
+        "recent_boost": 0.5
+      },
+      "category": "trendscan",
+      "reasons": [
+        "基础软件与工业软件 聚合 9 条"
+      ],
+      "earliest_at": "2026-12-28T02:59:41",
+      "latest_at": "2026-12-26T08:05:21",
+      "primary_item": {
+        "title": "通用代码生成器光船，特默尔尝鲜版四，上传生成哑数据模式",
+        "url": "https://www.oschina.net/news/504561",
+        "source": "开源中国"
+      }
+    },
+    {
+      "story_id": "trendscan_11",
+      "title": "Carbon-Neutral Production: Step-by-Step Guide for Brands",
+      "url": "https://www.xj-beauty.com/blog/carbon-neutral-production-a-step-by-step-guide-for-brands",
+      "primary_url": "https://www.xj-beauty.com/blog/carbon-neutral-production-a-step-by-step-guide-for-brands",
+      "source": "AnySearch 制造 (绿色制造与工业互联网)",
+      "source_name": "AnySearch 制造 (绿色制造与工业互联网)",
+      "sources": [
+        "AnySearch 制造 (绿色制造与工业互联网)",
+        "AnySearch 制造 (绿色制造与工业互联网)",
+        "AnySearch 制造 (绿色制造与工业互联网)",
+        "AnySearch 制造 (绿色制造与工业互联网)",
+        "AnySearch 制造 (绿色制造与工业互联网)"
+      ],
+      "source_count": 1,
+      "source_names": [
+        "AnySearch 制造 (绿色制造与工业互联网)"
+      ],
+      "items": [
+        "https://www.xj-beauty.com/blog/carbon-neutral-production-a-step-by-step-guide-for-brands",
+        "https://carbonmarketnetwork.com/blog/decarbonization-strategies-for-manufacturing/",
+        "https://blogs.nvidia.com/blog/ai-us-manufacturing/",
+        "https://www.rzsoftware.com/blog/digital-twin",
+        "https://article.murata.com/en-us/article/dx-smart-factory-6"
+      ],
+      "item_count": 5,
+      "duplicate_count": 0,
+      "score": 13.6,
+      "importance": 0.16666666666666666,
+      "importance_score": 16,
+      "importance_label": "low",
+      "importance_breakdown": {
+        "source_tier_diversity": 0.3333333333333333,
+        "multi_source_confirmation": 1.0,
+        "recent_boost": 0.5
+      },
+      "category": "trendscan",
+      "reasons": [
+        "绿色制造与工业互联网 聚合 5 条"
+      ],
+      "earliest_at": "2026-12-28 04:08:38",
+      "latest_at": "2026-12-28 04:08:41",
+      "primary_item": {
+        "title": "Carbon-Neutral Production: Step-by-Step Guide for Brands",
+        "url": "https://www.xj-beauty.com/blog/carbon-neutral-production-a-step-by-step-guide-for-brands",
+        "source": "AnySearch 制造 (绿色制造与工业互联网)"
+      }
+    },
+    {
+      "story_id": "trendscan_09",
+      "title": "Reconfigurable intelligent surfaces: what, why, where, and ...",
+      "url": "https://www.eeworldonline.com/reconfigurable-intelligent-surfaces-what-why-where-and-how/",
+      "primary_url": "https://www.eeworldonline.com/reconfigurable-intelligent-surfaces-what-why-where-and-how/",
+      "source": "AnySearch 信息 (6G与下一代通信)",
+      "source_name": "AnySearch 信息 (6G与下一代通信)",
+      "sources": [
+        "AnySearch 信息 (6G与下一代通信)",
+        "AnySearch 信息 (6G与下一代通信)",
+        "AnySearch 信息 (6G与下一代通信)",
+        "AnySearch 信息 (6G与下一代通信)"
+      ],
+      "source_count": 1,
+      "source_names": [
+        "AnySearch 信息 (6G与下一代通信)"
+      ],
+      "items": [
+        "https://www.eeworldonline.com/reconfigurable-intelligent-surfaces-what-why-where-and-how/",
+        "https://starlink.com/technology?srsltid=AY6E963L_gvXtcJ71i0tNuEiaAD9o1NgvFPccjSklb2R-pQRo-6hWx9s",
+        "https://www.statista.com/chart/33246/satellite-internet-constellation-projects/?srsltid=AY6E963uz9cmAdkry-80Pz2AZ_cgmjDVZcAVc0YuTADUScrPf1l4HZTS",
+        "https://ieeexplore.ieee.org/iel8/8782661/8901158/11096077.pdf"
+      ],
+      "item_count": 4,
+      "duplicate_count": 0,
+      "score": 13.6,
+      "importance": 0.16666666666666666,
+      "importance_score": 16,
+      "importance_label": "low",
+      "importance_breakdown": {
+        "source_tier_diversity": 0.3333333333333333,
+        "multi_source_confirmation": 0.8,
+        "recent_boost": 0.5
+      },
+      "category": "trendscan",
+      "reasons": [
+        "6G与通信 聚合 4 条"
+      ],
+      "earliest_at": "2026-12-28 04:08:26",
+      "latest_at": "2026-12-28 04:08:31",
+      "primary_item": {
+        "title": "Reconfigurable intelligent surfaces: what, why, where, and ...",
+        "url": "https://www.eeworldonline.com/reconfigurable-intelligent-surfaces-what-why-where-and-how/",
+        "source": "AnySearch 信息 (6G与下一代通信)"
       }
     },
     {
       "story_id": "trendscan_23",
-      "title": "Ant Group Releases Ling-3.3-flash for Multimodal Agentic Workflows",
-      "url": "https://www.unite.ai/ant-group-releases-ling-3-3-flash-for-multimodal-agentic-workflows/",
-      "primary_url": "https://www.unite.ai/ant-group-releases-ling-3-3-flash-for-multimodal-agentic-workflows/",
+      "title": "Google DeepMind Starts Limiting Gemini Help for Cryptographic Attacks",
+      "url": "https://www.unite.ai/google-deepmind-starts-limiting-gemini-help-for-cryptographic-attacks/",
+      "primary_url": "https://www.unite.ai/google-deepmind-starts-limiting-gemini-help-for-cryptographic-attacks/",
       "source": "Unite.AI",
       "source_name": "Unite.AI",
       "sources": [
         "Unite.AI",
-        "Wired AI",
-        "Wired AI",
+        "Unite.AI",
         "Unite.AI",
         "Unite.AI"
       ],
-      "source_count": 2,
+      "source_count": 1,
       "source_names": [
-        "Unite.AI",
-        "Wired AI"
+        "Unite.AI"
       ],
       "items": [
-        "https://www.unite.ai/ant-group-releases-ling-3-3-flash-for-multimodal-agentic-workflows/",
-        "https://www.wired.com/story/youll-need-to-update-your-phone-more-often-now/",
-        "https://www.wired.com/story/google-gemini-ai-gems-are-becoming-skills-and-theyre-free-for-everyone-to-use/",
-        "https://www.unite.ai/soop-demonstrates-supers-humanoid-for-event-based-streamer-support/",
-        "https://www.unite.ai/sk-hynix-starts-early-mass-production-of-32gb-hbm4e-for-ai-systems/",
-        "https://www.wired.com/story/its-official-im-a-widget-guy-now-anthropic-claude/",
-        "https://www.wired.com/story/expired-tired-wired-ai-home-manufacturing/"
+        "https://www.unite.ai/google-deepmind-starts-limiting-gemini-help-for-cryptographic-attacks/",
+        "https://www.unite.ai/trump-declines-to-sign-ai-chip-export-bill-amid-taiwan-attack-warning/",
+        "https://www.unite.ai/south-koreas-pipc-issues-privacy-guidance-for-agentic-ai/",
+        "https://www.unite.ai/xpeng-chip-unit-signs-heavy-duty-physical-ai-partnership/"
       ],
-      "item_count": 7,
+      "item_count": 4,
       "duplicate_count": 0,
-      "score": 28.05,
-      "importance": 0.3333333333333333,
-      "importance_score": 33,
-      "importance_label": "medium",
+      "score": 13.6,
+      "importance": 0.16666666666666666,
+      "importance_score": 16,
+      "importance_label": "low",
       "importance_breakdown": {
-        "source_tier_diversity": 0.6666666666666666,
-        "multi_source_confirmation": 1.0,
+        "source_tier_diversity": 0.3333333333333333,
+        "multi_source_confirmation": 0.8,
         "recent_boost": 0.5
       },
       "category": "trendscan",
       "reasons": [
-        "23 聚合 7 条"
+        "23 聚合 4 条"
       ],
-      "earliest_at": "2026-12-27T11:00:00",
-      "latest_at": "2026-12-26T08:19:03",
+      "earliest_at": "2026-12-28T03:59:03",
+      "latest_at": "2026-12-27T15:08:03",
       "primary_item": {
-        "title": "Ant Group Releases Ling-3.3-flash for Multimodal Agentic Workflows",
-        "url": "https://www.unite.ai/ant-group-releases-ling-3-3-flash-for-multimodal-agentic-workflows/",
+        "title": "Google DeepMind Starts Limiting Gemini Help for Cryptographic Attacks",
+        "url": "https://www.unite.ai/google-deepmind-starts-limiting-gemini-help-for-cryptographic-attacks/",
         "source": "Unite.AI"
       }
     },
     {
+      "story_id": "trendscan_07",
+      "title": "2026: research in review | Nature Biotechnology",
+      "url": "https://www.nature.com/articles/s41587-026-03424-6",
+      "primary_url": "https://www.nature.com/articles/s41587-026-03424-6",
+      "source": "AnySearch 健康 (合成生物学与生物制造)",
+      "source_name": "AnySearch 健康 (合成生物学与生物制造)",
+      "sources": [
+        "AnySearch 健康 (合成生物学与生物制造)"
+      ],
+      "source_count": 1,
+      "source_names": [
+        "AnySearch 健康 (合成生物学与生物制造)"
+      ],
+      "items": [
+        "https://www.nature.com/articles/s41587-026-03424-6"
+      ],
+      "item_count": 1,
+      "duplicate_count": 0,
+      "score": 13.6,
+      "importance": 0.16666666666666666,
+      "importance_score": 16,
+      "importance_label": "low",
+      "importance_breakdown": {
+        "source_tier_diversity": 0.3333333333333333,
+        "multi_source_confirmation": 0.2,
+        "recent_boost": 0.5
+      },
+      "category": "trendscan",
+      "reasons": [
+        "合成生物学与生物制造 聚合 1 条"
+      ],
+      "earliest_at": "2026-12-28 04:08:43",
+      "latest_at": "2026-12-28 04:08:43",
+      "primary_item": {
+        "title": "2026: research in review | Nature Biotechnology",
+        "url": "https://www.nature.com/articles/s41587-026-03424-6",
+        "source": "AnySearch 健康 (合成生物学与生物制造)"
+      }
+    },
+    {
       "story_id": "trendscan_04",
-      "title": "James Webb spots a monster black hole from the dawn of time",
-      "url": "https://www.sciencedaily.com/releases/2026/12/261214215237.htm",
-      "primary_url": "https://www.sciencedaily.com/releases/2026/12/261214215237.htm",
+      "title": "Human skin inspires an ingenious new coating that fights fire and repels water",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261220235618.htm",
+      "primary_url": "https://www.sciencedaily.com/releases/2026/12/261220235618.htm",
       "source": "ScienceDaily Energy",
       "source_name": "ScienceDaily Energy",
       "sources": [
@@ -120,7 +436,7 @@
         "ScienceDaily Energy"
       ],
       "items": [
-        "https://www.sciencedaily.com/releases/2026/12/261214215237.htm"
+        "https://www.sciencedaily.com/releases/2026/12/261220235618.htm"
       ],
       "item_count": 1,
       "duplicate_count": 0,
@@ -137,30 +453,30 @@
       "reasons": [
         "核聚变与先进储能 聚合 1 条"
       ],
-      "earliest_at": "2026-12-26T10:08:27",
-      "latest_at": "2026-12-26T10:08:27",
+      "earliest_at": "2026-12-27T11:04:16",
+      "latest_at": "2026-12-27T11:04:16",
       "primary_item": {
-        "title": "James Webb spots a monster black hole from the dawn of time",
-        "url": "https://www.sciencedaily.com/releases/2026/12/261214215237.htm",
+        "title": "Human skin inspires an ingenious new coating that fights fire and repels water",
+        "url": "https://www.sciencedaily.com/releases/2026/12/261220235618.htm",
         "source": "ScienceDaily Energy"
       }
     },
     {
-      "story_id": "trendscan_06",
-      "title": "Quantum computers keep breaking records. So why does a Los Alamos scientist call them “just toys”?",
-      "url": "https://thequantuminsider.com/2026/12/26/quantum-computers-keep-breaking-records-so-why-does-a-los-alamos-scientist-call-them-just-toys/",
-      "primary_url": "https://thequantuminsider.com/2026/12/26/quantum-computers-keep-breaking-records-so-why-does-a-los-alamos-scientist-call-them-just-toys/",
-      "source": "Quantum Insider",
-      "source_name": "Quantum Insider",
+      "story_id": "trendscan_05",
+      "title": "On this day in space! Dec. 27, 1984: Scientists discovery infamous Mars meteorite Allan Hills 84001 in Antarctica",
+      "url": "https://www.space.com/space-exploration/on-this-day-in-space-december-27-2026",
+      "primary_url": "https://www.space.com/space-exploration/on-this-day-in-space-december-27-2026",
+      "source": "Space.com",
+      "source_name": "Space.com",
       "sources": [
-        "Quantum Insider"
+        "Space.com"
       ],
       "source_count": 1,
       "source_names": [
-        "Quantum Insider"
+        "Space.com"
       ],
       "items": [
-        "https://thequantuminsider.com/2026/12/26/quantum-computers-keep-breaking-records-so-why-does-a-los-alamos-scientist-call-them-just-toys/"
+        "https://www.space.com/space-exploration/on-this-day-in-space-december-27-2026"
       ],
       "item_count": 1,
       "duplicate_count": 0,
@@ -175,94 +491,14 @@
       },
       "category": "trendscan",
       "reasons": [
-        "量子科技 聚合 1 条"
+        "商业航天 聚合 1 条"
       ],
-      "earliest_at": "2026-12-26T13:04:10",
-      "latest_at": "2026-12-26T13:04:10",
+      "earliest_at": "2026-12-27T16:30:24",
+      "latest_at": "2026-12-27T16:30:24",
       "primary_item": {
-        "title": "Quantum computers keep breaking records. So why does a Los Alamos scientist call them “just toys”?",
-        "url": "https://thequantuminsider.com/2026/12/26/quantum-computers-keep-breaking-records-so-why-does-a-los-alamos-scientist-call-them-just-toys/",
-        "source": "Quantum Insider"
-      }
-    },
-    {
-      "story_id": "trendscan_13",
-      "title": "Perplexity’s AI agents audit its code every morning — session switching is now 37% faster",
-      "url": "https://thenewstack.io/perplexity-agents-faster-sessions/",
-      "primary_url": "https://thenewstack.io/perplexity-agents-faster-sessions/",
-      "source": "The New Stack",
-      "source_name": "The New Stack",
-      "sources": [
-        "The New Stack"
-      ],
-      "source_count": 1,
-      "source_names": [
-        "The New Stack"
-      ],
-      "items": [
-        "https://thenewstack.io/perplexity-agents-faster-sessions/"
-      ],
-      "item_count": 1,
-      "duplicate_count": 0,
-      "score": 13.6,
-      "importance": 0.16666666666666666,
-      "importance_score": 16,
-      "importance_label": "low",
-      "importance_breakdown": {
-        "source_tier_diversity": 0.3333333333333333,
-        "multi_source_confirmation": 0.2,
-        "recent_boost": 0.5
-      },
-      "category": "trendscan",
-      "reasons": [
-        "基础软件与工业软件 聚合 1 条"
-      ],
-      "earliest_at": "2026-12-26T15:00:00",
-      "latest_at": "2026-12-26T15:00:00",
-      "primary_item": {
-        "title": "Perplexity’s AI agents audit its code every morning — session switching is now 37% faster",
-        "url": "https://thenewstack.io/perplexity-agents-faster-sessions/",
-        "source": "The New Stack"
-      }
-    },
-    {
-      "story_id": "trendscan_02",
-      "title": "AI may have solved one of math’s greatest mysteries, but no human understands the proof",
-      "url": "https://www.sciencedaily.com/releases/2026/12/261220235615.htm",
-      "primary_url": "https://www.sciencedaily.com/releases/2026/12/261220235615.htm",
-      "source": "ScienceDaily Robotics",
-      "source_name": "ScienceDaily Robotics",
-      "sources": [
-        "ScienceDaily Robotics"
-      ],
-      "source_count": 1,
-      "source_names": [
-        "ScienceDaily Robotics"
-      ],
-      "items": [
-        "https://www.sciencedaily.com/releases/2026/12/261220235615.htm"
-      ],
-      "item_count": 1,
-      "duplicate_count": 0,
-      "score": 13.6,
-      "importance": 0.16666666666666666,
-      "importance_score": 16,
-      "importance_label": "low",
-      "importance_breakdown": {
-        "source_tier_diversity": 0.3333333333333333,
-        "multi_source_confirmation": 0.2,
-        "recent_boost": 0.5
-      },
-      "category": "trendscan",
-      "reasons": [
-        "具身智能与机器人 聚合 1 条"
-      ],
-      "earliest_at": "2026-12-26T17:47:54",
-      "latest_at": "2026-12-26T17:47:54",
-      "primary_item": {
-        "title": "AI may have solved one of math’s greatest mysteries, but no human understands the proof",
-        "url": "https://www.sciencedaily.com/releases/2026/12/261220235615.htm",
-        "source": "ScienceDaily Robotics"
+        "title": "On this day in space! Dec. 27, 1984: Scientists discovery infamous Mars meteorite Allan Hills 84001 in Antarctica",
+        "url": "https://www.space.com/space-exploration/on-this-day-in-space-december-27-2026",
+        "source": "Space.com"
       }
     }
   ]
