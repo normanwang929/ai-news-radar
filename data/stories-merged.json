@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-12-29T08:34:47.456368+00:00",
+  "generated_at": "2026-12-29T12:00:08.363417+00:00",
   "window_hours": 24,
   "total_stories": 17,
   "stories": [
     {
       "story_id": "trendscan_17",
-      "title": "华为Pura 80 Ultra，现在到底还值不值得买 #HarmonyOS#华为Pura80#用鸿蒙的亿点理由#华为Pura#数码科技",
-      "url": "https://www.bilibili.com/video/BV1Sk2JzMEbW",
-      "primary_url": "https://www.bilibili.com/video/BV1Sk2JzMEbW",
+      "title": "【科技数码】摩尔线程新显卡 有点厉害96GB显存 900+GB每秒带宽",
+      "url": "https://www.bilibili.com/video/BV13G2NzYE38",
+      "primary_url": "https://www.bilibili.com/video/BV13G2NzYE38",
       "source": "B站 搜索:科技数码",
       "source_name": "B站 搜索:科技数码",
       "sources": [
@@ -21,34 +21,34 @@
       "source_names": [
         "B站 搜索:科技数码",
         "B站 搜索:机器人",
-        "B站 搜索:AI Agent",
         "B站 搜索:人工智能",
-        "B站 搜索:AI 大模型",
-        "B站 热门"
+        "B站 热门",
+        "B站 搜索:AI Agent",
+        "B站 搜索:AI 大模型"
       ],
       "items": [
-        "https://www.bilibili.com/video/BV1Sk2JzMEbW",
-        "https://www.bilibili.com/video/BV1g82PzwE8S",
-        "https://www.bilibili.com/video/BV1rf2Jz4EaY",
-        "https://www.bilibili.com/video/BV17m2nz9E1a",
-        "https://www.bilibili.com/video/BV1c52JztEkT",
-        "https://www.bilibili.com/video/BV17S2nzpEAc",
-        "https://www.bilibili.com/video/BV14s1Zz3EsQ",
-        "https://www.bilibili.com/video/BV1zYUSzCExA",
-        "https://www.bilibili.com/video/BV1Wq2pzuEkP",
-        "https://www.bilibili.com/video/BV1wp2WzBEEY",
-        "https://www.bilibili.com/video/BV1oo2PzkEZk",
-        "https://www.bilibili.com/video/BV1wL1fzTEDp",
-        "https://www.bilibili.com/video/BV19w2AzhEFk",
-        "https://www.bilibili.com/video/BV1192HzBEs4",
-        "https://www.bilibili.com/video/BV1Ft2WzNE9G",
-        "https://www.bilibili.com/video/BV19A2NzBEQP",
-        "https://www.bilibili.com/video/BV1Fk2FzqEbn",
-        "https://www.bilibili.com/video/BV1hE2nzCEoK",
-        "https://www.bilibili.com/video/BV1Ta2Fz5E74",
-        "https://www.bilibili.com/video/BV16e2Nz7EDm"
+        "https://www.bilibili.com/video/BV13G2NzYE38",
+        "https://www.bilibili.com/video/BV1SJ2uzVEJ1",
+        "https://www.bilibili.com/video/BV1DL2TzMEhd",
+        "https://www.bilibili.com/video/BV1XV2uz7Edu",
+        "https://www.bilibili.com/video/BV1Ff2MzZEwD",
+        "https://www.bilibili.com/video/BV1kP2wz3EBT",
+        "https://www.bilibili.com/video/BV1zh2AzrEk6",
+        "https://www.bilibili.com/video/BV1hS2AzbEx5",
+        "https://www.bilibili.com/video/BV1Y52nzjEf9",
+        "https://www.bilibili.com/video/BV1rb2NzDEgt",
+        "https://www.bilibili.com/video/BV1892jzPEuS",
+        "https://www.bilibili.com/video/BV1nR2KzXE6C",
+        "https://www.bilibili.com/video/BV1Pm2KztEMG",
+        "https://www.bilibili.com/video/BV1Nr2Pz9EJY",
+        "https://www.bilibili.com/video/BV1QM2NzNETj",
+        "https://www.bilibili.com/video/BV1kb2NzDEHK",
+        "https://www.bilibili.com/video/BV1De2KzTEsb",
+        "https://www.bilibili.com/video/BV1h92NzeEhS",
+        "https://www.bilibili.com/video/BV1LK2TzLEjM",
+        "https://www.bilibili.com/video/BV1CT2KzRENe"
       ],
-      "item_count": 123,
+      "item_count": 170,
       "duplicate_count": 0,
       "score": 85.0,
       "importance": 1.0,
@@ -61,14 +61,79 @@
       },
       "category": "trendscan",
       "reasons": [
-        "B站 聚合 123 条"
+        "B站 聚合 170 条"
       ],
       "earliest_at": "2026-12-29 03:06:14",
-      "latest_at": "2026-12-29 04:31:06",
+      "latest_at": "2026-12-29 11:44:59",
       "primary_item": {
-        "title": "华为Pura 80 Ultra，现在到底还值不值得买 #HarmonyOS#华为Pura80#用鸿蒙的亿点理由#华为Pura#数码科技",
-        "url": "https://www.bilibili.com/video/BV1Sk2JzMEbW",
+        "title": "【科技数码】摩尔线程新显卡 有点厉害96GB显存 900+GB每秒带宽",
+        "url": "https://www.bilibili.com/video/BV13G2NzYE38",
         "source": "B站 搜索:科技数码"
+      }
+    },
+    {
+      "story_id": "trendscan_18",
+      "title": "大家对未来会出现伴侣机器人这个事儿怎么看？",
+      "url": "https://api.zhihu.com/answers/2121173547792048551",
+      "primary_url": "https://api.zhihu.com/answers/2121173547792048551",
+      "source": "知乎搜索:机器人",
+      "source_name": "知乎搜索:机器人",
+      "sources": [
+        "知乎搜索:机器人",
+        "知乎搜索:机器人",
+        "知乎热榜",
+        "知乎热榜",
+        "知乎热榜"
+      ],
+      "source_count": 3,
+      "source_names": [
+        "知乎搜索:机器人",
+        "知乎热榜",
+        "知乎搜索:大模型"
+      ],
+      "items": [
+        "https://api.zhihu.com/answers/2121173547792048551",
+        "https://api.zhihu.com/questions/2121328501080977866",
+        "https://www.zhihu.com/question/2121283716538557485",
+        "https://www.zhihu.com/question/2120904139660195776",
+        "https://www.zhihu.com/question/2120952702813352894",
+        "https://www.zhihu.com/question/2121224237600068192",
+        "https://www.zhihu.com/question/2121200531624544102",
+        "https://www.zhihu.com/question/2120848416603386605",
+        "https://www.zhihu.com/question/2121171585008789415",
+        "https://www.zhihu.com/question/2121208985298793868",
+        "https://www.zhihu.com/question/2120681396129773033",
+        "https://www.zhihu.com/question/2120217887277446534",
+        "https://www.zhihu.com/question/2121162524976603849",
+        "https://www.zhihu.com/question/2119545611817112444",
+        "https://www.zhihu.com/question/527213458",
+        "https://www.zhihu.com/question/2121154822988751515",
+        "https://www.zhihu.com/question/664980406",
+        "https://www.zhihu.com/question/2120252555208963511",
+        "https://www.zhihu.com/question/2118403658647978784",
+        "https://www.zhihu.com/question/2120944728942434234"
+      ],
+      "item_count": 58,
+      "duplicate_count": 0,
+      "score": 42.5,
+      "importance": 0.5,
+      "importance_score": 50,
+      "importance_label": "medium",
+      "importance_breakdown": {
+        "source_tier_diversity": 1.0,
+        "multi_source_confirmation": 1.0,
+        "recent_boost": 0.5
+      },
+      "category": "trendscan",
+      "reasons": [
+        "知乎 聚合 58 条"
+      ],
+      "earliest_at": "2026-12-29 03:06:22",
+      "latest_at": "2026-12-29 11:44:46",
+      "primary_item": {
+        "title": "大家对未来会出现伴侣机器人这个事儿怎么看？",
+        "url": "https://api.zhihu.com/answers/2121173547792048551",
+        "source": "知乎搜索:机器人"
       }
     },
     {
@@ -258,71 +323,6 @@
         "title": "C罗呼吁各国领袖停止战争",
         "url": "https://www.douyin.com/search/C%E7%BD%97%E5%91%BC%E5%90%81%E5%90%84%E5%9B%BD%E9%A2%86%E8%A2%96%E5%81%9C%E6%AD%A2%E6%88%98%E4%BA%89",
         "source": "抖音热搜"
-      }
-    },
-    {
-      "story_id": "trendscan_18",
-      "title": "现在的人形机器人为啥发展的这么快？",
-      "url": "https://api.zhihu.com/answers/2121184153425163251",
-      "primary_url": "https://api.zhihu.com/answers/2121184153425163251",
-      "source": "知乎搜索:机器人",
-      "source_name": "知乎搜索:机器人",
-      "sources": [
-        "知乎搜索:机器人",
-        "知乎搜索:机器人",
-        "知乎搜索:大模型",
-        "知乎搜索:大模型",
-        "知乎热榜"
-      ],
-      "source_count": 3,
-      "source_names": [
-        "知乎搜索:机器人",
-        "知乎搜索:大模型",
-        "知乎热榜"
-      ],
-      "items": [
-        "https://api.zhihu.com/answers/2121184153425163251",
-        "https://api.zhihu.com/articles/2117266984249382819",
-        "https://api.zhihu.com/articles/2115999596203730381",
-        "https://api.zhihu.com/answers/2120826307290326490",
-        "https://www.zhihu.com/question/2120593582776239276",
-        "https://www.zhihu.com/question/2120557990348592710",
-        "https://www.zhihu.com/question/2120853551287232366",
-        "https://www.zhihu.com/question/2120926158866879177",
-        "https://www.zhihu.com/question/2120901671320666347",
-        "https://www.zhihu.com/question/2120922892573660117",
-        "https://www.zhihu.com/question/2119080522479686587",
-        "https://www.zhihu.com/question/2120441669954835286",
-        "https://www.zhihu.com/question/2120299048884293645",
-        "https://www.zhihu.com/question/2120851035371717731",
-        "https://www.zhihu.com/question/2119751046784471937",
-        "https://www.zhihu.com/question/2120928413926147889",
-        "https://www.zhihu.com/question/2118717538959999634",
-        "https://www.zhihu.com/question/1897729502479619318",
-        "https://www.zhihu.com/question/2120832981397008833",
-        "https://www.zhihu.com/question/2120352109874919204"
-      ],
-      "item_count": 33,
-      "duplicate_count": 0,
-      "score": 42.5,
-      "importance": 0.5,
-      "importance_score": 50,
-      "importance_label": "medium",
-      "importance_breakdown": {
-        "source_tier_diversity": 1.0,
-        "multi_source_confirmation": 1.0,
-        "recent_boost": 0.5
-      },
-      "category": "trendscan",
-      "reasons": [
-        "知乎 聚合 33 条"
-      ],
-      "earliest_at": "2026-12-29 03:06:22",
-      "latest_at": "2026-12-29 03:06:37",
-      "primary_item": {
-        "title": "现在的人形机器人为啥发展的这么快？",
-        "url": "https://api.zhihu.com/answers/2121184153425163251",
-        "source": "知乎搜索:机器人"
       }
     },
     {
