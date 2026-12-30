@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29T12:00:08.158254+00:00",
+  "generated_at": "2026-12-30T14:24:50.170925+00:00",
   "sites": [
     {
       "site_id": "weibo",
@@ -53,7 +53,7 @@
       "site_id": "Unite.AI",
       "site_name": "Unite.AI",
       "ok": true,
-      "item_count": 1613,
+      "item_count": 1638,
       "duration_ms": 0,
       "error": null
     },
@@ -77,7 +77,7 @@
       "site_id": "trendscan_infrasw",
       "site_name": "基础软件与工业软件",
       "ok": true,
-      "item_count": 1142,
+      "item_count": 1166,
       "duration_ms": 0,
       "error": null
     },
@@ -109,7 +109,7 @@
       "site_id": "trendscan_space",
       "site_name": "商业航天",
       "ok": true,
-      "item_count": 838,
+      "item_count": 847,
       "duration_ms": 0,
       "error": null
     },
@@ -133,7 +133,7 @@
       "site_id": "trendscan_fusion",
       "site_name": "核聚变与先进储能",
       "ok": true,
-      "item_count": 738,
+      "item_count": 748,
       "duration_ms": 0,
       "error": null
     },
@@ -170,6 +170,14 @@
       "error": null
     },
     {
+      "site_id": "trendscan_infrasw",
+      "site_name": "基础软件与工业软件",
+      "ok": true,
+      "item_count": 663,
+      "duration_ms": 0,
+      "error": null
+    },
+    {
       "site_id": "trendscan_fusion",
       "site_name": "核聚变与先进储能",
       "ok": true,
@@ -186,14 +194,6 @@
       "error": null
     },
     {
-      "site_id": "trendscan_infrasw",
-      "site_name": "基础软件与工业软件",
-      "ok": true,
-      "item_count": 656,
-      "duration_ms": 0,
-      "error": null
-    },
-    {
       "site_id": "AnySearch 政策 (中国政策与监管)",
       "site_name": "AnySearch 政策 (中国政策与监管)",
       "ok": true,
@@ -205,7 +205,7 @@
       "site_id": "trendscan_quantum",
       "site_name": "量子科技",
       "ok": true,
-      "item_count": 622,
+      "item_count": 627,
       "duration_ms": 0,
       "error": null
     },
@@ -253,7 +253,7 @@
       "site_id": "trendscan_space",
       "site_name": "商业航天",
       "ok": true,
-      "item_count": 478,
+      "item_count": 484,
       "duration_ms": 0,
       "error": null
     },
@@ -277,7 +277,7 @@
       "site_id": "Wired AI",
       "site_name": "Wired AI",
       "ok": true,
-      "item_count": 312,
+      "item_count": 315,
       "duration_ms": 0,
       "error": null
     },
@@ -293,7 +293,7 @@
       "site_id": "trendscan_embodied",
       "site_name": "具身智能与机器人",
       "ok": true,
-      "item_count": 236,
+      "item_count": 237,
       "duration_ms": 0,
       "error": null
     },
@@ -317,7 +317,7 @@
       "site_id": "trendscan_2dmaterials",
       "site_name": "二维材料与原子制造",
       "ok": true,
-      "item_count": 203,
+      "item_count": 208,
       "duration_ms": 0,
       "error": null
     },
@@ -325,7 +325,7 @@
       "site_id": "trendscan_space",
       "site_name": "商业航天",
       "ok": true,
-      "item_count": 178,
+      "item_count": 180,
       "duration_ms": 0,
       "error": null
     },
@@ -373,7 +373,7 @@
       "site_id": "trendscan_fusion",
       "site_name": "核聚变与先进储能",
       "ok": true,
-      "item_count": 150,
+      "item_count": 151,
       "duration_ms": 0,
       "error": null
     },
@@ -413,7 +413,7 @@
       "site_id": "trendscan_infrasw",
       "site_name": "基础软件与工业软件",
       "ok": true,
-      "item_count": 115,
+      "item_count": 116,
       "duration_ms": 0,
       "error": null
     },
@@ -421,7 +421,7 @@
       "site_id": "trendscan_bci",
       "site_name": "脑机接口与神经工程",
       "ok": true,
-      "item_count": 111,
+      "item_count": 112,
       "duration_ms": 0,
       "error": null
     },
@@ -461,7 +461,7 @@
       "site_id": "trendscan_6g",
       "site_name": "6G与通信",
       "ok": true,
-      "item_count": 98,
+      "item_count": 99,
       "duration_ms": 0,
       "error": null
     },
@@ -506,6 +506,14 @@
       "error": null
     },
     {
+      "site_id": "trendscan_deepspace",
+      "site_name": "深空与深地探测",
+      "ok": true,
+      "item_count": 81,
+      "duration_ms": 0,
+      "error": null
+    },
+    {
       "site_id": "trendscan_synbio",
       "site_name": "合成生物学与生物制造",
       "ok": true,
@@ -514,8 +522,8 @@
       "error": null
     },
     {
-      "site_id": "trendscan_deepspace",
-      "site_name": "深空与深地探测",
+      "site_id": "trendscan_nano",
+      "site_name": "纳米技术",
       "ok": true,
       "item_count": 78,
       "duration_ms": 0,
@@ -526,14 +534,6 @@
       "site_name": "高端医疗器械",
       "ok": true,
       "item_count": 78,
-      "duration_ms": 0,
-      "error": null
-    },
-    {
-      "site_id": "trendscan_nano",
-      "site_name": "纳米技术",
-      "ok": true,
-      "item_count": 76,
       "duration_ms": 0,
       "error": null
     },
@@ -629,21 +629,21 @@
       "site_id": "trendscan_ai4science",
       "site_name": "AI+科学",
       "ok": true,
-      "item_count": 64,
-      "duration_ms": 0,
-      "error": null
-    },
-    {
-      "site_id": "Nobel Prize",
-      "site_name": "Nobel Prize",
-      "ok": true,
-      "item_count": 59,
+      "item_count": 65,
       "duration_ms": 0,
       "error": null
     },
     {
       "site_id": "trendscan_6g",
       "site_name": "6G与通信",
+      "ok": true,
+      "item_count": 60,
+      "duration_ms": 0,
+      "error": null
+    },
+    {
+      "site_id": "Nobel Prize",
+      "site_name": "Nobel Prize",
       "ok": true,
       "item_count": 59,
       "duration_ms": 0,
@@ -757,7 +757,7 @@
       "site_id": "中国政府网·最新政策",
       "site_name": "中国政府网·最新政策",
       "ok": true,
-      "item_count": 34,
+      "item_count": 37,
       "duration_ms": 0,
       "error": null
     },
@@ -877,7 +877,7 @@
       "site_id": "国家发改委·通知",
       "site_name": "国家发改委·通知",
       "ok": true,
-      "item_count": 16,
+      "item_count": 17,
       "duration_ms": 0,
       "error": null
     },
@@ -1038,8 +1038,8 @@
   "failed_sites": 0,
   "zero_item_sites": 0,
   "empty_advanced_sources": [],
-  "fetched_raw_items": 59394,
-  "items_before_topic_filter": 59394,
+  "fetched_raw_items": 59506,
+  "items_before_topic_filter": 59506,
   "items_in_24h": 8324,
   "rss_opml": "bridge"
 }
